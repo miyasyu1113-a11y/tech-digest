@@ -1,0 +1,196 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+<channel>
+<title>テック週報ダイジェスト</title>
+<link>https://miyasyu1113-a11y.github.io/tech-digest/</link>
+<description>現場目線のコメント付きで読む、技術ニュースのダイジェスト</description>
+<language>ja</language>
+
+<item>
+<title>What the Old Internet Was and Why It Was Better</title>
+<link>https://www.plainmeaning.com/Articles/Money/14_what-the-old-internet-was-and-why-it-was-better.html</link>
+<guid isPermaLink="false">42851a0ee0</guid>
+<pubDate>2026-12-12T20:29:24+09:00</pubDate>
+<description>Article URL: https://www.plainmeaning.com/Articles/Money/14_what-the-old-internet-was-and-why-it-was-better.html
+Comments URL: https://news.ycombinator.com/item?id=50864711
+Points: 109
+# Comments: 124</description>
+</item>
+
+<item>
+<title>Apple Store Employees Sign Customers Up for Auto-Renewing Trial Without Consent</title>
+<link>https://consumerrights.wiki/w/Apple_Store_subscription_trial_sign-ups</link>
+<guid isPermaLink="false">3d790f083a</guid>
+<pubDate>2026-12-12T19:14:16+09:00</pubDate>
+<description>Article URL: https://consumerrights.wiki/w/Apple_Store_subscription_trial_sign-ups
+Comments URL: https://news.ycombinator.com/item?id=50864336
+Points: 325
+# Comments: 148</description>
+</item>
+
+<item>
+<title>Humans Have Rights. Machines Do Not</title>
+<link>https://spectrum.ieee.org/human-vs-machine-rights</link>
+<guid isPermaLink="false">704abe9d6f</guid>
+<pubDate>2026-12-12T16:46:51+09:00</pubDate>
+<description>Article URL: https://spectrum.ieee.org/human-vs-machine-rights
+Comments URL: https://news.ycombinator.com/item?id=50863491
+Points: 168
+# Comments: 174</description>
+</item>
+
+<item>
+<title>Notes on the TRACE Act</title>
+<link>https://neilmacintyre.com/posts/trace-act/</link>
+<guid isPermaLink="false">3127d518d3</guid>
+<pubDate>2026-12-12T14:16:54+09:00</pubDate>
+<description>Article URL: https://neilmacintyre.com/posts/trace-act/
+Comments URL: https://news.ycombinator.com/item?id=50862859
+Points: 262
+# Comments: 99</description>
+</item>
+
+<item>
+<title>How Diplomats See the World</title>
+<link>https://asteriskmag.com/issues/15/how-diplomats-see-the-world</link>
+<guid isPermaLink="false">c92fdd8eff</guid>
+<pubDate>2026-12-12T10:09:04+09:00</pubDate>
+<description>Article URL: https://asteriskmag.com/issues/15/how-diplomats-see-the-world
+Comments URL: https://news.ycombinator.com/item?id=50861500
+Points: 484
+# Comments: 120</description>
+</item>
+
+<item>
+<title>What&#39;s new in TensorFlow 2.22</title>
+<link>https://developers.googleblog.com/whats-new-in-tensorflow-222/</link>
+<guid isPermaLink="false">4e24ea4dfd</guid>
+<pubDate>2026-12-12T08:26:07+09:00</pubDate>
+<description>Article URL: https://developers.googleblog.com/whats-new-in-tensorflow-222/
+Comments URL: https://news.ycombinator.com/item?id=50860741
+Points: 165
+# Comments: 45</description>
+</item>
+
+<item>
+<title>コンテキストスイッチとの戦い</title>
+<link>https://zenn.dev/s_yoshida/articles/context-switch-battle</link>
+<guid isPermaLink="false">d59916b3a5</guid>
+<pubDate>2026-12-12T06:10:15+09:00</pubDate>
+<description>この記事はGENDA Advent Calendar 2026の12日目の記事です。5分ほどで読めます。 今年新卒でGENDAに入社したエンジニアの吉田です。アドカレ前夜に夏休みの宿題を思い出しながらセコセコ書いてます。 普段の開発では、Claude Codeのセッションを複数並列で動かしています。しかし、私は三角食べができないほどの直列人間なので、並列数が増えるにつれ、画面や作業を切り替えること…</description>
+</item>
+
+<item>
+<title>富岳を超えて：1000GPU超の計算基盤「Gaggle Cluster 2」を構成する技術</title>
+<link>https://zenn.dev/turing_motors/articles/60be102bac7cb4</link>
+<guid isPermaLink="false">9df95a8b56</guid>
+<pubDate>2026-12-11T17:00:06+09:00</pubDate>
+<description>近年のAIの進歩を振り返ると、アルゴリズムやモデル構造の工夫と並んで、学習に投入できる計算量とデータ量が性能を大きく左右してきました。画像認識から自然言語処理、そして動画やロボティクスを扱う分野へと主戦場が広がるにつれて、必要とされる計算資源の桁は数年ごとに塗り替わっています。 我々チューリング株式会社は、カメラ映像のみからステアリングやアクセル、ブレーキといった運転操作を直接予測するE2E（En…</description>
+</item>
+
+<item>
+<title>「とりあえずアップデート」で終わらせないために、脆弱性の影響判定エージェントの運用を始めてみる</title>
+<link>https://zenn.dev/mediba/articles/75b93e3cbd04a2</link>
+<guid isPermaLink="false">82deb72224</guid>
+<pubDate>2026-12-11T16:39:11+09:00</pubDate>
+<description>新しい脆弱性が公開されたとき、「自分たちのサービスは影響を受けるのか」にすぐ答えられるでしょうか。 担当している領域なら答えられても、関わるシステムやチームが増えるほど、この問いには答えづらくなっていきます。 2026 年 10 月の PHP の脆弱性（CVE-2026-109618 / CVE-2026-109619）や、それに関連した情報漏洩のニュース以降、対応に忙しくされているエンジニアの方…</description>
+</item>
+
+<item>
+<title>AI が書いたコードを人間はどこまで把握すべきか？ Lean 4 と PBT から考える「仕様と実装の分離」</title>
+<link>https://zenn.dev/lambda_funtaro/articles/lean4-spec-and-impl-separation</link>
+<guid isPermaLink="false">1092824aca</guid>
+<pubDate>2026-12-11T16:26:26+09:00</pubDate>
+<description>AI が一瞬で何万行ものコードを生成する今、「そのコードのどこまでを人間が把握し、どこから先は読まなくていいのか」 を、経験的な祈りではなく論理的に切り分けられていますか？ 2026 年末、数学者のレヴェント・アルポゲ氏が Claude との協働で公開した リーマン予想の約 1,700 万行におよぶ Lean 4 証明（や直後の ABC 予想の命題定義 statements_only の公開）にお…</description>
+</item>
+
+<item>
+<title>社内で毎週30分のAIキャッチアップ会を16回やって、やめた話</title>
+<link>https://zenn.dev/port_inc/articles/8dd023387b5d0a</link>
+<guid isPermaLink="false">664a3ae6c1</guid>
+<pubDate>2026-12-11T15:09:51+09:00</pubDate>
+<description>本記事は個人の見解であり、所属するポート株式会社の公式見解ではありません。 2026年4月から8月まで、社内で「AIキャッチアップ会」という勉強会を毎週開いていました。火曜の夕方に30分、最新のAI情報を自分がひたすら話す会です。全16回やって、8月末で終わりにしました。 この記事では、会の形、16回で話したこと、そしてやめた理由を書きます。 もともと一部のチームで、自分が最新のAI情報をひたすら…</description>
+</item>
+
+<item>
+<title>地獄への道は、AI駆動開発の「非決定論×非決定論」で舗装されている</title>
+<link>https://zenn.dev/karamage/articles/b43b54961559ea</link>
+<guid isPermaLink="false">6110b9f535</guid>
+<pubDate>2026-12-11T11:41:16+09:00</pubDate>
+<description>SDD（仕様駆動開発） 自然言語のマークダウン仕様書 自然言語メインのカスタムハーネス 実測に基づかない敵対的レビュー 人間による全行コードレビュー これらには、共通の1つの構造的欠陥を抱えています その欠陥とは 非決定論的なLLMの上に、非決定論的な仕様書と非決定論的なレビューを直列に積み上げる 「非決定論の掛け算」をしていることです。 みんな良かれと思って安全のために工程やルールを足したつもり…</description>
+</item>
+
+<item>
+<title>Claude Code でプロジェクトの業務知識をためて、探す時間を考える時間に変えている</title>
+<link>https://zenn.dev/wisevine/articles/637e3bc236fcb5</link>
+<guid isPermaLink="false">5ddf6dd6b0</guid>
+<pubDate>2026-12-11T09:00:11+09:00</pubDate>
+<description>あれ、それって前の会議で決まってましたっけ？ プロジェクトの打ち合わせで、何度この一言を口にしたか分かりません。自分で聞いておいて、自分でも見つけられない。 WiseVine で自治体向けシステムの導入プロジェクトでリーダー（PL）をしている池本です。ここ数か月で、探す時間が減り、考える時間が増えました。仕事がどう変わったか、そのために記録の残し方をどう変えたかを書きます。例はすべて作り話の会議で…</description>
+</item>
+
+<item>
+<title>64bit の Excel が Application.Run で落ちるバグ</title>
+<link>https://zenn.dev/prizmprograms/articles/excel-run-crash-64bit</link>
+<guid isPermaLink="false">5aea14edac</guid>
+<pubDate>2026-12-11T00:00:07+09:00</pubDate>
+<description>この記事は Excel-Fun.xls* Advent Calendar 2026 の 11 日目の記事です。 次の条件がそろっているとき、Run で呼んだ関数を途中で終了すると、呼ばれた Excel が落ちます。 64bit 版の Excel 別のプログラム (VBA や PowerShell など) から、As Excel.Application のように型を決めて動かしている 呼んだ関数が文…</description>
+</item>
+
+<item>
+<title>「AIの急速な進展により、ソフトウェア開発ライフサイクル（SDLC）が再構築される。米ガートナーが2026年以後のソフトウェアエンジニアリングの重要トレンドを予想</title>
+<link>https://www.publickey1.jp/blog/26/aisdlc2026.html</link>
+<guid isPermaLink="false">3cabeb26b9</guid>
+<pubDate>2026-12-10T00:50:49+09:00</pubDate>
+<description>米国の調査会社ガートナーは、2026年以後におけるソフトウェアエンジニアリングの戦略的技術に関する重要なトレンドを予想した「Gartner Identifies the Top Strategic Technology Trends in ...</description>
+</item>
+
+<item>
+<title>OpenAI dotsと話すとSalesforceでの状況把握や見積もり作成など営業対応を実現、「ChatGPTforce」発表</title>
+<link>https://www.publickey1.jp/blog/26/openai_dotssalesforcechatgptforce.html</link>
+<guid isPermaLink="false">6bd7555659</guid>
+<pubDate>2026-12-08T00:16:33+09:00</pubDate>
+<description>米SalesforceとOpenAIは提携を強化し、両社のプロダクトを統合した「ChatGPTforce」を発表しました。 ChatGPTforceは、ChatGPTにヘッドレスのSalesforceを直接組み込んだものです。OpenAIの...</description>
+</item>
+
+<item>
+<title>Kubernetes上で仮想マシンを扱える「KubeVirt」、十分成熟したとしてCNCFの卒業プロジェクトに。今後もGPU対応改善や機密機能など強化継続</title>
+<link>https://www.publickey1.jp/blog/26/kuberneteskubevirtcncfgpu.html</link>
+<guid isPermaLink="false">a551a6a918</guid>
+<pubDate>2026-12-08T00:14:26+09:00</pubDate>
+<description>Cloud Native Computing Foundation（CNCF）は、Kubernetes上でコンテナと同じように仮想マシンを扱える「KubeVirt」が十分成熟した段階に入ったとして、卒業プロジェクトになったことを発表しました...</description>
+</item>
+
+<item>
+<title>ミッチェル・ハシモト氏が開発を主導するターミナルマルチプレクサ「Rex」Mac版が正式リリース、Windows版もアーリーアクセスで提供開始</title>
+<link>https://www.publickey1.jp/blog/26/rexmacwindows.html</link>
+<guid isPermaLink="false">3a4e718d0c</guid>
+<pubDate>2026-12-07T01:01:51+09:00</pubDate>
+<description>HashiCorpの共同創業者ミッチェル・ハシモト氏が現在CEO兼創業者を務めるSuperlogicalは、同社初のプロダクトとなるターミナルマルチプレクサ「Rex」のMac版を正式にリリースしました。 iOS版も提供が開始され、Windo...</description>
+</item>
+
+<item>
+<title>Next.js 16.5でGo言語によるWebアプリケーション開発が可能に。AI時代にはJS/TSの開発生産性だけでなく、コンパイル言語の効率性も重要に</title>
+<link>https://www.publickey1.jp/blog/26/nextjs_165gowebaijsts.html</link>
+<guid isPermaLink="false">8b641ee2db</guid>
+<pubDate>2026-12-07T00:58:21+09:00</pubDate>
+<description>Vercelは同社が開発するWebアプリケーションフレームワークの最新版となる「Next.js 16.5」をリリースしました。 Next.jsは、ReactをベースとしたオープンソースのWebアプリケーションフレームワークです。ルーティング...</description>
+</item>
+
+<item>
+<title>AWS、PostgreSQLのデータベースブランチ機能をプレビュー公開。オリジナルのデータベースのコピーを簡単に作成可能</title>
+<link>https://www.publickey1.jp/blog/26/awspostgresql.html</link>
+<guid isPermaLink="false">1c3c94f5a4</guid>
+<pubDate>2026-12-04T00:34:06+09:00</pubDate>
+<description>Amazon Web Servicesは、マネージドサービスとして提供しているAmazon Aurora PostgreSQLの新機能としてデータベースのブランチ作成機能をプレビュー公開しました。 Aurora PostgreSQL now...</description>
+</item>
+
+<item>
+<title>「AWS AI Factories」、顧客のデータセンターでClaudeやOpenAI ChatGPTを提供へ</title>
+<link>https://www.publickey1.jp/blog/26/aws_ai_factoriesclaudeopenai_chatgpt.html</link>
+<guid isPermaLink="false">aee3dc674d</guid>
+<pubDate>2026-12-04T00:29:28+09:00</pubDate>
+<description>Amazon Web Servicesは、顧客のデータセンターにAI基盤を構築する「AWS AI Factories」の新たなサービスとして、OpenAIとAnthropicが提供するAIモデルの対応を発表しました（OpenAIに関する発表...</description>
+</item>
+
+</channel>
+</rss>

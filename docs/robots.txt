@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://miyasyu1113-a11y.github.io/tech-digest/sitemap.xml
