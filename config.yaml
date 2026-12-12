@@ -1,0 +1,25 @@
+site:
+  title: "テック週報ダイジェスト"
+  description: "現場目線のコメント付きで読む、技術ニュースのダイジェスト"
+  base_url: "https://miyasyu1113-a11y.github.io/tech-digest"
+  language: "ja"
+  author: "miyasyu"
+
+feeds:
+  - name: "Hacker News (100pt+)"
+    url: "https://hnrss.org/newest?points=100"
+  - name: "Zenn トレンド"
+    url: "https://zenn.dev/feed"
+  - name: "Publickey"
+    url: "https://www.publickey1.jp/atom.xml"
+
+max_items_per_run: 8
+keep_days: 60
+
+include_keywords: []
+exclude_keywords: ["広告", "PR"]
+
+monetization:
+  adsense_client: ""
+  affiliate_banner_html: ""
+  newsletter_form_url: ""
