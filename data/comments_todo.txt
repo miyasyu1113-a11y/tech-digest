@@ -6,6 +6,8 @@ d59916b3a5: コンテキストスイッチとの戦い  (https://zenn.dev/s_yosh
 6110b9f535: 地獄への道は、AI駆動開発の「非決定論×非決定論」で舗装されている  (https://zenn.dev/karamage/articles/b43b54961559ea)
 5ddf6dd6b0: Claude Code でプロジェクトの業務知識をためて、探す時間を考える時間に変えている  (https://zenn.dev/wisevine/articles/637e3bc236fcb5)
 5aea14edac: 64bit の Excel が Application.Run で落ちるバグ  (https://zenn.dev/prizmprograms/articles/excel-run-crash-64bit)
+4690bb5edc: DGX Spark2台でDeepSeek-V4.1-Flashを高速化した記録  (https://zenn.dev/bita/articles/504ba1c06f18f3)
+dcd441b4ec: 人類とAIにuseEffectは早すぎたのでLintで禁止した  (https://zenn.dev/microcms/articles/b46c5028f73452)
 3cabeb26b9: 「AIの急速な進展により、ソフトウェア開発ライフサイクル（SDLC）が再構築される。米ガートナーが2026年以後のソフトウェアエンジニアリングの重要トレンドを予想  (https://www.publickey1.jp/blog/26/aisdlc2026.html)
 6bd7555659: OpenAI dotsと話すとSalesforceでの状況把握や見積もり作成など営業対応を実現、「ChatGPTforce」発表  (https://www.publickey1.jp/blog/26/openai_dotssalesforcechatgptforce.html)
 a551a6a918: Kubernetes上で仮想マシンを扱える「KubeVirt」、十分成熟したとしてCNCFの卒業プロジェクトに。今後もGPU対応改善や機密機能など強化継続  (https://www.publickey1.jp/blog/26/kuberneteskubevirtcncfgpu.html)

@@ -118,5 +118,21 @@
   "summary": "Amazon Web Servicesは、顧客のデータセンターにAI基盤を構築する「AWS AI Factories」の新たなサービスとして、OpenAIとAnthropicが提供するAIモデルの対応を発表しました（OpenAIに関する発表...",
   "source": "Publickey",
   "date": "2026-12-04T00:29:28+09:00"
+ },
+ {
+  "id": "4690bb5edc",
+  "title": "DGX Spark2台でDeepSeek-V4.1-Flashを高速化した記録",
+  "url": "https://zenn.dev/bita/articles/504ba1c06f18f3",
+  "summary": "この記事は bitA Advent Calendar 2026 9日目の記事です。 社内向けコーディング支援基盤（bita-code claude）の推論サーバーを9世代（v1〜v9）にわたって高速化しました。対象は2台のNVIDIA DGX Spark（GB10、アーキテクチャSM121）で動かすDeepSeek-V4.1-Flash-1017-EXL3-2.9bpwです。最終的に単体・複数人の…",
+  "source": "Zenn トレンド",
+  "date": "2026-12-10T16:55:53+09:00"
+ },
+ {
+  "id": "dcd441b4ec",
+  "title": "人類とAIにuseEffectは早すぎたのでLintで禁止した",
+  "url": "https://zenn.dev/microcms/articles/b46c5028f73452",
+  "summary": "弊社が開発しているmicroCMSというプロダクトでは、管理画面にReactを使用しています。 このReactにはuseEffectというAPIがありますが、うまく扱うためには絶妙な判断を要し、Reactの習熟度を測るためにも使えるほど扱いが難しいAPIです。 このAIエージェント全盛の時代に、人間にとってもAIエージェントにとっても扱いが難しいuseEffectを、レビューや心がけで正しく使わせ…",
+  "source": "Zenn トレンド",
+  "date": "2026-12-10T16:27:28+09:00"
  }
 ]

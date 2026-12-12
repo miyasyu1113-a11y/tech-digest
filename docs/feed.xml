@@ -71,6 +71,22 @@
 </item>
 
 <item>
+<title>DGX Spark2台でDeepSeek-V4.1-Flashを高速化した記録</title>
+<link>https://zenn.dev/bita/articles/504ba1c06f18f3</link>
+<guid isPermaLink="false">4690bb5edc</guid>
+<pubDate>2026-12-10T16:55:53+09:00</pubDate>
+<description>この記事は bitA Advent Calendar 2026 9日目の記事です。 社内向けコーディング支援基盤（bita-code claude）の推論サーバーを9世代（v1〜v9）にわたって高速化しました。対象は2台のNVIDIA DGX Spark（GB10、アーキテクチャSM121）で動かすDeepSeek-V4.1-Flash-1017-EXL3-2.9bpwです。最終的に単体・複数人の…</description>
+</item>
+
+<item>
+<title>人類とAIにuseEffectは早すぎたのでLintで禁止した</title>
+<link>https://zenn.dev/microcms/articles/b46c5028f73452</link>
+<guid isPermaLink="false">dcd441b4ec</guid>
+<pubDate>2026-12-10T16:27:28+09:00</pubDate>
+<description>弊社が開発しているmicroCMSというプロダクトでは、管理画面にReactを使用しています。 このReactにはuseEffectというAPIがありますが、うまく扱うためには絶妙な判断を要し、Reactの習熟度を測るためにも使えるほど扱いが難しいAPIです。 このAIエージェント全盛の時代に、人間にとってもAIエージェントにとっても扱いが難しいuseEffectを、レビューや心がけで正しく使わせ…</description>
+</item>
+
+<item>
 <title>「AIの急速な進展により、ソフトウェア開発ライフサイクル（SDLC）が再構築される。米ガートナーが2026年以後のソフトウェアエンジニアリングの重要トレンドを予想</title>
 <link>https://www.publickey1.jp/blog/26/aisdlc2026.html</link>
 <guid isPermaLink="false">3cabeb26b9</guid>
