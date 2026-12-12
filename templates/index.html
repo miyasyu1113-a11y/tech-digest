@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="{{ site.language }}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{{ site.title }}</title>
+<meta name="description" content="{{ site.description }}">
+<link rel="alternate" type="application/rss+xml" title="{{ site.title }}" href="{{ site.base_url }}/feed.xml">
+{% if mon.adsense_client %}<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client={{ mon.adsense_client }}" crossorigin="anonymous"></script>{% endif %}
+<style>
+:root{--bg:#fff;--fg:#1a1a1a;--mute:#666;--line:#e5e5e5;--accent:#0b5fff;--note:#fff8e1}
+@media(prefers-color-scheme:dark){:root{--bg:#111;--fg:#eee;--mute:#999;--line:#2a2a2a;--accent:#6ea0ff;--note:#2a2410}}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.7 system-ui,-apple-system,"Hiragino Sans","Noto Sans JP",sans-serif}
+main{max-width:720px;margin:0 auto;padding:24px 16px 64px}
+h1{font-size:1.6rem;margin:0 0 4px}
+.desc{color:var(--mute);margin:0 0 24px}
+article{padding:16px 0;border-top:1px solid var(--line)}
+article h2{font-size:1.05rem;margin:0 0 4px}
+a{color:var(--accent)}
+.meta{font-size:.8rem;color:var(--mute)}
+.note{background:var(--note);border-left:4px solid var(--accent);padding:8px 12px;margin:8px 0;border-radius:4px}
+.box{margin:24px 0;text-align:center}
+footer{color:var(--mute);font-size:.8rem;margin-top:32px}
+</style>
+</head>
+<body>
+<main>
+<h1>{{ site.title }}</h1>
+<p class="desc">{{ site.description }}</p>
+{% if mon.newsletter_form_url %}<p><a href="{{ mon.newsletter_form_url }}">📬 メールで受け取る(無料)</a></p>{% endif %}
+{% if mon.affiliate_banner_html %}<div class="box">{{ mon.affiliate_banner_html|safe }}</div>{% endif %}
+{% for it in items %}
+<article>
+<h2><a href="{{ it.url }}" rel="noopener nofollow" target="_blank">{{ it.title }}</a></h2>
+<div class="meta">{{ it.date_label }} ・ {{ it.source }}</div>
+{% if it.comment %}<div class="note"><strong>{{ site.author }}のコメント:</strong> {{ it.comment }}</div>{% endif %}
+<p>{{ it.summary }}</p>
+</article>
+{% if loop.index == 3 and mon.adsense_client %}
+<div class="box"><ins class="adsbygoogle" style="display:block" data-ad-client="{{ mon.adsense_client }}" data-ad-format="auto" data-full-width-responsive="true"></ins><script>(adsbygoogle=window.adsbygoogle||[]).push({});</script></div>
+{% endif %}
+{% endfor %}
+<footer>最終更新: {{ built }} ・ <a href="{{ site.base_url }}/feed.xml">RSS</a><br>
+当サイトは広告・アフィリエイトリンクを含む場合があります。記事の著作権は各配信元に帰属します。</footer>
+</main>
+</body>
+</html>
