@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+<channel>
+<title>{{ site.title }}</title>
+<link>{{ site.base_url }}/</link>
+<description>{{ site.description }}</description>
+<language>{{ site.language }}</language>
+{% for it in items[:30] %}
+<item>
+<title>{{ it.title }}</title>
+<link>{{ it.url }}</link>
+<guid isPermaLink="false">{{ it.id }}</guid>
+<pubDate>{{ it.date }}</pubDate>
+<description>{% if it.comment %}【{{ site.author }}のコメント】{{ it.comment }} / {% endif %}{{ it.summary }}</description>
+</item>
+{% endfor %}
+</channel>
+</rss>
