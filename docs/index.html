@@ -33,7 +33,7 @@ footer{color:var(--mute);font-size:.8rem;margin-top:32px}
 <article>
 <h2><a href="https://www.publickey1.jp/blog/26/hashicorp_1.html" rel="noopener nofollow" target="_blank">HashiCorp、社内の開発システムとクラウドサービスへの不正アクセス検知を発表。ユーザーは念のため設定や監視の強化を</a></h2>
 <div class="meta">2026-12-14 ・ Publickey</div>
-
+<div class="note"><strong>miyasyuのコメント:</strong> CIへの不正アクセスに続いてHCP Terraformも停止中。署名鍵の漏洩などは未確認とのことだが、推奨されている自動アップグレードの停止とロックファイルの利用は、今のうちに確認しておきたい。</div>
 <p>IBM傘下のHashiCorpは、同社内の開発システムとしてソフトウェアのビルドやテスト、署名などに用いている継続的インテグレーションシステム（以下、CIシステム）において悪意ある活動が発見されたこと、そしてTerraformをクラウドサー...</p>
 </article>
 
@@ -41,7 +41,7 @@ footer{color:var(--mute);font-size:.8rem;margin-top:32px}
 <article>
 <h2><a href="https://www.publickey1.jp/blog/26/grafana_labsaiai.html" rel="noopener nofollow" target="_blank">Grafana Labs、ローカルAIでインシデント調査支援など実現するオブザーバビリティに特化したオープンウェイトAIモデル公開</a></h2>
 <div class="meta">2026-12-14 ・ Publickey</div>
-
+<div class="note"><strong>miyasyuのコメント:</strong> Qwen3.8-27Bをベースにしたローカル実行可能なモデル。監視データを外に出せない現場でも使える点は魅力。性能は同社のベンチマークの数字なので、自分の環境での検証は必要。</div>
 <p>オープンソースの監視ツール「Grafana」の開発を主導するGrafana Labsは、オブザーバビリティに特化したオープンウェイトのAIモデル「Grafana O11y-1 Flash」を公開しました。  Introducing Graf...</p>
 </article>
 
@@ -49,7 +49,7 @@ footer{color:var(--mute);font-size:.8rem;margin-top:32px}
 <article>
 <h2><a href="https://zenn.dev/kauche/articles/8bf74bb1e73085" rel="noopener nofollow" target="_blank">リグレッションテストほぼ自動化したやで (^_^)v</a></h2>
 <div class="meta">2026-12-13 ・ Zenn トレンド</div>
-
+<div class="note"><strong>miyasyuのコメント:</strong> 手動確認の回数を152回から51回に減らし、人の工数は1回30分以下。まず自動化の対象を絞り込んだ点が参考になる。起動がまだ人手という課題を正直に書いているのも好印象。</div>
 <p>この記事はカウシェ Advent Calendar 2026の13日目の記事です。 カウシェでQAリードをしている亀井です。前回の記事ではAI時代のQAキャリアについて書きました。今回は「リグレッションテストほぼ自動化したやで (^_^)v」という話です。 カウシェのアプリではリグレッションテストが、今ではほぼ自動で回っています。 私がやるのは、Claude Codeへの依頼文を書いて実行すること…</p>
 </article>
 
@@ -57,7 +57,7 @@ footer{color:var(--mute);font-size:.8rem;margin-top:32px}
 <article>
 <h2><a href="https://zenn.dev/google_cloud_jp/articles/antigravity-lean-spec-check" rel="noopener nofollow" target="_blank">Antigravityのスウォーム開発環境にLeanの形式検証を導入する</a></h2>
 <div class="meta">2026-12-13 ・ Zenn トレンド</div>
-
+<div class="note"><strong>miyasyuのコメント:</strong> 仕様の抜け穴をLeanで機械的に探すという発想が面白い。ただし検証できるのは書いたモデルの範囲だけで、見つかった穴の多くは未解決。人が仕様の意図を確認する工程は残る。</div>
 <p>佐藤一憲（Google Cloud, Developer Advocate） この記事は Antigravity Advent Calendar 2026 の 13 日目です。Lean や形式検証に触れたことがない開発者向けに書いています。 この記事で扱う agy-swarm-playbook は個人のプロジェクトであり、Google の公式プロダクトではありません。 Antigravity の …</p>
 </article>
 
@@ -65,8 +65,120 @@ footer{color:var(--mute);font-size:.8rem;margin-top:32px}
 <article>
 <h2><a href="https://zenn.dev/zundamon_it/articles/forgotten-authz-azure-aws" rel="noopener nofollow" target="_blank">情報漏洩の多くは「認可」の書き忘れ？ ── Azure や AWS に任せたら防げるかを調べてみた</a></h2>
 <div class="meta">2026-12-13 ・ Zenn トレンド</div>
-
+<div class="note"><strong>miyasyuのコメント:</strong> 認可の書き忘れは、動いてしまうから気づけないのが厄介。DB側の行レベルセキュリティで、書き忘れても閉じる設計にできるという指摘は実用的。AWS側は未検証と明記されている点には注意。</div>
 <p>アドベントカレンダーで、気になる記事を見つけました。📰 年末年始のバイブコーディングの記事です（この後は「元の記事」と書きます）。AI に年賀状の住所録アプリを 1 人用で作ってもらい、後から複数人で使えるようにログイン機能を載せたら、ログインした人が URL の番号を書き換えるだけで、他人の宛先が見えてしまうアプリになっていた、という話です。 他人の住所が見えるので、これは情報漏洩にあたります。…</p>
+</article>
+
+
+<article>
+<h2><a href="https://zenn.dev/hrtki/articles/aws-microcredentials-strategy" rel="noopener nofollow" target="_blank">【一発合格】AWS Microcredentialsの全冠に向けた勉強法と受験のコツ</a></h2>
+<div class="meta">2026-12-13 ・ Zenn トレンド</div>
+<div class="note"><strong>miyasyuのコメント:</strong> 実践形式の試験なので、無料のお試し版で操作に慣れる、問題・コンソール・調査を別ウィンドウに分ける、という具体的なコツが役立つ。MLOpsは難しめとのこと。</div>
+<p>2027年度からJapan All AWS Credentials Engineersのクライテリアとして、AWS Microcredentials(全10種)の取得が追加されたため、早速全冠してきました！ 全試験を何とか一発で合格できましたので、勉強法(対策方法)、受験のコツ、各試験の難易度について共有していきたいと思います。 共有の前に、簡単に筆者のスペックです。 いわゆるつよつよのエンジニア…</p>
+</article>
+
+
+<article>
+<h2><a href="https://zenn.dev/nttdata_tech/articles/2bb03e9ae0b0c6" rel="noopener nofollow" target="_blank">LLMとVLAの推論を解剖する ― Token生成からAction生成へ</a></h2>
+<div class="meta">2026-12-13 ・ Zenn トレンド</div>
+<div class="note"><strong>miyasyuのコメント:</strong> VLAの推論でFlow Matchingの反復を10回から1回にしたら生成時間が約75%短縮という実測は面白い。ただし単一PC・各条件1試行で、動作品質は未検証と筆者も書いている。</div>
+<p>この記事は「AIハッカソン・もぐもぐ勉強会 X Tokenomics Advent Calendar 2026」の13日目の記事です。 現在は、大規模言語モデル（LLM）の推論機能をAPI経由で提供する基盤の開発・運用に携わっています。以前ロボットに関する研究をしていたこともあり、近年注目されているPhysical AIにも関心を持っています。 生成AIの活用領域はデジタル空間からロボットなどの物…</p>
+</article>
+
+
+<article>
+<h2><a href="https://zenn.dev/microsoft/articles/261212-lean-at-zennfess" rel="noopener nofollow" target="_blank">#Zennfes Autumn 2026 で登壇しました (Lean 入門 + local LLM)</a></h2>
+<div class="meta">2026-12-12 ・ Zenn トレンド</div>
+<div class="note"><strong>miyasyuのコメント:</strong> Leanの入門から、ローカルLLMに証明を書かせるデモまで。AIの数学・形式検証の分野でLeanが注目される流れが分かる、入口にちょうどいい登壇報告。</div>
+<p>16/12/12(土) の今日、Zennfes Autumn 2026 で登壇の機会を頂きました！ 200 人の会場で、最近ハマってる Lean やローカル LLM を使ったデモをさせていただきました。 ありがとうございました！ つかみ 自己紹介 (数学弱者のド文系の私が AI のおかげで数学にハマった) 最近の「AI が難問を証明した」ニュース Lean ってなに？ 高校数学で Lean 入門 …</p>
+</article>
+
+
+<article>
+<h2><a href="https://zenn.dev/s_yoshida/articles/context-switch-battle" rel="noopener nofollow" target="_blank">コンテキストスイッチとの戦い</a></h2>
+<div class="meta">2026-12-12 ・ Zenn トレンド</div>
+<div class="note"><strong>miyasyuのコメント:</strong> 並列でAIセッションを回すと、タスクとの対応付けで頭が疲れるというのは共感できる。親子タスクで確認を集約する工夫は、並列数を増やしたい人の参考になりそう。</div>
+<p>この記事はGENDA Advent Calendar 2026の12日目の記事です。5分ほどで読めます。 今年新卒でGENDAに入社したエンジニアの吉田です。アドカレ前夜に夏休みの宿題を思い出しながらセコセコ書いてます。 普段の開発では、Claude Codeのセッションを複数並列で動かしています。しかし、私は三角食べができないほどの直列人間なので、並列数が増えるにつれ、画面や作業を切り替えること…</p>
+</article>
+
+
+<article>
+<h2><a href="https://zenn.dev/turing_motors/articles/60be102bac7cb4" rel="noopener nofollow" target="_blank">富岳を超えて：1000GPU超の計算基盤「Gaggle Cluster 2」を構成する技術</a></h2>
+<div class="meta">2026-12-11 ・ Zenn トレンド</div>
+<div class="note"><strong>miyasyuのコメント:</strong> 1,024基のGPU、RoCEv2のEthernet、ラック約100kWの液冷と、構成の工夫が詳しい。自社構築の理由がクラウドとのコスト比較という点も参考になる。2027年3月稼働予定の計画段階の話。</div>
+<p>近年のAIの進歩を振り返ると、アルゴリズムやモデル構造の工夫と並んで、学習に投入できる計算量とデータ量が性能を大きく左右してきました。画像認識から自然言語処理、そして動画やロボティクスを扱う分野へと主戦場が広がるにつれて、必要とされる計算資源の桁は数年ごとに塗り替わっています。 我々チューリング株式会社は、カメラ映像のみからステアリングやアクセル、ブレーキといった運転操作を直接予測するE2E（En…</p>
+</article>
+
+
+<article>
+<h2><a href="https://zenn.dev/mediba/articles/75b93e3cbd04a2" rel="noopener nofollow" target="_blank">「とりあえずアップデート」で終わらせないために、脆弱性の影響判定エージェントの運用を始めてみる</a></h2>
+<div class="meta">2026-12-11 ・ Zenn トレンド</div>
+<div class="note"><strong>miyasyuのコメント:</strong> 判定は決まった処理、影響の読み取りだけLLMという分担が堅実。コンテナ内のOSパッケージを見落とすなど、自動化しても漏れは出ると正直に書かれていて、運用の参考になる。</div>
+<p>新しい脆弱性が公開されたとき、「自分たちのサービスは影響を受けるのか」にすぐ答えられるでしょうか。 担当している領域なら答えられても、関わるシステムやチームが増えるほど、この問いには答えづらくなっていきます。 2026 年 10 月の PHP の脆弱性（CVE-2026-109618 / CVE-2026-109619）や、それに関連した情報漏洩のニュース以降、対応に忙しくされているエンジニアの方…</p>
+</article>
+
+
+<article>
+<h2><a href="https://zenn.dev/lambda_funtaro/articles/lean4-spec-and-impl-separation" rel="noopener nofollow" target="_blank">AI が書いたコードを人間はどこまで把握すべきか？ Lean 4 と PBT から考える「仕様と実装の分離」</a></h2>
+<div class="meta">2026-12-11 ・ Zenn トレンド</div>
+<div class="note"><strong>miyasyuのコメント:</strong> 人が読むのは短い仕様だけにして、実装は機械で検証するという切り分けは筋が通っている。Leanは全入力で正しさが要るコアだけに絞る使い分けも現実的。</div>
+<p>AI が一瞬で何万行ものコードを生成する今、「そのコードのどこまでを人間が把握し、どこから先は読まなくていいのか」 を、経験的な祈りではなく論理的に切り分けられていますか？ 2026 年末、数学者のレヴェント・アルポゲ氏が Claude との協働で公開した リーマン予想の約 1,700 万行におよぶ Lean 4 証明（や直後の ABC 予想の命題定義 statements_only の公開）にお…</p>
+</article>
+
+
+<article>
+<h2><a href="https://zenn.dev/port_inc/articles/8dd023387b5d0a" rel="noopener nofollow" target="_blank">社内で毎週30分のAIキャッチアップ会を16回やって、やめた話</a></h2>
+<div class="meta">2026-12-11 ・ Zenn トレンド</div>
+<div class="note"><strong>miyasyuのコメント:</strong> 続けた話より、やめた理由が参考になる。できることが飽和した、問題が自分たちのエンジニアリングに移ったという区切りの付け方が納得できる。運営の工夫も具体的。</div>
+<p>本記事は個人の見解であり、所属するポート株式会社の公式見解ではありません。 2026年4月から8月まで、社内で「AIキャッチアップ会」という勉強会を毎週開いていました。火曜の夕方に30分、最新のAI情報を自分がひたすら話す会です。全16回やって、8月末で終わりにしました。 この記事では、会の形、16回で話したこと、そしてやめた理由を書きます。 もともと一部のチームで、自分が最新のAI情報をひたすら…</p>
+</article>
+
+
+<article>
+<h2><a href="https://zenn.dev/karamage/articles/b43b54961559ea" rel="noopener nofollow" target="_blank">地獄への道は、AI駆動開発の「非決定論×非決定論」で舗装されている</a></h2>
+<div class="meta">2026-12-11 ・ Zenn トレンド</div>
+<div class="note"><strong>miyasyuのコメント:</strong> 各工程が90%成功でも5段直列なら約59%という試算は分かりやすい。AIの工程を増やすより、出口を決定論的なゲートで塞ぐという考え方には賛成。</div>
+<p>SDD（仕様駆動開発） 自然言語のマークダウン仕様書 自然言語メインのカスタムハーネス 実測に基づかない敵対的レビュー 人間による全行コードレビュー これらには、共通の1つの構造的欠陥を抱えています その欠陥とは 非決定論的なLLMの上に、非決定論的な仕様書と非決定論的なレビューを直列に積み上げる 「非決定論の掛け算」をしていることです。 みんな良かれと思って安全のために工程やルールを足したつもり…</p>
+</article>
+
+
+<article>
+<h2><a href="https://zenn.dev/wisevine/articles/637e3bc236fcb5" rel="noopener nofollow" target="_blank">Claude Code でプロジェクトの業務知識をためて、探す時間を考える時間に変えている</a></h2>
+<div class="meta">2026-12-11 ・ Zenn トレンド</div>
+<div class="note"><strong>miyasyuのコメント:</strong> ノート1冊だと結論が埋もれる、というのはよくある失敗。事実・論点・決定に分けて1件1枚のカードにし、古いものは置き換え済みにするという方法は、AI以外でも使える。</div>
+<p>あれ、それって前の会議で決まってましたっけ？ プロジェクトの打ち合わせで、何度この一言を口にしたか分かりません。自分で聞いておいて、自分でも見つけられない。 WiseVine で自治体向けシステムの導入プロジェクトでリーダー（PL）をしている池本です。ここ数か月で、探す時間が減り、考える時間が増えました。仕事がどう変わったか、そのために記録の残し方をどう変えたかを書きます。例はすべて作り話の会議で…</p>
+</article>
+
+
+<article>
+<h2><a href="https://zenn.dev/prizmprograms/articles/excel-run-crash-64bit" rel="noopener nofollow" target="_blank">64bit の Excel が Application.Run で落ちるバグ</a></h2>
+<div class="meta">2026-12-11 ・ Zenn トレンド</div>
+<div class="note"><strong>miyasyuのコメント:</strong> 64bit版Excelで、呼ばれた関数が途中終了するとExcel自体が落ちるという厄介なバグ。外部からApplication.Runを呼ぶ仕組みがある現場は、回避策(As Objectにするなど)を確認しておきたい。</div>
+<p>この記事は Excel-Fun.xls* Advent Calendar 2026 の 11 日目の記事です。 次の条件がそろっているとき、Run で呼んだ関数を途中で終了すると、呼ばれた Excel が落ちます。 64bit 版の Excel 別のプログラム (VBA や PowerShell など) から、As Excel.Application のように型を決めて動かしている 呼んだ関数が文…</p>
+</article>
+
+
+<article>
+<h2><a href="https://zenn.dev/bita/articles/504ba1c06f18f3" rel="noopener nofollow" target="_blank">DGX Spark2台でDeepSeek-V4.1-Flashを高速化した記録</a></h2>
+<div class="meta">2026-12-10 ・ Zenn トレンド</div>
+<div class="note"><strong>miyasyuのコメント:</strong> 実測値が丁寧な記録。1人利用で約51から約98tok/sと速度が約1.9倍になっても品質を保つ一方、再現性テストに失敗した施策は不採用にした判断が信頼できる。</div>
+<p>この記事は bitA Advent Calendar 2026 9日目の記事です。 社内向けコーディング支援基盤（bita-code claude）の推論サーバーを9世代（v1〜v9）にわたって高速化しました。対象は2台のNVIDIA DGX Spark（GB10、アーキテクチャSM121）で動かすDeepSeek-V4.1-Flash-1017-EXL3-2.9bpwです。最終的に単体・複数人の…</p>
+</article>
+
+
+<article>
+<h2><a href="https://zenn.dev/microcms/articles/b46c5028f73452" rel="noopener nofollow" target="_blank">人類とAIにuseEffectは早すぎたのでLintで禁止した</a></h2>
+<div class="meta">2026-12-10 ・ Zenn トレンド</div>
+<div class="note"><strong>miyasyuのコメント:</strong> ルールファイルやレビューでは防げなかったので、Lintで機械的に禁止したという判断に説得力がある。エラーメッセージに代わりのフック名を書き、AIが正しい手段を選べるようにしたのが上手い。</div>
+<p>弊社が開発しているmicroCMSというプロダクトでは、管理画面にReactを使用しています。 このReactにはuseEffectというAPIがありますが、うまく扱うためには絶妙な判断を要し、Reactの習熟度を測るためにも使えるほど扱いが難しいAPIです。 このAIエージェント全盛の時代に、人間にとってもAIエージェントにとっても扱いが難しいuseEffectを、レビューや心がけで正しく使わせ…</p>
+</article>
+
+
+<article>
+<h2><a href="https://www.publickey1.jp/blog/26/aisdlc2026.html" rel="noopener nofollow" target="_blank">「AIの急速な進展により、ソフトウェア開発ライフサイクル（SDLC）が再構築される。米ガートナーが2026年以後のソフトウェアエンジニアリングの重要トレンドを予想</a></h2>
+<div class="meta">2026-12-10 ・ Publickey</div>
+<div class="note"><strong>miyasyuのコメント:</strong> ハーネスエンジニアリングやエージェントサンドボックスなど、6項目の整理が分かりやすい。モデル選びより、組織の知識やガバナンスへの適用が重要になるという見立ては、現場の実感に近い。</div>
+<p>米国の調査会社ガートナーは、2026年以後におけるソフトウェアエンジニアリングの戦略的技術に関する重要なトレンドを予想した「Gartner Identifies the Top Strategic Technology Trends in ...</p>
 </article>
 
 
@@ -75,118 +187,6 @@ footer{color:var(--mute);font-size:.8rem;margin-top:32px}
 <div class="meta">2026-12-13 ・ Zenn トレンド</div>
 
 <p>この記事は、Snowflake Partner Champion Advent Calendar 2026 の13日目の記事です。 こんにちは。ナウキャストでデータエンジニアをしている島尻です。 普段はSnowflakeを中心としたデータ基盤構築をお客様向けに構築する仕事をしています。 Snowflake上のデータを業務で使ってもらう際、BIツール等からの参照だけでなく、データを画面から絞り込んで…</p>
-</article>
-
-
-<article>
-<h2><a href="https://zenn.dev/hrtki/articles/aws-microcredentials-strategy" rel="noopener nofollow" target="_blank">【一発合格】AWS Microcredentialsの全冠に向けた勉強法と受験のコツ</a></h2>
-<div class="meta">2026-12-13 ・ Zenn トレンド</div>
-
-<p>2027年度からJapan All AWS Credentials Engineersのクライテリアとして、AWS Microcredentials(全10種)の取得が追加されたため、早速全冠してきました！ 全試験を何とか一発で合格できましたので、勉強法(対策方法)、受験のコツ、各試験の難易度について共有していきたいと思います。 共有の前に、簡単に筆者のスペックです。 いわゆるつよつよのエンジニア…</p>
-</article>
-
-
-<article>
-<h2><a href="https://zenn.dev/nttdata_tech/articles/2bb03e9ae0b0c6" rel="noopener nofollow" target="_blank">LLMとVLAの推論を解剖する ― Token生成からAction生成へ</a></h2>
-<div class="meta">2026-12-13 ・ Zenn トレンド</div>
-
-<p>この記事は「AIハッカソン・もぐもぐ勉強会 X Tokenomics Advent Calendar 2026」の13日目の記事です。 現在は、大規模言語モデル（LLM）の推論機能をAPI経由で提供する基盤の開発・運用に携わっています。以前ロボットに関する研究をしていたこともあり、近年注目されているPhysical AIにも関心を持っています。 生成AIの活用領域はデジタル空間からロボットなどの物…</p>
-</article>
-
-
-<article>
-<h2><a href="https://zenn.dev/microsoft/articles/261212-lean-at-zennfess" rel="noopener nofollow" target="_blank">#Zennfes Autumn 2026 で登壇しました (Lean 入門 + local LLM)</a></h2>
-<div class="meta">2026-12-12 ・ Zenn トレンド</div>
-
-<p>16/12/12(土) の今日、Zennfes Autumn 2026 で登壇の機会を頂きました！ 200 人の会場で、最近ハマってる Lean やローカル LLM を使ったデモをさせていただきました。 ありがとうございました！ つかみ 自己紹介 (数学弱者のド文系の私が AI のおかげで数学にハマった) 最近の「AI が難問を証明した」ニュース Lean ってなに？ 高校数学で Lean 入門 …</p>
-</article>
-
-
-<article>
-<h2><a href="https://zenn.dev/s_yoshida/articles/context-switch-battle" rel="noopener nofollow" target="_blank">コンテキストスイッチとの戦い</a></h2>
-<div class="meta">2026-12-12 ・ Zenn トレンド</div>
-
-<p>この記事はGENDA Advent Calendar 2026の12日目の記事です。5分ほどで読めます。 今年新卒でGENDAに入社したエンジニアの吉田です。アドカレ前夜に夏休みの宿題を思い出しながらセコセコ書いてます。 普段の開発では、Claude Codeのセッションを複数並列で動かしています。しかし、私は三角食べができないほどの直列人間なので、並列数が増えるにつれ、画面や作業を切り替えること…</p>
-</article>
-
-
-<article>
-<h2><a href="https://zenn.dev/turing_motors/articles/60be102bac7cb4" rel="noopener nofollow" target="_blank">富岳を超えて：1000GPU超の計算基盤「Gaggle Cluster 2」を構成する技術</a></h2>
-<div class="meta">2026-12-11 ・ Zenn トレンド</div>
-
-<p>近年のAIの進歩を振り返ると、アルゴリズムやモデル構造の工夫と並んで、学習に投入できる計算量とデータ量が性能を大きく左右してきました。画像認識から自然言語処理、そして動画やロボティクスを扱う分野へと主戦場が広がるにつれて、必要とされる計算資源の桁は数年ごとに塗り替わっています。 我々チューリング株式会社は、カメラ映像のみからステアリングやアクセル、ブレーキといった運転操作を直接予測するE2E（En…</p>
-</article>
-
-
-<article>
-<h2><a href="https://zenn.dev/mediba/articles/75b93e3cbd04a2" rel="noopener nofollow" target="_blank">「とりあえずアップデート」で終わらせないために、脆弱性の影響判定エージェントの運用を始めてみる</a></h2>
-<div class="meta">2026-12-11 ・ Zenn トレンド</div>
-
-<p>新しい脆弱性が公開されたとき、「自分たちのサービスは影響を受けるのか」にすぐ答えられるでしょうか。 担当している領域なら答えられても、関わるシステムやチームが増えるほど、この問いには答えづらくなっていきます。 2026 年 10 月の PHP の脆弱性（CVE-2026-109618 / CVE-2026-109619）や、それに関連した情報漏洩のニュース以降、対応に忙しくされているエンジニアの方…</p>
-</article>
-
-
-<article>
-<h2><a href="https://zenn.dev/lambda_funtaro/articles/lean4-spec-and-impl-separation" rel="noopener nofollow" target="_blank">AI が書いたコードを人間はどこまで把握すべきか？ Lean 4 と PBT から考える「仕様と実装の分離」</a></h2>
-<div class="meta">2026-12-11 ・ Zenn トレンド</div>
-
-<p>AI が一瞬で何万行ものコードを生成する今、「そのコードのどこまでを人間が把握し、どこから先は読まなくていいのか」 を、経験的な祈りではなく論理的に切り分けられていますか？ 2026 年末、数学者のレヴェント・アルポゲ氏が Claude との協働で公開した リーマン予想の約 1,700 万行におよぶ Lean 4 証明（や直後の ABC 予想の命題定義 statements_only の公開）にお…</p>
-</article>
-
-
-<article>
-<h2><a href="https://zenn.dev/port_inc/articles/8dd023387b5d0a" rel="noopener nofollow" target="_blank">社内で毎週30分のAIキャッチアップ会を16回やって、やめた話</a></h2>
-<div class="meta">2026-12-11 ・ Zenn トレンド</div>
-
-<p>本記事は個人の見解であり、所属するポート株式会社の公式見解ではありません。 2026年4月から8月まで、社内で「AIキャッチアップ会」という勉強会を毎週開いていました。火曜の夕方に30分、最新のAI情報を自分がひたすら話す会です。全16回やって、8月末で終わりにしました。 この記事では、会の形、16回で話したこと、そしてやめた理由を書きます。 もともと一部のチームで、自分が最新のAI情報をひたすら…</p>
-</article>
-
-
-<article>
-<h2><a href="https://zenn.dev/karamage/articles/b43b54961559ea" rel="noopener nofollow" target="_blank">地獄への道は、AI駆動開発の「非決定論×非決定論」で舗装されている</a></h2>
-<div class="meta">2026-12-11 ・ Zenn トレンド</div>
-
-<p>SDD（仕様駆動開発） 自然言語のマークダウン仕様書 自然言語メインのカスタムハーネス 実測に基づかない敵対的レビュー 人間による全行コードレビュー これらには、共通の1つの構造的欠陥を抱えています その欠陥とは 非決定論的なLLMの上に、非決定論的な仕様書と非決定論的なレビューを直列に積み上げる 「非決定論の掛け算」をしていることです。 みんな良かれと思って安全のために工程やルールを足したつもり…</p>
-</article>
-
-
-<article>
-<h2><a href="https://zenn.dev/wisevine/articles/637e3bc236fcb5" rel="noopener nofollow" target="_blank">Claude Code でプロジェクトの業務知識をためて、探す時間を考える時間に変えている</a></h2>
-<div class="meta">2026-12-11 ・ Zenn トレンド</div>
-
-<p>あれ、それって前の会議で決まってましたっけ？ プロジェクトの打ち合わせで、何度この一言を口にしたか分かりません。自分で聞いておいて、自分でも見つけられない。 WiseVine で自治体向けシステムの導入プロジェクトでリーダー（PL）をしている池本です。ここ数か月で、探す時間が減り、考える時間が増えました。仕事がどう変わったか、そのために記録の残し方をどう変えたかを書きます。例はすべて作り話の会議で…</p>
-</article>
-
-
-<article>
-<h2><a href="https://zenn.dev/prizmprograms/articles/excel-run-crash-64bit" rel="noopener nofollow" target="_blank">64bit の Excel が Application.Run で落ちるバグ</a></h2>
-<div class="meta">2026-12-11 ・ Zenn トレンド</div>
-
-<p>この記事は Excel-Fun.xls* Advent Calendar 2026 の 11 日目の記事です。 次の条件がそろっているとき、Run で呼んだ関数を途中で終了すると、呼ばれた Excel が落ちます。 64bit 版の Excel 別のプログラム (VBA や PowerShell など) から、As Excel.Application のように型を決めて動かしている 呼んだ関数が文…</p>
-</article>
-
-
-<article>
-<h2><a href="https://zenn.dev/bita/articles/504ba1c06f18f3" rel="noopener nofollow" target="_blank">DGX Spark2台でDeepSeek-V4.1-Flashを高速化した記録</a></h2>
-<div class="meta">2026-12-10 ・ Zenn トレンド</div>
-
-<p>この記事は bitA Advent Calendar 2026 9日目の記事です。 社内向けコーディング支援基盤（bita-code claude）の推論サーバーを9世代（v1〜v9）にわたって高速化しました。対象は2台のNVIDIA DGX Spark（GB10、アーキテクチャSM121）で動かすDeepSeek-V4.1-Flash-1017-EXL3-2.9bpwです。最終的に単体・複数人の…</p>
-</article>
-
-
-<article>
-<h2><a href="https://zenn.dev/microcms/articles/b46c5028f73452" rel="noopener nofollow" target="_blank">人類とAIにuseEffectは早すぎたのでLintで禁止した</a></h2>
-<div class="meta">2026-12-10 ・ Zenn トレンド</div>
-
-<p>弊社が開発しているmicroCMSというプロダクトでは、管理画面にReactを使用しています。 このReactにはuseEffectというAPIがありますが、うまく扱うためには絶妙な判断を要し、Reactの習熟度を測るためにも使えるほど扱いが難しいAPIです。 このAIエージェント全盛の時代に、人間にとってもAIエージェントにとっても扱いが難しいuseEffectを、レビューや心がけで正しく使わせ…</p>
-</article>
-
-
-<article>
-<h2><a href="https://www.publickey1.jp/blog/26/aisdlc2026.html" rel="noopener nofollow" target="_blank">「AIの急速な進展により、ソフトウェア開発ライフサイクル（SDLC）が再構築される。米ガートナーが2026年以後のソフトウェアエンジニアリングの重要トレンドを予想</a></h2>
-<div class="meta">2026-12-10 ・ Publickey</div>
-
-<p>米国の調査会社ガートナーは、2026年以後におけるソフトウェアエンジニアリングの戦略的技術に関する重要なトレンドを予想した「Gartner Identifies the Top Strategic Technology Trends in ...</p>
 </article>
 
 
@@ -238,7 +238,7 @@ footer{color:var(--mute);font-size:.8rem;margin-top:32px}
 </article>
 
 
-<footer>最終更新: 2026-12-14 07:58 JST ・ <a href="https://miyasyu1113-a11y.github.io/tech-digest/feed.xml">RSS</a><br>
+<footer>最終更新: 2026-12-14 08:12 JST ・ <a href="https://miyasyu1113-a11y.github.io/tech-digest/feed.xml">RSS</a><br>
 当サイトは広告・アフィリエイトリンクを含む場合があります。記事の著作権は各配信元に帰属します。</footer>
 </main>
 </body>
