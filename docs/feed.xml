@@ -159,6 +159,78 @@
 </item>
 
 <item>
+<title>AWS、Azure、Google Cloudが相次いでNATO（北大西洋条約機構）の機密情報を扱える認証獲得</title>
+<link>https://www.publickey1.jp/blog/26/awsazuregoogle_cloudnato.html</link>
+<guid isPermaLink="false">0c901aa32c</guid>
+<pubDate>2026-12-15T00:32:13+09:00</pubDate>
+<description>AWSとMicrosoft Azure、Google Cloudはそれぞれ、NATO（北大西洋条約機構）の制限付き機密情報を扱う承認を得たと相次いで発表しました。 AWSは今年（2026年）9月にこの承認を取得しており、Microsoft ...</description>
+</item>
+
+<item>
+<title>Webサイトをアプリ化する「インストール」ボタンを簡単に作れる「Web Install API」がChrome/Edgeで利用可能に</title>
+<link>https://www.publickey1.jp/blog/26/webweb_install_apichromeedge.html</link>
+<guid isPermaLink="false">dfee7d085d</guid>
+<pubDate>2026-12-15T00:29:38+09:00</pubDate>
+<description>11月中旬にリリースされたGoogle ChromeとMicrosoft Edge（およびChromium派生の主要なWebブラウザ）には、WebサイトやWebアプリケーションをボタンひとつで単体アプリとしてインストール可能にする「Web ...</description>
+</item>
+
+<item>
+<title>KagglerのためのSRE入門</title>
+<link>https://zenn.dev/pomcho555/articles/dda506eb3b45e6</link>
+<guid isPermaLink="false">9def7b732f</guid>
+<pubDate>2026-12-14T21:41:45+09:00</pubDate>
+<description>Kaggleにいるデータサイエンティストやアナリスト、AIエンジニアの方と話していると、そもそもSREやDevOpsという職種を知らないというケースによく出会います。どちらもコンピュータサイエンスに近い領域ですが、実際にデータを分析してモデルを作る人たちと、その基盤を作って動かし続ける人たちのあいだには、意外と接点がないものだと気づきました。 ソフトウェアエンジニアとAIエンジニアのあいだでは人材…</description>
+</item>
+
+<item>
+<title>【Claude Code Remote Control】通勤中に働く分身</title>
+<link>https://zenn.dev/upgradetech/articles/3fc9b899552c25</link>
+<guid isPermaLink="false">91af11cc44</guid>
+<pubDate>2026-12-14T15:15:12+09:00</pubDate>
+<description>この記事で扱うバージョン・環境 Claude Code 2.1.340（macOS 26.7.3、iPhoneのClaudeアプリ） Remote Control の公式ドキュメント： claude remote-control が追加されたのは Claude Code 2.1.51（CHANGELOG） Claude Code はアップデートが速いので、最新の挙動は公式ドキュメントで確認してくだ…</description>
+</item>
+
+<item>
+<title>ID管理基盤とパスキー認証の2つの実装パターン ― Restore Credentials対応を考える</title>
+<link>https://zenn.dev/mixi/articles/fca5c82114039e</link>
+<guid isPermaLink="false">6d91958744</guid>
+<pubDate>2026-12-14T11:57:04+09:00</pubDate>
+<description>ritouです。 前回の記事はDigital Identity技術勉強会 #iddance Advent Calendar 2026の記事として書きました。 おかげさまで枠が埋まっているので、今回の記事は会社の方のアドカレに参加します。 前回は、Restore CredentialsとパスキーがWebAuthnという共通のプロトコル基盤を持ち、サーバー側の登録・認証エンドポイントを共有できることを…</description>
+</item>
+
+<item>
+<title>GitHubの設定画面をポチポチする生活から卒業する</title>
+<link>https://zenn.dev/tmknom/articles/repository-configurator</link>
+<guid isPermaLink="false">c7f3fcc641</guid>
+<pubDate>2026-12-14T11:52:59+09:00</pubDate>
+<description>リポジトリ設定を宣言的に管理する「reco」というCLIツールを作ったので紹介します。 GitHubでリポジトリを作ると、最初にいろいろ設定します。たとえばマージ後のブランチ自動削除や、実行可能なアクションの制限などです。設定画面を開いてポチポチするだけですが、リポジトリを作るたびに同じことをしています。メンドクサイです。 さらにゲンナリするのが、GitHubの機能拡張への追従です。昨今はサプライ…</description>
+</item>
+
+<item>
+<title>60超の事業・約6,500テーブルを支えるDMMのデータ基盤、OKFとモノレポでメタデータ管理を始めました</title>
+<link>https://zenn.dev/dmmdata/articles/dmm-metadata-management</link>
+<guid isPermaLink="false">33093093f8</guid>
+<pubDate>2026-12-14T11:42:05+09:00</pubDate>
+<description>この記事はDMM Data Blog Advent Calendar 2026 の14日目の記事です。 こんにちは、合同会社DMM.comでデータエンジニアをしている青木です！ 1年後にこの構成のまま運用しているかは正直わかりません。 ただ、大規模なデータ基盤にAIエージェントを繋ごうとしたとき、今まさにぶつかっている設計と悩みの現在地をそのまま書き残しておこうと思います。 60を超える事業のデー…</description>
+</item>
+
+<item>
+<title>RustとJavaScriptで学ぶWASI 0.3のstream入門</title>
+<link>https://zenn.dev/chikoski/articles/wasi-0-3-stream-intro</link>
+<guid isPermaLink="false">3cca5eb915</guid>
+<pubDate>2026-12-14T09:40:06+09:00</pubDate>
+<description>WASI 0.3ではComponent Modelの第一級の型としてstreamが導入されました。この記事ではRustで実装したゲストコンポーネントとJavaScriptのホストを連携させるベンチマークサンプルを使い、単方向ストリームの基本的な扱い方を解説します。 サンプルコードの全体はGitHubのwasm-streamディレクトリに配置しています。このサンプルが扱う要素は次の4点です。 ゲスト…</description>
+</item>
+
+<item>
+<title>Playwright で操作マニュアルを自動生成する (1/3) — 設計編：マニュアル修正の手間を 3 つに分けて仕組みで軽減する</title>
+<link>https://zenn.dev/motowo/articles/playwright-manual-auto-generation-1</link>
+<guid isPermaLink="false">b7cb238078</guid>
+<pubDate>2026-12-14T08:00:07+09:00</pubDate>
+<description>アプリの画面を変えたとき、操作マニュアルのスクリーンショットを撮り直し、説明を書き直した経験はないでしょうか。 たとえば、設定画面の「保存」ボタンを「変更を保存」に改名し、画面の下から上へ移したとします。プログラムの変更は数行でも、マニュアルでは、そのボタンが写ったスクリーンショットをすべて撮り直して赤枠を描き直し、「保存を押すと」と書いた説明を探して直します。どこを直すかは、プログラムの差分を見…</description>
+</item>
+
+<item>
 <title>Snowflake App Runtimeでアプリを作る時のつまずきポイント</title>
 <link>https://zenn.dev/finatext/articles/snowflake-app-runtime-pit-traps</link>
 <guid isPermaLink="false">c6b5d3f099</guid>
@@ -172,46 +244,6 @@
 <guid isPermaLink="false">6bd7555659</guid>
 <pubDate>2026-12-08T00:16:33+09:00</pubDate>
 <description>米SalesforceとOpenAIは提携を強化し、両社のプロダクトを統合した「ChatGPTforce」を発表しました。 ChatGPTforceは、ChatGPTにヘッドレスのSalesforceを直接組み込んだものです。OpenAIの...</description>
-</item>
-
-<item>
-<title>Kubernetes上で仮想マシンを扱える「KubeVirt」、十分成熟したとしてCNCFの卒業プロジェクトに。今後もGPU対応改善や機密機能など強化継続</title>
-<link>https://www.publickey1.jp/blog/26/kuberneteskubevirtcncfgpu.html</link>
-<guid isPermaLink="false">a551a6a918</guid>
-<pubDate>2026-12-08T00:14:26+09:00</pubDate>
-<description>Cloud Native Computing Foundation（CNCF）は、Kubernetes上でコンテナと同じように仮想マシンを扱える「KubeVirt」が十分成熟した段階に入ったとして、卒業プロジェクトになったことを発表しました...</description>
-</item>
-
-<item>
-<title>ミッチェル・ハシモト氏が開発を主導するターミナルマルチプレクサ「Rex」Mac版が正式リリース、Windows版もアーリーアクセスで提供開始</title>
-<link>https://www.publickey1.jp/blog/26/rexmacwindows.html</link>
-<guid isPermaLink="false">3a4e718d0c</guid>
-<pubDate>2026-12-07T01:01:51+09:00</pubDate>
-<description>HashiCorpの共同創業者ミッチェル・ハシモト氏が現在CEO兼創業者を務めるSuperlogicalは、同社初のプロダクトとなるターミナルマルチプレクサ「Rex」のMac版を正式にリリースしました。 iOS版も提供が開始され、Windo...</description>
-</item>
-
-<item>
-<title>Next.js 16.5でGo言語によるWebアプリケーション開発が可能に。AI時代にはJS/TSの開発生産性だけでなく、コンパイル言語の効率性も重要に</title>
-<link>https://www.publickey1.jp/blog/26/nextjs_165gowebaijsts.html</link>
-<guid isPermaLink="false">8b641ee2db</guid>
-<pubDate>2026-12-07T00:58:21+09:00</pubDate>
-<description>Vercelは同社が開発するWebアプリケーションフレームワークの最新版となる「Next.js 16.5」をリリースしました。 Next.jsは、ReactをベースとしたオープンソースのWebアプリケーションフレームワークです。ルーティング...</description>
-</item>
-
-<item>
-<title>AWS、PostgreSQLのデータベースブランチ機能をプレビュー公開。オリジナルのデータベースのコピーを簡単に作成可能</title>
-<link>https://www.publickey1.jp/blog/26/awspostgresql.html</link>
-<guid isPermaLink="false">1c3c94f5a4</guid>
-<pubDate>2026-12-04T00:34:06+09:00</pubDate>
-<description>Amazon Web Servicesは、マネージドサービスとして提供しているAmazon Aurora PostgreSQLの新機能としてデータベースのブランチ作成機能をプレビュー公開しました。 Aurora PostgreSQL now...</description>
-</item>
-
-<item>
-<title>「AWS AI Factories」、顧客のデータセンターでClaudeやOpenAI ChatGPTを提供へ</title>
-<link>https://www.publickey1.jp/blog/26/aws_ai_factoriesclaudeopenai_chatgpt.html</link>
-<guid isPermaLink="false">aee3dc674d</guid>
-<pubDate>2026-12-04T00:29:28+09:00</pubDate>
-<description>Amazon Web Servicesは、顧客のデータセンターにAI基盤を構築する「AWS AI Factories」の新たなサービスとして、OpenAIとAnthropicが提供するAIモデルの対応を発表しました（OpenAIに関する発表...</description>
 </item>
 
 </channel>
