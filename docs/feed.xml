@@ -159,6 +159,70 @@
 </item>
 
 <item>
+<title>RISC-Vの命令セットアーキテクチャ、ISO/IEC国際標準として正式承認される</title>
+<link>https://www.publickey1.jp/blog/26/risc-visoiec.html</link>
+<guid isPermaLink="false">0ab829fddf</guid>
+<pubDate>2026-12-16T00:09:37+09:00</pubDate>
+<description>オープンなCPUアーキテクチャ「RISC-V」（リスクファイブ）の仕様策定と普及推進のための団体「RISC-V International」は、RISC-Vの命令セットアーキテクチャがISO/IEC国際標準として正式に承認されたことを明らか...</description>
+</item>
+
+<item>
+<title>日本国内のソフトウェアとクラウドサービスの市場規模、2029年には約6兆4000億円に。基幹業務アプリケーション市場が高成長を見込む。ITRが予想</title>
+<link>https://www.publickey1.jp/blog/26/202964000itr.html</link>
+<guid isPermaLink="false">0bc713ffa3</guid>
+<pubDate>2026-12-16T00:08:15+09:00</pubDate>
+<description>調査会社のアイ・ティ・アールは、日本国内のソフトウェアおよびクラウドサービス市場に関する予測を発表しました。 発表によると、日本国内のソフトウェアおよびクラウドサービスの市場規模は2024年時点で3兆6868億円。2026年が約4兆7700...</description>
+</item>
+
+<item>
+<title>useEffect は経験則に頼らず「外部システムとのやり取りのパターン」に応じて使おう</title>
+<link>https://zenn.dev/calloc134/articles/react-side-effect-patterns</link>
+<guid isPermaLink="false">44717cf3fe</guid>
+<pubDate>2026-12-15T19:41:22+09:00</pubDate>
+<description>皆さんこんにちは、かろっくです。 React を使っていて、useEffect の使いどころがいまいちわからないと思ったことはありませんか？ もしくは、「雰囲気で使ってるけど、どういうときに使うべきかを上手く解説できない」という人はいませんか？ それもそのはず、useEffect はそれ単体で覚えるよりも、react では 外部システムとのやり取りをどう書くかという観点で理解する方が、使いどころを…</description>
+</item>
+
+<item>
+<title>新卒でQAチームに配属されQAリードを任されたことで得られた学びと成長</title>
+<link>https://zenn.dev/wn_engineering/articles/860ac6c7c92239</link>
+<guid isPermaLink="false">f6f063516d</guid>
+<pubDate>2026-12-15T13:00:06+09:00</pubDate>
+<description>この記事は「ウェルスナビ アドベントカレンダー2026」の記事です こんにちは！！今年、2026年にウェルスナビに新卒で入社したQAエンジニアの高良です！ 配属されてから10月頭までは、ウェルスナビのコアサービスや、おつりで資産運用を行う「マメタス」といった既存サービスのテスト実施やテスト設計を担当してきました。 そして、現在は新規プロダクトのQAリードをしています。 本記事ではそんな私が、この半…</description>
+</item>
+
+<item>
+<title>半年前からCrashlyticsをほぼ開かなくなった話</title>
+<link>https://zenn.dev/kauche/articles/abd42586d7eff0</link>
+<guid isPermaLink="false">9007a5a861</guid>
+<pubDate>2026-12-15T12:55:18+09:00</pubDate>
+<description>この記事はカウシェAdvent Calendar 2026 2枚目の15日目の記事です。 こんにちはカウシェでエンジニアをしている自動化大好きなやましゅんです。 Crashlyticsでメトリクスチェックする作業は、開発経験やプロジェクト理解度にかなり依存する作業だと感じています。 そこでこの判断をAIで仕組み化し半年ほど運用してきたので、その仕組みと運用しながら変えてきたことをまとめます。 判定…</description>
+</item>
+
+<item>
+<title>プレゼンテーションの自己紹介に意図を持たせる</title>
+<link>https://zenn.dev/knowledgework/articles/cdca056bf193c0</link>
+<guid isPermaLink="false">1b26b9607f</guid>
+<pubDate>2026-12-15T12:00:09+09:00</pubDate>
+<description>こんにちは。ナレッジワークの munetoshi です。 この記事は KNOWLEDGE WORK Advent Calendar 2026 の 12/15 の記事です。 この記事では、技術カンファレンスのプレゼンテーションにおける「自己紹介スライド」の作り方について、私なりの考えを述べていきます。 自己紹介のスライドは、タイトルページの次、つまり 2 ページ目に置くのが典型的です。しかし、典型に…</description>
+</item>
+
+<item>
+<title>Snowflakeデータ分析基盤にdbtでデータコントラクトを実装する#1</title>
+<link>https://zenn.dev/dataheroes/articles/8499a9eb0b1179</link>
+<guid isPermaLink="false">3ee8ad665f</guid>
+<pubDate>2026-12-15T11:19:18+09:00</pubDate>
+<description>この記事はSnowflakeアドベントカレンダー(シリーズ2)の15日目の投稿です。 早速ですが、イベントログなどのようにプロダクトの成長とともに進化するデータを データ分析基盤（Snowflake）に取り込んで分析に使っていると、データソース側の変更にどうキャッチアップすればよいか、悩みます... データソース側がプロパティの形を変えると、取り込みや下流のモデルが静かに壊れる モバイルアプリは古…</description>
+</item>
+
+<item>
+<title>Playwright で操作マニュアルを自動生成する (2/3) — 実装編：1 つの内容定義からヘルプ・Markdown・画像を作る</title>
+<link>https://zenn.dev/motowo/articles/playwright-manual-auto-generation-2</link>
+<guid isPermaLink="false">50185ecfef</guid>
+<pubDate>2026-12-15T08:05:50+09:00</pubDate>
+<description>画面の文言を 1 か所変えると、アプリ内ヘルプと手順書と画像の 3 か所が古くなります。この回では、TypeScript の内容定義を 1 つだけ書き、そこからアプリ内ヘルプ・Markdown の手順書・赤枠と番号の付いたスクリーンショットの 3 つを作ります。撮影したい画面の状態は URL で再現し、Playwright で撮って注釈（赤枠と番号）を重ねます。公式の toHaveScreensh…</description>
+</item>
+
+<item>
 <title>AWS、Azure、Google Cloudが相次いでNATO（北大西洋条約機構）の機密情報を扱える認証獲得</title>
 <link>https://www.publickey1.jp/blog/26/awsazuregoogle_cloudnato.html</link>
 <guid isPermaLink="false">0c901aa32c</guid>
@@ -175,75 +239,11 @@
 </item>
 
 <item>
-<title>KagglerのためのSRE入門</title>
-<link>https://zenn.dev/pomcho555/articles/dda506eb3b45e6</link>
-<guid isPermaLink="false">9def7b732f</guid>
-<pubDate>2026-12-14T21:41:45+09:00</pubDate>
-<description>Kaggleにいるデータサイエンティストやアナリスト、AIエンジニアの方と話していると、そもそもSREやDevOpsという職種を知らないというケースによく出会います。どちらもコンピュータサイエンスに近い領域ですが、実際にデータを分析してモデルを作る人たちと、その基盤を作って動かし続ける人たちのあいだには、意外と接点がないものだと気づきました。 ソフトウェアエンジニアとAIエンジニアのあいだでは人材…</description>
-</item>
-
-<item>
-<title>【Claude Code Remote Control】通勤中に働く分身</title>
-<link>https://zenn.dev/upgradetech/articles/3fc9b899552c25</link>
-<guid isPermaLink="false">91af11cc44</guid>
-<pubDate>2026-12-14T15:15:12+09:00</pubDate>
-<description>この記事で扱うバージョン・環境 Claude Code 2.1.340（macOS 26.7.3、iPhoneのClaudeアプリ） Remote Control の公式ドキュメント： claude remote-control が追加されたのは Claude Code 2.1.51（CHANGELOG） Claude Code はアップデートが速いので、最新の挙動は公式ドキュメントで確認してくだ…</description>
-</item>
-
-<item>
-<title>ID管理基盤とパスキー認証の2つの実装パターン ― Restore Credentials対応を考える</title>
-<link>https://zenn.dev/mixi/articles/fca5c82114039e</link>
-<guid isPermaLink="false">6d91958744</guid>
-<pubDate>2026-12-14T11:57:04+09:00</pubDate>
-<description>ritouです。 前回の記事はDigital Identity技術勉強会 #iddance Advent Calendar 2026の記事として書きました。 おかげさまで枠が埋まっているので、今回の記事は会社の方のアドカレに参加します。 前回は、Restore CredentialsとパスキーがWebAuthnという共通のプロトコル基盤を持ち、サーバー側の登録・認証エンドポイントを共有できることを…</description>
-</item>
-
-<item>
-<title>GitHubの設定画面をポチポチする生活から卒業する</title>
-<link>https://zenn.dev/tmknom/articles/repository-configurator</link>
-<guid isPermaLink="false">c7f3fcc641</guid>
-<pubDate>2026-12-14T11:52:59+09:00</pubDate>
-<description>リポジトリ設定を宣言的に管理する「reco」というCLIツールを作ったので紹介します。 GitHubでリポジトリを作ると、最初にいろいろ設定します。たとえばマージ後のブランチ自動削除や、実行可能なアクションの制限などです。設定画面を開いてポチポチするだけですが、リポジトリを作るたびに同じことをしています。メンドクサイです。 さらにゲンナリするのが、GitHubの機能拡張への追従です。昨今はサプライ…</description>
-</item>
-
-<item>
-<title>60超の事業・約6,500テーブルを支えるDMMのデータ基盤、OKFとモノレポでメタデータ管理を始めました</title>
-<link>https://zenn.dev/dmmdata/articles/dmm-metadata-management</link>
-<guid isPermaLink="false">33093093f8</guid>
-<pubDate>2026-12-14T11:42:05+09:00</pubDate>
-<description>この記事はDMM Data Blog Advent Calendar 2026 の14日目の記事です。 こんにちは、合同会社DMM.comでデータエンジニアをしている青木です！ 1年後にこの構成のまま運用しているかは正直わかりません。 ただ、大規模なデータ基盤にAIエージェントを繋ごうとしたとき、今まさにぶつかっている設計と悩みの現在地をそのまま書き残しておこうと思います。 60を超える事業のデー…</description>
-</item>
-
-<item>
-<title>RustとJavaScriptで学ぶWASI 0.3のstream入門</title>
-<link>https://zenn.dev/chikoski/articles/wasi-0-3-stream-intro</link>
-<guid isPermaLink="false">3cca5eb915</guid>
-<pubDate>2026-12-14T09:40:06+09:00</pubDate>
-<description>WASI 0.3ではComponent Modelの第一級の型としてstreamが導入されました。この記事ではRustで実装したゲストコンポーネントとJavaScriptのホストを連携させるベンチマークサンプルを使い、単方向ストリームの基本的な扱い方を解説します。 サンプルコードの全体はGitHubのwasm-streamディレクトリに配置しています。このサンプルが扱う要素は次の4点です。 ゲスト…</description>
-</item>
-
-<item>
-<title>Playwright で操作マニュアルを自動生成する (1/3) — 設計編：マニュアル修正の手間を 3 つに分けて仕組みで軽減する</title>
-<link>https://zenn.dev/motowo/articles/playwright-manual-auto-generation-1</link>
-<guid isPermaLink="false">b7cb238078</guid>
-<pubDate>2026-12-14T08:00:07+09:00</pubDate>
-<description>アプリの画面を変えたとき、操作マニュアルのスクリーンショットを撮り直し、説明を書き直した経験はないでしょうか。 たとえば、設定画面の「保存」ボタンを「変更を保存」に改名し、画面の下から上へ移したとします。プログラムの変更は数行でも、マニュアルでは、そのボタンが写ったスクリーンショットをすべて撮り直して赤枠を描き直し、「保存を押すと」と書いた説明を探して直します。どこを直すかは、プログラムの差分を見…</description>
-</item>
-
-<item>
-<title>Snowflake App Runtimeでアプリを作る時のつまずきポイント</title>
-<link>https://zenn.dev/finatext/articles/snowflake-app-runtime-pit-traps</link>
-<guid isPermaLink="false">c6b5d3f099</guid>
-<pubDate>2026-12-13T09:45:44+09:00</pubDate>
-<description>この記事は、Snowflake Partner Champion Advent Calendar 2026 の13日目の記事です。 こんにちは。ナウキャストでデータエンジニアをしている島尻です。 普段はSnowflakeを中心としたデータ基盤構築をお客様向けに構築する仕事をしています。 Snowflake上のデータを業務で使ってもらう際、BIツール等からの参照だけでなく、データを画面から絞り込んで…</description>
-</item>
-
-<item>
-<title>OpenAI dotsと話すとSalesforceでの状況把握や見積もり作成など営業対応を実現、「ChatGPTforce」発表</title>
-<link>https://www.publickey1.jp/blog/26/openai_dotssalesforcechatgptforce.html</link>
-<guid isPermaLink="false">6bd7555659</guid>
-<pubDate>2026-12-08T00:16:33+09:00</pubDate>
-<description>米SalesforceとOpenAIは提携を強化し、両社のプロダクトを統合した「ChatGPTforce」を発表しました。 ChatGPTforceは、ChatGPTにヘッドレスのSalesforceを直接組み込んだものです。OpenAIの...</description>
+<title>Claude Codeに作らせた300のbot、運用したら一週間で一千万負けた話</title>
+<link>https://zenn.dev/kobao/articles/f94bc10f92f0ef</link>
+<guid isPermaLink="false">74d626e99d</guid>
+<pubDate>2026-12-14T23:27:22+09:00</pubDate>
+<description>本記事は、マケデコ Advent Calendar 2026の14日目の記事です。 こんにちは、塩辛botterです。 株と仮想通貨botterをやっているIT企業の会社員です。 最近はAIに学習されてしまいそうであまりポストしていませんが、Xもやっていますので、ぜひフォローしてください。 マケデコ Advent Calendar は3年連続の参戦です！ 良かったら過去の記事も見ていただけると嬉し…</description>
 </item>
 
 </channel>
