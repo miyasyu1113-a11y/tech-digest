@@ -350,5 +350,77 @@
   "summary": "調査会社のアイ・ティ・アールは、日本国内のソフトウェアおよびクラウドサービス市場に関する予測を発表しました。 発表によると、日本国内のソフトウェアおよびクラウドサービスの市場規模は2024年時点で3兆6868億円。2026年が約4兆7700...",
   "source": "Publickey",
   "date": "2026-12-16T00:08:15+09:00"
+ },
+ {
+  "id": "df794d4af9",
+  "title": "Two-TowerモデルとElasticsearchで実現する検索結果のパーソナライズ",
+  "url": "https://zenn.dev/dmmdata/articles/d5992a0ac55087",
+  "summary": "この記事はDMM Data Blog Advent Calendar 2026 の16日目の記事です。 データサイエンス&AIグループで検索改善を担当している植田です。 私たちは検索結果のおすすめ順を改善するため、検索キーワードと作品のマッチング精度の向上や、ユーザーの好みに応じた表示順のパーソナライズに取り組んでいます。 今回は、Two-Towerモデルで作成したベクトルをElasticsear…",
+  "source": "Zenn トレンド",
+  "date": "2026-12-16T16:56:24+09:00"
+ },
+ {
+  "id": "9b5af7acef",
+  "title": "C# の object に不正な参照を格納したときの .NET GC の挙動",
+  "url": "https://zenn.dev/aakei/articles/dotnet-invalid-object-reference",
+  "summary": "この記事は C# Advent Calendar 2026 の 16 日目の記事です。 この記事は、C# と .NET ランタイムの挙動を調べる実験です。値型と参照型の再解釈は Microsoft の unsafe コードの指針で未定義動作とされています。各ケースは異常終了を想定して独立した子プロセスで実行しました。 C 言語で書かれた処理系では、ポインタのアラインメントで空いた下位ビットや最上位…",
+  "source": "Zenn トレンド",
+  "date": "2026-12-16T16:31:41+09:00"
+ },
+ {
+  "id": "4990cd449a",
+  "title": "人間のレビューに頼らずに、Python 4,000行を2週間で TypeScript に移植した",
+  "url": "https://zenn.dev/bita/articles/5b4537891fd9cb",
+  "summary": "この記事は bitA Advent Calendar 2026 14日目の記事です。 私は有料ライブ・VOD配信やグッズ販売をしているウェブアプリのシステムを開発する業務に関わっています。新規機能はTypeScriptで実装されており、システム全体の大部分はTypeScriptで書かれているのですが、実装された配信チケットやグッズ販売の機能の中には、Pythonを用いてAPIサーバーが実装されてい…",
+  "source": "Zenn トレンド",
+  "date": "2026-12-16T12:35:27+09:00"
+ },
+ {
+  "id": "7427b9973c",
+  "title": "E2EをAIに丸投げする前の整備",
+  "url": "https://zenn.dev/levtech/articles/c022b2c9d5c019",
+  "summary": "この記事は レバテック開発部 Advent Calendar 2026 16日目の記事です。 E2Eテストを書く量は増やしたい。AIに丸投げすれば増える。ただし、書かせたものを人が確かめ、テストが失敗したら人が直すのでは、丸投げしたことにならない。作り方の取り決めを、文書に書いて読んでもらうものから、守られていなければエラーとして出るものに移すしかない。 E2Eテストには規約がある。「テストケース…",
+  "source": "Zenn トレンド",
+  "date": "2026-12-16T12:00:06+09:00"
+ },
+ {
+  "id": "30d225416a",
+  "title": "『エンジニアのための自己管理入門』はいつか燃え尽きてしまうあなたのための一冊",
+  "url": "https://zenn.dev/levtech/articles/for-you-who-will-burn-out-someday",
+  "summary": "こんにちは。レバテック開発部のもりたです。 『エンジニアのための自己管理入門』を読んでめっちゃよかったので、感想を書きます。Amazonの購入リンクはこちら。 書籍には出会うべきタイミングというのがあるんだけど、この書籍にふたたび出会えたのは私にとって僥倖だった。 本書は今年の6月に発売され、発売日に私は買っていたものの、なんだか参考文献が多すぎるなとか思って読むのをやめていた。本当は読みたかった…",
+  "source": "Zenn トレンド",
+  "date": "2026-12-16T10:19:45+09:00"
+ },
+ {
+  "id": "b54f403ef3",
+  "title": "決済画面のリニューアルで、コミットの95.3%がAIとの共著になった話",
+  "url": "https://zenn.dev/ryh_nkmr/articles/3b86c0bc90c06a",
+  "summary": "この記事は、MOSH Advent Calendar 2026 の16日目の記事です。 はじめまして！MOSHのPaymentチームでエンジニアをしている中村です。 今年の後半は、主に決済画面のリニューアルに取り組んでいました。 MOSHでサービスを購入する際の商品ページから、購入情報の入力、確認、決済完了までの一連の画面を、既存のフロントエンドから新しい構成に移行するプロジェクトです。 MOSH…",
+  "source": "Zenn トレンド",
+  "date": "2026-12-16T00:38:50+09:00"
+ },
+ {
+  "id": "0996b5a3c8",
+  "title": "AIで仕事は速くなったのに、なぜ私たちは疲れるのか",
+  "url": "https://zenn.dev/mkj/articles/f7dd45ec09a336",
+  "summary": "こんにちは、株式会社松尾研究所の大西です。 本記事は、松尾研究所 Advent Calendar 2026の記事です。 先日、社内のSlackでこんなことを投稿しました。 図1：この記事のきっかけになった、Slackへの投稿。 仕事は速く進むようになったのに、楽になった感じがしない。常にアクセルを踏んでいるような感覚。 受け取る情報や判断する回数が増えたことが、疲れにつながっているのではないかと考…",
+  "source": "Zenn トレンド",
+  "date": "2026-12-16T00:00:08+09:00"
+ },
+ {
+  "id": "d16619eed4",
+  "title": "GitHub、プルリクエストに画像や図、グラフなどを添付できる新機能「Pull request artifacts」をパブリックプレビュー公開",
+  "url": "https://www.publickey1.jp/blog/26/githubpull_request_artifacts.html",
+  "summary": "GitHubは、プルリクエストの理解を助けるために画像や図、グラフなどを添付できる新機能「Pull request artifacts」をパブリックプレビューとして公開しました。 Pull requests now include an A...",
+  "source": "Publickey",
+  "date": "2026-12-17T00:28:18+09:00"
+ },
+ {
+  "id": "e839cec374",
+  "title": "HashiCorpの「HCP Terraform」、サービス停止からようやく回復。提供ソフトウェアについても問題ないと",
+  "url": "https://www.publickey1.jp/blog/26/hashicorphcp_terraform.html",
+  "summary": "IBM傘下のHashiCorpは、12月8日から発生していた社内システムやクラウドサービスへの外部からの侵入の疑いについて調査と検証が完了したとし、クラウドサービスおよびソフトウェアの提供について再開したことを明らかにしました。 Hashi...",
+  "source": "Publickey",
+  "date": "2026-12-17T00:26:27+09:00"
  }
 ]

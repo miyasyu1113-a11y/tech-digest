@@ -159,6 +159,70 @@
 </item>
 
 <item>
+<title>GitHub、プルリクエストに画像や図、グラフなどを添付できる新機能「Pull request artifacts」をパブリックプレビュー公開</title>
+<link>https://www.publickey1.jp/blog/26/githubpull_request_artifacts.html</link>
+<guid isPermaLink="false">d16619eed4</guid>
+<pubDate>2026-12-17T00:28:18+09:00</pubDate>
+<description>GitHubは、プルリクエストの理解を助けるために画像や図、グラフなどを添付できる新機能「Pull request artifacts」をパブリックプレビューとして公開しました。 Pull requests now include an A...</description>
+</item>
+
+<item>
+<title>HashiCorpの「HCP Terraform」、サービス停止からようやく回復。提供ソフトウェアについても問題ないと</title>
+<link>https://www.publickey1.jp/blog/26/hashicorphcp_terraform.html</link>
+<guid isPermaLink="false">e839cec374</guid>
+<pubDate>2026-12-17T00:26:27+09:00</pubDate>
+<description>IBM傘下のHashiCorpは、12月8日から発生していた社内システムやクラウドサービスへの外部からの侵入の疑いについて調査と検証が完了したとし、クラウドサービスおよびソフトウェアの提供について再開したことを明らかにしました。 Hashi...</description>
+</item>
+
+<item>
+<title>Two-TowerモデルとElasticsearchで実現する検索結果のパーソナライズ</title>
+<link>https://zenn.dev/dmmdata/articles/d5992a0ac55087</link>
+<guid isPermaLink="false">df794d4af9</guid>
+<pubDate>2026-12-16T16:56:24+09:00</pubDate>
+<description>この記事はDMM Data Blog Advent Calendar 2026 の16日目の記事です。 データサイエンス&amp;AIグループで検索改善を担当している植田です。 私たちは検索結果のおすすめ順を改善するため、検索キーワードと作品のマッチング精度の向上や、ユーザーの好みに応じた表示順のパーソナライズに取り組んでいます。 今回は、Two-Towerモデルで作成したベクトルをElasticsear…</description>
+</item>
+
+<item>
+<title>C# の object に不正な参照を格納したときの .NET GC の挙動</title>
+<link>https://zenn.dev/aakei/articles/dotnet-invalid-object-reference</link>
+<guid isPermaLink="false">9b5af7acef</guid>
+<pubDate>2026-12-16T16:31:41+09:00</pubDate>
+<description>この記事は C# Advent Calendar 2026 の 16 日目の記事です。 この記事は、C# と .NET ランタイムの挙動を調べる実験です。値型と参照型の再解釈は Microsoft の unsafe コードの指針で未定義動作とされています。各ケースは異常終了を想定して独立した子プロセスで実行しました。 C 言語で書かれた処理系では、ポインタのアラインメントで空いた下位ビットや最上位…</description>
+</item>
+
+<item>
+<title>人間のレビューに頼らずに、Python 4,000行を2週間で TypeScript に移植した</title>
+<link>https://zenn.dev/bita/articles/5b4537891fd9cb</link>
+<guid isPermaLink="false">4990cd449a</guid>
+<pubDate>2026-12-16T12:35:27+09:00</pubDate>
+<description>この記事は bitA Advent Calendar 2026 14日目の記事です。 私は有料ライブ・VOD配信やグッズ販売をしているウェブアプリのシステムを開発する業務に関わっています。新規機能はTypeScriptで実装されており、システム全体の大部分はTypeScriptで書かれているのですが、実装された配信チケットやグッズ販売の機能の中には、Pythonを用いてAPIサーバーが実装されてい…</description>
+</item>
+
+<item>
+<title>E2EをAIに丸投げする前の整備</title>
+<link>https://zenn.dev/levtech/articles/c022b2c9d5c019</link>
+<guid isPermaLink="false">7427b9973c</guid>
+<pubDate>2026-12-16T12:00:06+09:00</pubDate>
+<description>この記事は レバテック開発部 Advent Calendar 2026 16日目の記事です。 E2Eテストを書く量は増やしたい。AIに丸投げすれば増える。ただし、書かせたものを人が確かめ、テストが失敗したら人が直すのでは、丸投げしたことにならない。作り方の取り決めを、文書に書いて読んでもらうものから、守られていなければエラーとして出るものに移すしかない。 E2Eテストには規約がある。「テストケース…</description>
+</item>
+
+<item>
+<title>『エンジニアのための自己管理入門』はいつか燃え尽きてしまうあなたのための一冊</title>
+<link>https://zenn.dev/levtech/articles/for-you-who-will-burn-out-someday</link>
+<guid isPermaLink="false">30d225416a</guid>
+<pubDate>2026-12-16T10:19:45+09:00</pubDate>
+<description>こんにちは。レバテック開発部のもりたです。 『エンジニアのための自己管理入門』を読んでめっちゃよかったので、感想を書きます。Amazonの購入リンクはこちら。 書籍には出会うべきタイミングというのがあるんだけど、この書籍にふたたび出会えたのは私にとって僥倖だった。 本書は今年の6月に発売され、発売日に私は買っていたものの、なんだか参考文献が多すぎるなとか思って読むのをやめていた。本当は読みたかった…</description>
+</item>
+
+<item>
+<title>決済画面のリニューアルで、コミットの95.3%がAIとの共著になった話</title>
+<link>https://zenn.dev/ryh_nkmr/articles/3b86c0bc90c06a</link>
+<guid isPermaLink="false">b54f403ef3</guid>
+<pubDate>2026-12-16T00:38:50+09:00</pubDate>
+<description>この記事は、MOSH Advent Calendar 2026 の16日目の記事です。 はじめまして！MOSHのPaymentチームでエンジニアをしている中村です。 今年の後半は、主に決済画面のリニューアルに取り組んでいました。 MOSHでサービスを購入する際の商品ページから、購入情報の入力、確認、決済完了までの一連の画面を、既存のフロントエンドから新しい構成に移行するプロジェクトです。 MOSH…</description>
+</item>
+
+<item>
 <title>RISC-Vの命令セットアーキテクチャ、ISO/IEC国際標準として正式承認される</title>
 <link>https://www.publickey1.jp/blog/26/risc-visoiec.html</link>
 <guid isPermaLink="false">0ab829fddf</guid>
@@ -175,75 +239,11 @@
 </item>
 
 <item>
-<title>useEffect は経験則に頼らず「外部システムとのやり取りのパターン」に応じて使おう</title>
-<link>https://zenn.dev/calloc134/articles/react-side-effect-patterns</link>
-<guid isPermaLink="false">44717cf3fe</guid>
-<pubDate>2026-12-15T19:41:22+09:00</pubDate>
-<description>皆さんこんにちは、かろっくです。 React を使っていて、useEffect の使いどころがいまいちわからないと思ったことはありませんか？ もしくは、「雰囲気で使ってるけど、どういうときに使うべきかを上手く解説できない」という人はいませんか？ それもそのはず、useEffect はそれ単体で覚えるよりも、react では 外部システムとのやり取りをどう書くかという観点で理解する方が、使いどころを…</description>
-</item>
-
-<item>
-<title>新卒でQAチームに配属されQAリードを任されたことで得られた学びと成長</title>
-<link>https://zenn.dev/wn_engineering/articles/860ac6c7c92239</link>
-<guid isPermaLink="false">f6f063516d</guid>
-<pubDate>2026-12-15T13:00:06+09:00</pubDate>
-<description>この記事は「ウェルスナビ アドベントカレンダー2026」の記事です こんにちは！！今年、2026年にウェルスナビに新卒で入社したQAエンジニアの高良です！ 配属されてから10月頭までは、ウェルスナビのコアサービスや、おつりで資産運用を行う「マメタス」といった既存サービスのテスト実施やテスト設計を担当してきました。 そして、現在は新規プロダクトのQAリードをしています。 本記事ではそんな私が、この半…</description>
-</item>
-
-<item>
-<title>半年前からCrashlyticsをほぼ開かなくなった話</title>
-<link>https://zenn.dev/kauche/articles/abd42586d7eff0</link>
-<guid isPermaLink="false">9007a5a861</guid>
-<pubDate>2026-12-15T12:55:18+09:00</pubDate>
-<description>この記事はカウシェAdvent Calendar 2026 2枚目の15日目の記事です。 こんにちはカウシェでエンジニアをしている自動化大好きなやましゅんです。 Crashlyticsでメトリクスチェックする作業は、開発経験やプロジェクト理解度にかなり依存する作業だと感じています。 そこでこの判断をAIで仕組み化し半年ほど運用してきたので、その仕組みと運用しながら変えてきたことをまとめます。 判定…</description>
-</item>
-
-<item>
-<title>プレゼンテーションの自己紹介に意図を持たせる</title>
-<link>https://zenn.dev/knowledgework/articles/cdca056bf193c0</link>
-<guid isPermaLink="false">1b26b9607f</guid>
-<pubDate>2026-12-15T12:00:09+09:00</pubDate>
-<description>こんにちは。ナレッジワークの munetoshi です。 この記事は KNOWLEDGE WORK Advent Calendar 2026 の 12/15 の記事です。 この記事では、技術カンファレンスのプレゼンテーションにおける「自己紹介スライド」の作り方について、私なりの考えを述べていきます。 自己紹介のスライドは、タイトルページの次、つまり 2 ページ目に置くのが典型的です。しかし、典型に…</description>
-</item>
-
-<item>
-<title>Snowflakeデータ分析基盤にdbtでデータコントラクトを実装する#1</title>
-<link>https://zenn.dev/dataheroes/articles/8499a9eb0b1179</link>
-<guid isPermaLink="false">3ee8ad665f</guid>
-<pubDate>2026-12-15T11:19:18+09:00</pubDate>
-<description>この記事はSnowflakeアドベントカレンダー(シリーズ2)の15日目の投稿です。 早速ですが、イベントログなどのようにプロダクトの成長とともに進化するデータを データ分析基盤（Snowflake）に取り込んで分析に使っていると、データソース側の変更にどうキャッチアップすればよいか、悩みます... データソース側がプロパティの形を変えると、取り込みや下流のモデルが静かに壊れる モバイルアプリは古…</description>
-</item>
-
-<item>
-<title>Playwright で操作マニュアルを自動生成する (2/3) — 実装編：1 つの内容定義からヘルプ・Markdown・画像を作る</title>
-<link>https://zenn.dev/motowo/articles/playwright-manual-auto-generation-2</link>
-<guid isPermaLink="false">50185ecfef</guid>
-<pubDate>2026-12-15T08:05:50+09:00</pubDate>
-<description>画面の文言を 1 か所変えると、アプリ内ヘルプと手順書と画像の 3 か所が古くなります。この回では、TypeScript の内容定義を 1 つだけ書き、そこからアプリ内ヘルプ・Markdown の手順書・赤枠と番号の付いたスクリーンショットの 3 つを作ります。撮影したい画面の状態は URL で再現し、Playwright で撮って注釈（赤枠と番号）を重ねます。公式の toHaveScreensh…</description>
-</item>
-
-<item>
-<title>AWS、Azure、Google Cloudが相次いでNATO（北大西洋条約機構）の機密情報を扱える認証獲得</title>
-<link>https://www.publickey1.jp/blog/26/awsazuregoogle_cloudnato.html</link>
-<guid isPermaLink="false">0c901aa32c</guid>
-<pubDate>2026-12-15T00:32:13+09:00</pubDate>
-<description>AWSとMicrosoft Azure、Google Cloudはそれぞれ、NATO（北大西洋条約機構）の制限付き機密情報を扱う承認を得たと相次いで発表しました。 AWSは今年（2026年）9月にこの承認を取得しており、Microsoft ...</description>
-</item>
-
-<item>
-<title>Webサイトをアプリ化する「インストール」ボタンを簡単に作れる「Web Install API」がChrome/Edgeで利用可能に</title>
-<link>https://www.publickey1.jp/blog/26/webweb_install_apichromeedge.html</link>
-<guid isPermaLink="false">dfee7d085d</guid>
-<pubDate>2026-12-15T00:29:38+09:00</pubDate>
-<description>11月中旬にリリースされたGoogle ChromeとMicrosoft Edge（およびChromium派生の主要なWebブラウザ）には、WebサイトやWebアプリケーションをボタンひとつで単体アプリとしてインストール可能にする「Web ...</description>
-</item>
-
-<item>
-<title>Claude Codeに作らせた300のbot、運用したら一週間で一千万負けた話</title>
-<link>https://zenn.dev/kobao/articles/f94bc10f92f0ef</link>
-<guid isPermaLink="false">74d626e99d</guid>
-<pubDate>2026-12-14T23:27:22+09:00</pubDate>
-<description>本記事は、マケデコ Advent Calendar 2026の14日目の記事です。 こんにちは、塩辛botterです。 株と仮想通貨botterをやっているIT企業の会社員です。 最近はAIに学習されてしまいそうであまりポストしていませんが、Xもやっていますので、ぜひフォローしてください。 マケデコ Advent Calendar は3年連続の参戦です！ 良かったら過去の記事も見ていただけると嬉し…</description>
+<title>AIで仕事は速くなったのに、なぜ私たちは疲れるのか</title>
+<link>https://zenn.dev/mkj/articles/f7dd45ec09a336</link>
+<guid isPermaLink="false">0996b5a3c8</guid>
+<pubDate>2026-12-16T00:00:08+09:00</pubDate>
+<description>こんにちは、株式会社松尾研究所の大西です。 本記事は、松尾研究所 Advent Calendar 2026の記事です。 先日、社内のSlackでこんなことを投稿しました。 図1：この記事のきっかけになった、Slackへの投稿。 仕事は速く進むようになったのに、楽になった感じがしない。常にアクセルを踏んでいるような感覚。 受け取る情報や判断する回数が増えたことが、疲れにつながっているのではないかと考…</description>
 </item>
 
 </channel>
