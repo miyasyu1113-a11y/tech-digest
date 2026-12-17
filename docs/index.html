@@ -183,6 +183,70 @@ footer{color:var(--mute);font-size:.8rem;margin-top:32px}
 
 
 <article>
+<h2><a href="https://zenn.dev/mierune/articles/cloudflare-workers-oidc-bindings" rel="noopener nofollow" target="_blank">Cloudflare Workers の OIDC Bindings を試してみる</a></h2>
+<div class="meta">2026-12-18 ・ Zenn トレンド</div>
+
+<p>Cloudflare から Workers 向けの OIDC Bindings（federated_credentials / oidc_tokens）が発表されました。 公式ブログのタイトルが「You can&#39;t leak an OIDC token your Worker never sees: OIDC bindings for Workers」で、そのままなんですが「Worker 自身が見…</p>
+</article>
+
+
+<article>
+<h2><a href="https://www.publickey1.jp/blog/26/webrailwayweb.html" rel="noopener nofollow" target="_blank">WebアプリホスティングのRailway、静的Webサイトのホスティングを無料で提供へ</a></h2>
+<div class="meta">2026-12-18 ・ Publickey</div>
+
+<p>Webアプリケーションのホスティングサービスを提供しているRailwayは、無料で静的Webサイトのホスティングを提供する新サービス「Railway Websites」を発表しました。 Introducing Railway Website...</p>
+</article>
+
+
+<article>
+<h2><a href="https://zenn.dev/nanasess/articles/cloudflare-mcp-claude" rel="noopener nofollow" target="_blank">Cloudflare 公式 MCP サーバーを Claude につないで、不正アクセスの調査を一度の質問で済ませる</a></h2>
+<div class="meta">2026-12-17 ・ Zenn トレンド</div>
+
+<p>この記事は Claude Code で執筆しています。 Cloudflare が公式に提供している MCP サーバー(https://mcp.cloudflare.com/mcp)を、Claude(claude.ai / Claude Desktop)につないでみました。 「example.net にはどんな不正アクセスが来ていますか?」と聞くだけで、Claude がセキュリティイベントを集計して…</p>
+</article>
+
+
+<article>
+<h2><a href="https://zenn.dev/pandanoir/articles/payment-token-official-name" rel="noopener nofollow" target="_blank">その個人情報、手放せます。住所を持たずに配送できる設計</a></h2>
+<div class="meta">2026-12-17 ・ Zenn トレンド</div>
+
+<p>昨今の漏洩祭りを考えると、個人情報は持てばもつほど危ないものになってきています。 「そうは言っても住所情報は配送のために保存しなきゃいけないじゃん」、僕もそう思っていました。 しかし、うまく設計すれば 住所情報を保存してなくても配送できます。 「クレカ番号を保存せずにクレカ決済する」一見魔法のようですが、これはすでに当たり前に行われています。決済トークンを使う 方法です。 最初にクレカを登録しても…</p>
+</article>
+
+
+<article>
+<h2><a href="https://zenn.dev/mattn/articles/64c542ce84e5db" rel="noopener nofollow" target="_blank">Fly.io の Free plan で Nostr リレーを 24 時間 365 日動かし続ける</a></h2>
+<div class="meta">2026-12-17 ・ Zenn トレンド</div>
+
+<p>実は僕は以前、SQLite を使った Nostr リレーを 2 年間動かし続けていた事があります。Litestream で S3 にバックアップしていたのですが、データベースが 8GB 近くまで太ると、コンテナが再起動する度にフルリストアが走り、これに時間が掛かる様になりました。しかもリストアしたデータがよく欠損していました。古いレコードを消していけば済む話ではあるのですが、その頃はリレーに預けら…</p>
+</article>
+
+
+<article>
+<h2><a href="https://zenn.dev/sumasate_tec/articles/learn-rdb-storage-management" rel="noopener nofollow" target="_blank">自作RDBで学ぶストレージ管理</a></h2>
+<div class="meta">2026-12-17 ・ Zenn トレンド</div>
+
+<p>スマサテのSaaS版Webアプリケーションの開発を担当している望月です。 最近、RDBの内部構造を理解するために、Database Design and Implementation という書籍を参考にしながらRustでSimpleDBを自作しています。 今回は書籍の第3章に登場するFile Managerを実装する中で、特に面白いなと思ったファイルとブロックの関係について整理していきたいと思いま…</p>
+</article>
+
+
+<article>
+<h2><a href="https://zenn.dev/aishift/articles/4cca1dab7c3ee6" rel="noopener nofollow" target="_blank">HCP Terraform のインシデントを受けて、やっておいて良かったこと、やっておけば良かったこと</a></h2>
+<div class="meta">2026-12-17 ・ Zenn トレンド</div>
+
+<p>こんにちは、@key60228です。 この記事は AI Shift Advent Calendar 2026 の17日目の記事です。 AI Shift では Terraform の実行環境として HCP Terraform を採用しています。 …そう、日本時間12月10日から急遽サービスを停止したあの HCP Terraform (旧 Terraform Cloud) です。 幸い日本時間12月1…</p>
+</article>
+
+
+<article>
+<h2><a href="https://zenn.dev/layerx/articles/be5fd4f2b8914d" rel="noopener nofollow" target="_blank">Ai Workforce のアラート調査をほぼ Bits AI に任せられるようになるまで</a></h2>
+<div class="meta">2026-12-17 ・ Zenn トレンド</div>
+
+<p>この記事は Datadog Advent Calendar 2026 の17日目の記事です。 こんにちは。LayerX の Ai Workforce 事業部で SRE をしている石田です。 前回の記事では、Datadog の Bits AI（以下、Bits）について9月に社内で取ったアンケートの結果を紹介しました。その中で気になったのが、Bits で調べたあと、どう対応すればいいか分からないという…</p>
+</article>
+
+
+<article>
 <h2><a href="https://www.publickey1.jp/blog/26/githubpull_request_artifacts.html" rel="noopener nofollow" target="_blank">GitHub、プルリクエストに画像や図、グラフなどを添付できる新機能「Pull request artifacts」をパブリックプレビュー公開</a></h2>
 <div class="meta">2026-12-17 ・ Publickey</div>
 
@@ -454,7 +518,7 @@ footer{color:var(--mute);font-size:.8rem;margin-top:32px}
 </article>
 
 
-<footer>最終更新: 2026-12-17 06:29 JST ・ <a href="https://miyasyu1113-a11y.github.io/tech-digest/feed.xml">RSS</a><br>
+<footer>最終更新: 2026-12-18 06:28 JST ・ <a href="https://miyasyu1113-a11y.github.io/tech-digest/feed.xml">RSS</a><br>
 当サイトは広告・アフィリエイトリンクを含む場合があります。記事の著作権は各配信元に帰属します。</footer>
 </main>
 </body>
