@@ -159,6 +159,66 @@
 </item>
 
 <item>
+<title>Rustでホットリロードを実現する仕組みを追う</title>
+<link>https://zenn.dev/uniquevision/articles/e1509097c79e8d</link>
+<guid isPermaLink="false">bb2187f8e9</guid>
+<pubDate>2026-12-18T18:40:47+09:00</pubDate>
+<description>Rustのコンパイル時間が長いことは周知の事実となりつつあるところですが、これはRustそのものの設計思想からくるものです。しかし実際に開発をするとなると、コンパイラの遅さは気になるところでしょう。そうなると、全体の再コンパイルを必要としないホットリロードが欲しくなってくる気がします。 Rustでホットリロードを実現する、hot_lib_reloaderという開発用のツールが存在します。cargo…</description>
+</item>
+
+<item>
+<title>エンジニアのLean入門ガイド ─ AIが書いたコードの正しさを、どうやって確かめる？</title>
+<link>https://zenn.dev/karamage/books/bd6fad78f81c42</link>
+<guid isPermaLink="false">7c0c247d68</guid>
+<pubDate>2026-12-18T17:40:17+09:00</pubDate>
+<description>「Leanがすごいらしい」と聞いてLeanの公式サイトを開いたものの、数学記号や型理論の用語を見てあまりの敷居の高さにそっとタブを閉じた経験はないでしょうか。
+
+本書は、TypeScriptやRust、Goなどで普段開発しているエンジニアのためのLean 4入門書です。純粋数学や圏論の知識は前提にしません。
+
+Leanは、プログラミング言語であると同時に、書いた主張が正しいことを機械的に確かめる「…</description>
+</item>
+
+<item>
+<title>AI駆動開発の認知負荷を下げるために自分がやっている工夫</title>
+<link>https://zenn.dev/choimake/articles/ai-dev-cognitive-load-tips</link>
+<guid isPermaLink="false">a9f0ca5fd1</guid>
+<pubDate>2026-12-18T13:25:45+09:00</pubDate>
+<description>こんにちは。今回は、AIを使ってソフトウェア開発を進める中で増え続ける「認知負荷」をどう下げているか、自分が実践している工夫や考え方について書いてみます。 この記事で想定しているのは、次のような開発現場です。 扱う情報の8割くらいがAIによって生成されており、人間が直接読むにはつらい量と粒度になっている タスクが常に100個ほど溜まっており、複数の実装やレビュー依頼を並列でさばかなければならない …</description>
+</item>
+
+<item>
+<title>ECS Fargate の踏み台に移行した話</title>
+<link>https://zenn.dev/levtech/articles/99358abbdbb87f</link>
+<guid isPermaLink="false">fed42ec739</guid>
+<pubDate>2026-12-18T12:00:06+09:00</pubDate>
+<description>この記事は レバテック開発部 Advent Calendar 2026 24日目の記事です。 SREチーム業務委託の丹羽です。 「AL2 のサポートが終わるけど、踏み台どうしよう...」 弊社では、アプリケーションの実行基盤として ECS をメインに使っています。ただ、踏み台のようにサービスの外側で開発や運用を支えるサーバーには、EC2 のまま残っているものがいくつかありました。 そこで今回は、A…</description>
+</item>
+
+<item>
+<title>大規模言語モデル(Noetra-226B-A20)の開発：事後学習と生成の高速化</title>
+<link>https://zenn.dev/noetra_techblog/articles/090c0938ed32b7</link>
+<guid isPermaLink="false">e96ae3ca47</guid>
+<pubDate>2026-12-18T10:55:42+09:00</pubDate>
+<description>こんにちは、Noetraの大規模言語モデル開発部です。 Noetraでは、日本語に強く、実社会の課題解決に使える大規模言語モデル（LLM）の開発に取り組んでいます。本記事では、その取り組みの1つとして開発した総パラメータ数226BのMoEモデル(以下、Noetra-226B)と、その生成の高速化について報告します。 Noetra-226Bは、2026年7月の発足以降にNoetraが手がけたモデルの…</description>
+</item>
+
+<item>
+<title>大規模言語モデル(Noetra-110B)の開発：事前学習と長いコンテキストへの対応</title>
+<link>https://zenn.dev/noetra_techblog/articles/8636c4606ff271</link>
+<guid isPermaLink="false">cb3d3a1548</guid>
+<pubDate>2026-12-18T10:54:32+09:00</pubDate>
+<description>こんにちは、Noetraの大規模言語モデル開発部です。 Noetraでは、日本語に強く、実社会の課題解決に使える大規模言語モデル（LLM）の開発に取り組んでいます。Noetra-226Bの記事では、総パラメータ数226BのMoEモデルであるNoetra-226Bについて、事後学習と生成の高速化を紹介しました。本記事では、もう1つのモデルである総パラメータ数110BのDenseモデル（以下、Noet…</description>
+</item>
+
+<item>
+<title>「お前のそれは絶対に売れない」個人開発をリリースしたら営業職の友達に2時間説教された話</title>
+<link>https://zenn.dev/yu_yukk_y/articles/9905be6b8956ef</link>
+<guid isPermaLink="false">fa68e86cca</guid>
+<pubDate>2026-12-18T10:46:27+09:00</pubDate>
+<description>先日MCP連携できる食材・レシピ管理アプリ「フリッジー」をリリースしました 🎉 食材・レシピ管理アプリは世の中に溢れているものの、自分が気にしているような レシピ(+ 献立)と在庫での食材の共通パラメータ化 動作が軽い AI連携できる id・パスワード方式以外の認証をサポートしている 辺りを満たすアプリに巡り会えなかったため、自分で作ってみたと言った感じです！ さて、そんなこんなで各所にリリース報…</description>
+</item>
+
+<item>
 <title>Cloudflare Workers の OIDC Bindings を試してみる</title>
 <link>https://zenn.dev/mierune/articles/cloudflare-workers-oidc-bindings</link>
 <guid isPermaLink="false">6334abaf16</guid>
@@ -188,62 +248,6 @@
 <guid isPermaLink="false">008360f7ab</guid>
 <pubDate>2026-12-17T21:46:58+09:00</pubDate>
 <description>昨今の漏洩祭りを考えると、個人情報は持てばもつほど危ないものになってきています。 「そうは言っても住所情報は配送のために保存しなきゃいけないじゃん」、僕もそう思っていました。 しかし、うまく設計すれば 住所情報を保存してなくても配送できます。 「クレカ番号を保存せずにクレカ決済する」一見魔法のようですが、これはすでに当たり前に行われています。決済トークンを使う 方法です。 最初にクレカを登録しても…</description>
-</item>
-
-<item>
-<title>Fly.io の Free plan で Nostr リレーを 24 時間 365 日動かし続ける</title>
-<link>https://zenn.dev/mattn/articles/64c542ce84e5db</link>
-<guid isPermaLink="false">b1df7c00b8</guid>
-<pubDate>2026-12-17T14:46:12+09:00</pubDate>
-<description>実は僕は以前、SQLite を使った Nostr リレーを 2 年間動かし続けていた事があります。Litestream で S3 にバックアップしていたのですが、データベースが 8GB 近くまで太ると、コンテナが再起動する度にフルリストアが走り、これに時間が掛かる様になりました。しかもリストアしたデータがよく欠損していました。古いレコードを消していけば済む話ではあるのですが、その頃はリレーに預けら…</description>
-</item>
-
-<item>
-<title>自作RDBで学ぶストレージ管理</title>
-<link>https://zenn.dev/sumasate_tec/articles/learn-rdb-storage-management</link>
-<guid isPermaLink="false">1dcf1c3e3f</guid>
-<pubDate>2026-12-17T14:18:08+09:00</pubDate>
-<description>スマサテのSaaS版Webアプリケーションの開発を担当している望月です。 最近、RDBの内部構造を理解するために、Database Design and Implementation という書籍を参考にしながらRustでSimpleDBを自作しています。 今回は書籍の第3章に登場するFile Managerを実装する中で、特に面白いなと思ったファイルとブロックの関係について整理していきたいと思いま…</description>
-</item>
-
-<item>
-<title>HCP Terraform のインシデントを受けて、やっておいて良かったこと、やっておけば良かったこと</title>
-<link>https://zenn.dev/aishift/articles/4cca1dab7c3ee6</link>
-<guid isPermaLink="false">0ccb546ea6</guid>
-<pubDate>2026-12-17T12:00:09+09:00</pubDate>
-<description>こんにちは、@key60228です。 この記事は AI Shift Advent Calendar 2026 の17日目の記事です。 AI Shift では Terraform の実行環境として HCP Terraform を採用しています。 …そう、日本時間12月10日から急遽サービスを停止したあの HCP Terraform (旧 Terraform Cloud) です。 幸い日本時間12月1…</description>
-</item>
-
-<item>
-<title>Ai Workforce のアラート調査をほぼ Bits AI に任せられるようになるまで</title>
-<link>https://zenn.dev/layerx/articles/be5fd4f2b8914d</link>
-<guid isPermaLink="false">2971532169</guid>
-<pubDate>2026-12-17T11:48:59+09:00</pubDate>
-<description>この記事は Datadog Advent Calendar 2026 の17日目の記事です。 こんにちは。LayerX の Ai Workforce 事業部で SRE をしている石田です。 前回の記事では、Datadog の Bits AI（以下、Bits）について9月に社内で取ったアンケートの結果を紹介しました。その中で気になったのが、Bits で調べたあと、どう対応すればいいか分からないという…</description>
-</item>
-
-<item>
-<title>GitHub、プルリクエストに画像や図、グラフなどを添付できる新機能「Pull request artifacts」をパブリックプレビュー公開</title>
-<link>https://www.publickey1.jp/blog/26/githubpull_request_artifacts.html</link>
-<guid isPermaLink="false">d16619eed4</guid>
-<pubDate>2026-12-17T00:28:18+09:00</pubDate>
-<description>GitHubは、プルリクエストの理解を助けるために画像や図、グラフなどを添付できる新機能「Pull request artifacts」をパブリックプレビューとして公開しました。 Pull requests now include an A...</description>
-</item>
-
-<item>
-<title>HashiCorpの「HCP Terraform」、サービス停止からようやく回復。提供ソフトウェアについても問題ないと</title>
-<link>https://www.publickey1.jp/blog/26/hashicorphcp_terraform.html</link>
-<guid isPermaLink="false">e839cec374</guid>
-<pubDate>2026-12-17T00:26:27+09:00</pubDate>
-<description>IBM傘下のHashiCorpは、12月8日から発生していた社内システムやクラウドサービスへの外部からの侵入の疑いについて調査と検証が完了したとし、クラウドサービスおよびソフトウェアの提供について再開したことを明らかにしました。 Hashi...</description>
-</item>
-
-<item>
-<title>Two-TowerモデルとElasticsearchで実現する検索結果のパーソナライズ</title>
-<link>https://zenn.dev/dmmdata/articles/d5992a0ac55087</link>
-<guid isPermaLink="false">df794d4af9</guid>
-<pubDate>2026-12-16T16:56:24+09:00</pubDate>
-<description>この記事はDMM Data Blog Advent Calendar 2026 の16日目の記事です。 データサイエンス&amp;AIグループで検索改善を担当している植田です。 私たちは検索結果のおすすめ順を改善するため、検索キーワードと作品のマッチング精度の向上や、ユーザーの好みに応じた表示順のパーソナライズに取り組んでいます。 今回は、Two-Towerモデルで作成したベクトルをElasticsear…</description>
 </item>
 
 </channel>
