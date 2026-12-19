@@ -159,6 +159,46 @@
 </item>
 
 <item>
+<title>Ceph から学ぶストレージ入門</title>
+<link>https://zenn.dev/r4ynode/articles/ceph-storage-intro</link>
+<guid isPermaLink="false">7567eef251</guid>
+<pubDate>2026-12-19T21:00:05+09:00</pubDate>
+<description>皆さんは普段、ストレージを使っているでしょうか。AWS なら、サーバにディスクを付けるなら EBS、複数のサーバでファイルを共有するなら EFS、ファイルを置いておくなら S3。どれも作ればすぐ使えて、ディスクが壊れたときや容量が足りなくなったときのことを、ほとんど気にせずに済みます。 その裏では、データを複製したり、壊れたところから復旧したり、データの配置を決めたりする仕事が動いています。今回は…</description>
+</item>
+
+<item>
+<title>人に見せるREADMEをもっとリッチにしよう</title>
+<link>https://zenn.dev/9me/articles/a56f10b524878f</link>
+<guid isPermaLink="false">7ad69b14d7</guid>
+<pubDate>2026-12-19T12:59:45+09:00</pubDate>
+<description>この記事は、学生ハッカソン Advent Calendar 2026 の19日目の記事です。 READMEにはプロダクトの概要やセットアップ手順、使い方など、さまざまな情報を書きます。中でも、ハッカソンや個人開発では、プロダクトを紹介するための人に見せるREADMEを書くことも多いと思います。 そんなREADME、こだわれていますか？ というわけで、私が先月つくった、今までで1番こだわったREAD…</description>
+</item>
+
+<item>
+<title>Nano Banana 3のレイヤーでLive2Dバ美肉</title>
+<link>https://zenn.dev/acntechjp/articles/zenn-nb3-live2d-babiniku</link>
+<guid isPermaLink="false">7545de0189</guid>
+<pubDate>2026-12-19T01:02:33+09:00</pubDate>
+<description>Nano Banana 3 の「レイヤー分解」で1枚の絵を後ろ髪・顔・前髪などに分けたら、前髪の下の額まで描き足された顔、つまりハゲた顔が返ってきた。これと表情の差分を Live2D Cubism で組んで、首を振ってまばたきして表情が変わるアバターにした Nano Banana 3 は45回呼んで約7.6ドル。Cubism での組み立てには、これとは別に約10時間かかった。出来上がりは PSD …</description>
+</item>
+
+<item>
+<title>VPNをプロトコルレベルで理解する</title>
+<link>https://zenn.dev/gorugoo/articles/fe963211a08f90</link>
+<guid isPermaLink="false">2263664e30</guid>
+<pubDate>2026-12-19T00:00:05+09:00</pubDate>
+<description>この記事はC3 Advent Calendar 2026 の19日目の記事です。 みなさんこんにちは。GoRuGooです。 自分はちょっと前に自作VPNプロトコルプロジェクトというのを個人開発でやっていました。 最初はVPNは雰囲気ベースでしか知らなかった(~=ほぼわかっていない)のですが、内部構造を見ていくと面白い部分があったので今回の記事ではそれを共有したいと思います。 ではLet&#39;s go …</description>
+</item>
+
+<item>
+<title>Cloudflare Workers で、VPC も API キーもなしに内部 API を閉じる</title>
+<link>https://zenn.dev/yasuakiomokawa/articles/d0054769f4f69d</link>
+<guid isPermaLink="false">42b216be53</guid>
+<pubDate>2026-12-18T20:38:19+09:00</pubDate>
+<description>自分は認証のサービス taimei-auth を個人で開発していて、それを呼ぶ app と合わせて 2 つの Cloudflare Worker を動かしています。app だけが呼ぶ API をインターネットから届く URL に置き、共有の API キーで守っていました。この API を service binding だけで受ける形に変えて API キーを無くしたので、決めたことと、気をつける所…</description>
+</item>
+
+<item>
 <title>Rustでホットリロードを実現する仕組みを追う</title>
 <link>https://zenn.dev/uniquevision/articles/e1509097c79e8d</link>
 <guid isPermaLink="false">bb2187f8e9</guid>
@@ -208,46 +248,6 @@ Leanは、プログラミング言語であると同時に、書いた主張が�
 <guid isPermaLink="false">cb3d3a1548</guid>
 <pubDate>2026-12-18T10:54:32+09:00</pubDate>
 <description>こんにちは、Noetraの大規模言語モデル開発部です。 Noetraでは、日本語に強く、実社会の課題解決に使える大規模言語モデル（LLM）の開発に取り組んでいます。Noetra-226Bの記事では、総パラメータ数226BのMoEモデルであるNoetra-226Bについて、事後学習と生成の高速化を紹介しました。本記事では、もう1つのモデルである総パラメータ数110BのDenseモデル（以下、Noet…</description>
-</item>
-
-<item>
-<title>「お前のそれは絶対に売れない」個人開発をリリースしたら営業職の友達に2時間説教された話</title>
-<link>https://zenn.dev/yu_yukk_y/articles/9905be6b8956ef</link>
-<guid isPermaLink="false">fa68e86cca</guid>
-<pubDate>2026-12-18T10:46:27+09:00</pubDate>
-<description>先日MCP連携できる食材・レシピ管理アプリ「フリッジー」をリリースしました 🎉 食材・レシピ管理アプリは世の中に溢れているものの、自分が気にしているような レシピ(+ 献立)と在庫での食材の共通パラメータ化 動作が軽い AI連携できる id・パスワード方式以外の認証をサポートしている 辺りを満たすアプリに巡り会えなかったため、自分で作ってみたと言った感じです！ さて、そんなこんなで各所にリリース報…</description>
-</item>
-
-<item>
-<title>Cloudflare Workers の OIDC Bindings を試してみる</title>
-<link>https://zenn.dev/mierune/articles/cloudflare-workers-oidc-bindings</link>
-<guid isPermaLink="false">6334abaf16</guid>
-<pubDate>2026-12-18T01:26:54+09:00</pubDate>
-<description>Cloudflare から Workers 向けの OIDC Bindings（federated_credentials / oidc_tokens）が発表されました。 公式ブログのタイトルが「You can&#39;t leak an OIDC token your Worker never sees: OIDC bindings for Workers」で、そのままなんですが「Worker 自身が見…</description>
-</item>
-
-<item>
-<title>WebアプリホスティングのRailway、静的Webサイトのホスティングを無料で提供へ</title>
-<link>https://www.publickey1.jp/blog/26/webrailwayweb.html</link>
-<guid isPermaLink="false">690389ca4a</guid>
-<pubDate>2026-12-18T00:14:45+09:00</pubDate>
-<description>Webアプリケーションのホスティングサービスを提供しているRailwayは、無料で静的Webサイトのホスティングを提供する新サービス「Railway Websites」を発表しました。 Introducing Railway Website...</description>
-</item>
-
-<item>
-<title>Cloudflare 公式 MCP サーバーを Claude につないで、不正アクセスの調査を一度の質問で済ませる</title>
-<link>https://zenn.dev/nanasess/articles/cloudflare-mcp-claude</link>
-<guid isPermaLink="false">277c3acc4d</guid>
-<pubDate>2026-12-17T23:04:30+09:00</pubDate>
-<description>この記事は Claude Code で執筆しています。 Cloudflare が公式に提供している MCP サーバー(https://mcp.cloudflare.com/mcp)を、Claude(claude.ai / Claude Desktop)につないでみました。 「example.net にはどんな不正アクセスが来ていますか?」と聞くだけで、Claude がセキュリティイベントを集計して…</description>
-</item>
-
-<item>
-<title>その個人情報、手放せます。住所を持たずに配送できる設計</title>
-<link>https://zenn.dev/pandanoir/articles/payment-token-official-name</link>
-<guid isPermaLink="false">008360f7ab</guid>
-<pubDate>2026-12-17T21:46:58+09:00</pubDate>
-<description>昨今の漏洩祭りを考えると、個人情報は持てばもつほど危ないものになってきています。 「そうは言っても住所情報は配送のために保存しなきゃいけないじゃん」、僕もそう思っていました。 しかし、うまく設計すれば 住所情報を保存してなくても配送できます。 「クレカ番号を保存せずにクレカ決済する」一見魔法のようですが、これはすでに当たり前に行われています。決済トークンを使う 方法です。 最初にクレカを登録しても…</description>
 </item>
 
 </channel>
