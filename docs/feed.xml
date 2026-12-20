@@ -159,11 +159,75 @@
 </item>
 
 <item>
+<title>「State of Java Script 2026」発表。AIがコーディングする時代にフレームワークを選択する意味が薄れてきたのか？</title>
+<link>https://www.publickey1.jp/blog/26/state_of_java_script_2026ai.html</link>
+<guid isPermaLink="false">4be8320975</guid>
+<pubDate>2026-12-21T00:34:00+09:00</pubDate>
+<description>JavaScriptに興味を持つ世界中のIT技術者約2627人が回答したアンケートの結果をまとめた「State of JavaScript 2026」が公開されました。 State of JavaScriptは、JavaScriptに関する...</description>
+</item>
+
+<item>
+<title>IPA、年末年始の長期休暇期間におけるセキュリティ対策について「対応方針や手順をあらかじめ定めるよう準備を」、企業の経営者らに警鐘</title>
+<link>https://www.publickey1.jp/blog/26/ipa_2.html</link>
+<guid isPermaLink="false">8acf73a618</guid>
+<pubDate>2026-12-21T00:29:42+09:00</pubDate>
+<description>経済産業省所管のIT政策実施機関であるIPA（独立行政法人 情報処理機構）は、年末年始の長期休暇における企業などのセキュリティ対策について、あらかじめ万全な準備をするように企業経営者らへの案内を発表しました。 ここ最近、GMOインターネット...</description>
+</item>
+
+<item>
+<title>Authorization: Bearer を書くのをやめて、DPoPを使おう</title>
+<link>https://zenn.dev/indigo_san/articles/dpop-instead-of-bearer</link>
+<guid isPermaLink="false">7c0bd332b6</guid>
+<pubDate>2026-12-20T07:00:07+09:00</pubDate>
+<description>※この記事は KDIX Advent Calendar 2026 20日の記事です。 こんにちは！ みなさん、ブラウザやモバイルアプリなどのパブリッククライアントでAPIを叩くときに思考停止でこう書いていませんか？ 脆弱だな〜！ って思いません？思いますよね！！思ってください！！！ いいですか？令和最新版の認可はこれです！ DPoPを使いましょう。 Bearerトークンはチュートリアルやドキュメン…</description>
+</item>
+
+<item>
+<title>Anthropic が発表した新言語 Rattle が気になったので覗いてみた</title>
+<link>https://zenn.dev/suzuki_hoge/articles/2026-12-rattle-789368b8d8c061</link>
+<guid isPermaLink="false">b852e13219</guid>
+<pubDate>2026-12-19T23:50:47+09:00</pubDate>
+<description>ミライトデザイン Advent Calendar です。 投稿日になってやっと「なに書こうかなぁ」なんて考えながらパソコン点けたら、Anthropic が新しい言語を作ったというポストがありました。 なんだかしらんがおもしろそう。 X 眺めてみたら大体こんな感じ。 Rust は死んだ！ ビルドが超速いのを目指しているらしい！ 数学的にバグがないことを AnTT で証明するらしい！ なるほど。なにも…</description>
+</item>
+
+<item>
+<title>RTX 3060 12GB で Sync-Strata を実測：Qwen4 が4倍速の約100トークン/秒, 125B も約40</title>
+<link>https://zenn.dev/bpf/articles/c226ce9dea6851</link>
+<guid isPermaLink="false">101af6a158</guid>
+<pubDate>2026-12-19T22:37:16+09:00</pubDate>
+<description>私共（BitespotFactory）は 専門知識ゼロの状態から クラウドAIとのチャットだけを頼りにローカルAI環境を構築しています. VRAM 12GB の普通の家庭用PCで, 新しいモデルを実際に試した結果をお届けします. Sync-Strata は, 大きな MoE のモデルを家庭のPC1台で動かすための, 個人開発のアプリです（GitHub）. コードのライセンスは MIT です. エン…</description>
+</item>
+
+<item>
 <title>Ceph から学ぶストレージ入門</title>
 <link>https://zenn.dev/r4ynode/articles/ceph-storage-intro</link>
 <guid isPermaLink="false">7567eef251</guid>
 <pubDate>2026-12-19T21:00:05+09:00</pubDate>
 <description>皆さんは普段、ストレージを使っているでしょうか。AWS なら、サーバにディスクを付けるなら EBS、複数のサーバでファイルを共有するなら EFS、ファイルを置いておくなら S3。どれも作ればすぐ使えて、ディスクが壊れたときや容量が足りなくなったときのことを、ほとんど気にせずに済みます。 その裏では、データを複製したり、壊れたところから復旧したり、データの配置を決めたりする仕事が動いています。今回は…</description>
+</item>
+
+<item>
+<title>ロボット未経験の機械学習エンジニアが、Claude Codeと実機を用いて車載コネクタを「カチッ」と差し込むまでの3日間（前編）</title>
+<link>https://zenn.dev/exwzd/articles/20261219_claude_code_ur5e_connector_part1</link>
+<guid isPermaLink="false">4228a0a534</guid>
+<pubDate>2026-12-19T17:19:55+09:00</pubDate>
+<description>本記事はエクサウィザーズ Advent Calendar 2026 19日目の記事です。 こんにちは、技術統括部CTO室の福成です！ この記事は、ロボット未経験の私がClaude Codeと協力し、ロボットに車載用コネクタを差し込ませるまでの手法の紹介と実機を触りながら試行錯誤した3日間の体験記です。前編と後編の2回に分けてお送りします。 前編: 今回のタスクの概要・先行事例・選択した手法 後編:…</description>
+</item>
+
+<item>
+<title>M5Stack との蜜月を目指して</title>
+<link>https://zenn.dev/micchiebear/articles/58f75b779194bb</link>
+<guid isPermaLink="false">41a51defa8</guid>
+<pubDate>2026-12-19T16:46:48+09:00</pubDate>
+<description>この記事は TinyGo Advent Calendar 2026 の 19 日目の記事です。 今年、M5Stack CoreS3-Lite を買いました。画面に Codex Dots で作ったパートナーを出力して、話しかけると返答をしてくれるようにしました。癒し目的です。中身は TinyGo で書いていて、コードは mi-bear/m5stack-monchi にあります。 AI のパートナーチ…</description>
+</item>
+
+<item>
+<title>デジタル庁「AI駆動開発実践ガイドブック」（DS-930）を整理する</title>
+<link>https://zenn.dev/gekal/articles/digital-agency-ai-driven-development-guidebook</link>
+<guid isPermaLink="false">68f7a1c20f</guid>
+<pubDate>2026-12-19T13:40:12+09:00</pubDate>
+<description>2026 年 12 月 17 日、デジタル庁が 「AI駆動開発実践ガイドブック」（DS-930） を公表しました。政府情報システムを、AI コーディングエージェントを使って開発するときの考え方と具体的なやり方をまとめた文書です。 文書: DS-930 AI駆動開発実践ガイドブック（PDF） プレスリリース: デジタル庁 本文は A4 で 96 ページあります。この記事では、全体を読んで要点を整理し…</description>
 </item>
 
 <item>
@@ -180,74 +244,6 @@
 <guid isPermaLink="false">7545de0189</guid>
 <pubDate>2026-12-19T01:02:33+09:00</pubDate>
 <description>Nano Banana 3 の「レイヤー分解」で1枚の絵を後ろ髪・顔・前髪などに分けたら、前髪の下の額まで描き足された顔、つまりハゲた顔が返ってきた。これと表情の差分を Live2D Cubism で組んで、首を振ってまばたきして表情が変わるアバターにした Nano Banana 3 は45回呼んで約7.6ドル。Cubism での組み立てには、これとは別に約10時間かかった。出来上がりは PSD …</description>
-</item>
-
-<item>
-<title>VPNをプロトコルレベルで理解する</title>
-<link>https://zenn.dev/gorugoo/articles/fe963211a08f90</link>
-<guid isPermaLink="false">2263664e30</guid>
-<pubDate>2026-12-19T00:00:05+09:00</pubDate>
-<description>この記事はC3 Advent Calendar 2026 の19日目の記事です。 みなさんこんにちは。GoRuGooです。 自分はちょっと前に自作VPNプロトコルプロジェクトというのを個人開発でやっていました。 最初はVPNは雰囲気ベースでしか知らなかった(~=ほぼわかっていない)のですが、内部構造を見ていくと面白い部分があったので今回の記事ではそれを共有したいと思います。 ではLet&#39;s go …</description>
-</item>
-
-<item>
-<title>Cloudflare Workers で、VPC も API キーもなしに内部 API を閉じる</title>
-<link>https://zenn.dev/yasuakiomokawa/articles/d0054769f4f69d</link>
-<guid isPermaLink="false">42b216be53</guid>
-<pubDate>2026-12-18T20:38:19+09:00</pubDate>
-<description>自分は認証のサービス taimei-auth を個人で開発していて、それを呼ぶ app と合わせて 2 つの Cloudflare Worker を動かしています。app だけが呼ぶ API をインターネットから届く URL に置き、共有の API キーで守っていました。この API を service binding だけで受ける形に変えて API キーを無くしたので、決めたことと、気をつける所…</description>
-</item>
-
-<item>
-<title>Rustでホットリロードを実現する仕組みを追う</title>
-<link>https://zenn.dev/uniquevision/articles/e1509097c79e8d</link>
-<guid isPermaLink="false">bb2187f8e9</guid>
-<pubDate>2026-12-18T18:40:47+09:00</pubDate>
-<description>Rustのコンパイル時間が長いことは周知の事実となりつつあるところですが、これはRustそのものの設計思想からくるものです。しかし実際に開発をするとなると、コンパイラの遅さは気になるところでしょう。そうなると、全体の再コンパイルを必要としないホットリロードが欲しくなってくる気がします。 Rustでホットリロードを実現する、hot_lib_reloaderという開発用のツールが存在します。cargo…</description>
-</item>
-
-<item>
-<title>エンジニアのLean入門ガイド ─ AIが書いたコードの正しさを、どうやって確かめる？</title>
-<link>https://zenn.dev/karamage/books/bd6fad78f81c42</link>
-<guid isPermaLink="false">7c0c247d68</guid>
-<pubDate>2026-12-18T17:40:17+09:00</pubDate>
-<description>「Leanがすごいらしい」と聞いてLeanの公式サイトを開いたものの、数学記号や型理論の用語を見てあまりの敷居の高さにそっとタブを閉じた経験はないでしょうか。
-
-本書は、TypeScriptやRust、Goなどで普段開発しているエンジニアのためのLean 4入門書です。純粋数学や圏論の知識は前提にしません。
-
-Leanは、プログラミング言語であると同時に、書いた主張が正しいことを機械的に確かめる「…</description>
-</item>
-
-<item>
-<title>AI駆動開発の認知負荷を下げるために自分がやっている工夫</title>
-<link>https://zenn.dev/choimake/articles/ai-dev-cognitive-load-tips</link>
-<guid isPermaLink="false">a9f0ca5fd1</guid>
-<pubDate>2026-12-18T13:25:45+09:00</pubDate>
-<description>こんにちは。今回は、AIを使ってソフトウェア開発を進める中で増え続ける「認知負荷」をどう下げているか、自分が実践している工夫や考え方について書いてみます。 この記事で想定しているのは、次のような開発現場です。 扱う情報の8割くらいがAIによって生成されており、人間が直接読むにはつらい量と粒度になっている タスクが常に100個ほど溜まっており、複数の実装やレビュー依頼を並列でさばかなければならない …</description>
-</item>
-
-<item>
-<title>ECS Fargate の踏み台に移行した話</title>
-<link>https://zenn.dev/levtech/articles/99358abbdbb87f</link>
-<guid isPermaLink="false">fed42ec739</guid>
-<pubDate>2026-12-18T12:00:06+09:00</pubDate>
-<description>この記事は レバテック開発部 Advent Calendar 2026 24日目の記事です。 SREチーム業務委託の丹羽です。 「AL2 のサポートが終わるけど、踏み台どうしよう...」 弊社では、アプリケーションの実行基盤として ECS をメインに使っています。ただ、踏み台のようにサービスの外側で開発や運用を支えるサーバーには、EC2 のまま残っているものがいくつかありました。 そこで今回は、A…</description>
-</item>
-
-<item>
-<title>大規模言語モデル(Noetra-226B-A20)の開発：事後学習と生成の高速化</title>
-<link>https://zenn.dev/noetra_techblog/articles/090c0938ed32b7</link>
-<guid isPermaLink="false">e96ae3ca47</guid>
-<pubDate>2026-12-18T10:55:42+09:00</pubDate>
-<description>こんにちは、Noetraの大規模言語モデル開発部です。 Noetraでは、日本語に強く、実社会の課題解決に使える大規模言語モデル（LLM）の開発に取り組んでいます。本記事では、その取り組みの1つとして開発した総パラメータ数226BのMoEモデル(以下、Noetra-226B)と、その生成の高速化について報告します。 Noetra-226Bは、2026年7月の発足以降にNoetraが手がけたモデルの…</description>
-</item>
-
-<item>
-<title>大規模言語モデル(Noetra-110B)の開発：事前学習と長いコンテキストへの対応</title>
-<link>https://zenn.dev/noetra_techblog/articles/8636c4606ff271</link>
-<guid isPermaLink="false">cb3d3a1548</guid>
-<pubDate>2026-12-18T10:54:32+09:00</pubDate>
-<description>こんにちは、Noetraの大規模言語モデル開発部です。 Noetraでは、日本語に強く、実社会の課題解決に使える大規模言語モデル（LLM）の開発に取り組んでいます。Noetra-226Bの記事では、総パラメータ数226BのMoEモデルであるNoetra-226Bについて、事後学習と生成の高速化を紹介しました。本記事では、もう1つのモデルである総パラメータ数110BのDenseモデル（以下、Noet…</description>
 </item>
 
 </channel>

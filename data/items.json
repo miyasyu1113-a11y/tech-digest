@@ -582,5 +582,69 @@
   "summary": "自分は認証のサービス taimei-auth を個人で開発していて、それを呼ぶ app と合わせて 2 つの Cloudflare Worker を動かしています。app だけが呼ぶ API をインターネットから届く URL に置き、共有の API キーで守っていました。この API を service binding だけで受ける形に変えて API キーを無くしたので、決めたことと、気をつける所…",
   "source": "Zenn トレンド",
   "date": "2026-12-18T20:38:19+09:00"
+ },
+ {
+  "id": "7c0bd332b6",
+  "title": "Authorization: Bearer を書くのをやめて、DPoPを使おう",
+  "url": "https://zenn.dev/indigo_san/articles/dpop-instead-of-bearer",
+  "summary": "※この記事は KDIX Advent Calendar 2026 20日の記事です。 こんにちは！ みなさん、ブラウザやモバイルアプリなどのパブリッククライアントでAPIを叩くときに思考停止でこう書いていませんか？ 脆弱だな〜！ って思いません？思いますよね！！思ってください！！！ いいですか？令和最新版の認可はこれです！ DPoPを使いましょう。 Bearerトークンはチュートリアルやドキュメン…",
+  "source": "Zenn トレンド",
+  "date": "2026-12-20T07:00:07+09:00"
+ },
+ {
+  "id": "b852e13219",
+  "title": "Anthropic が発表した新言語 Rattle が気になったので覗いてみた",
+  "url": "https://zenn.dev/suzuki_hoge/articles/2026-12-rattle-789368b8d8c061",
+  "summary": "ミライトデザイン Advent Calendar です。 投稿日になってやっと「なに書こうかなぁ」なんて考えながらパソコン点けたら、Anthropic が新しい言語を作ったというポストがありました。 なんだかしらんがおもしろそう。 X 眺めてみたら大体こんな感じ。 Rust は死んだ！ ビルドが超速いのを目指しているらしい！ 数学的にバグがないことを AnTT で証明するらしい！ なるほど。なにも…",
+  "source": "Zenn トレンド",
+  "date": "2026-12-19T23:50:47+09:00"
+ },
+ {
+  "id": "101af6a158",
+  "title": "RTX 3060 12GB で Sync-Strata を実測：Qwen4 が4倍速の約100トークン/秒, 125B も約40",
+  "url": "https://zenn.dev/bpf/articles/c226ce9dea6851",
+  "summary": "私共（BitespotFactory）は 専門知識ゼロの状態から クラウドAIとのチャットだけを頼りにローカルAI環境を構築しています. VRAM 12GB の普通の家庭用PCで, 新しいモデルを実際に試した結果をお届けします. Sync-Strata は, 大きな MoE のモデルを家庭のPC1台で動かすための, 個人開発のアプリです（GitHub）. コードのライセンスは MIT です. エン…",
+  "source": "Zenn トレンド",
+  "date": "2026-12-19T22:37:16+09:00"
+ },
+ {
+  "id": "4228a0a534",
+  "title": "ロボット未経験の機械学習エンジニアが、Claude Codeと実機を用いて車載コネクタを「カチッ」と差し込むまでの3日間（前編）",
+  "url": "https://zenn.dev/exwzd/articles/20261219_claude_code_ur5e_connector_part1",
+  "summary": "本記事はエクサウィザーズ Advent Calendar 2026 19日目の記事です。 こんにちは、技術統括部CTO室の福成です！ この記事は、ロボット未経験の私がClaude Codeと協力し、ロボットに車載用コネクタを差し込ませるまでの手法の紹介と実機を触りながら試行錯誤した3日間の体験記です。前編と後編の2回に分けてお送りします。 前編: 今回のタスクの概要・先行事例・選択した手法 後編:…",
+  "source": "Zenn トレンド",
+  "date": "2026-12-19T17:19:55+09:00"
+ },
+ {
+  "id": "41a51defa8",
+  "title": "M5Stack との蜜月を目指して",
+  "url": "https://zenn.dev/micchiebear/articles/58f75b779194bb",
+  "summary": "この記事は TinyGo Advent Calendar 2026 の 19 日目の記事です。 今年、M5Stack CoreS3-Lite を買いました。画面に Codex Dots で作ったパートナーを出力して、話しかけると返答をしてくれるようにしました。癒し目的です。中身は TinyGo で書いていて、コードは mi-bear/m5stack-monchi にあります。 AI のパートナーチ…",
+  "source": "Zenn トレンド",
+  "date": "2026-12-19T16:46:48+09:00"
+ },
+ {
+  "id": "68f7a1c20f",
+  "title": "デジタル庁「AI駆動開発実践ガイドブック」（DS-930）を整理する",
+  "url": "https://zenn.dev/gekal/articles/digital-agency-ai-driven-development-guidebook",
+  "summary": "2026 年 12 月 17 日、デジタル庁が 「AI駆動開発実践ガイドブック」（DS-930） を公表しました。政府情報システムを、AI コーディングエージェントを使って開発するときの考え方と具体的なやり方をまとめた文書です。 文書: DS-930 AI駆動開発実践ガイドブック（PDF） プレスリリース: デジタル庁 本文は A4 で 96 ページあります。この記事では、全体を読んで要点を整理し…",
+  "source": "Zenn トレンド",
+  "date": "2026-12-19T13:40:12+09:00"
+ },
+ {
+  "id": "4be8320975",
+  "title": "「State of Java Script 2026」発表。AIがコーディングする時代にフレームワークを選択する意味が薄れてきたのか？",
+  "url": "https://www.publickey1.jp/blog/26/state_of_java_script_2026ai.html",
+  "summary": "JavaScriptに興味を持つ世界中のIT技術者約2627人が回答したアンケートの結果をまとめた「State of JavaScript 2026」が公開されました。 State of JavaScriptは、JavaScriptに関する...",
+  "source": "Publickey",
+  "date": "2026-12-21T00:34:00+09:00"
+ },
+ {
+  "id": "8acf73a618",
+  "title": "IPA、年末年始の長期休暇期間におけるセキュリティ対策について「対応方針や手順をあらかじめ定めるよう準備を」、企業の経営者らに警鐘",
+  "url": "https://www.publickey1.jp/blog/26/ipa_2.html",
+  "summary": "経済産業省所管のIT政策実施機関であるIPA（独立行政法人 情報処理機構）は、年末年始の長期休暇における企業などのセキュリティ対策について、あらかじめ万全な準備をするように企業経営者らへの案内を発表しました。 ここ最近、GMOインターネット...",
+  "source": "Publickey",
+  "date": "2026-12-21T00:29:42+09:00"
  }
 ]
