@@ -159,6 +159,46 @@
 </item>
 
 <item>
+<title>JetBrains、既存IDE製品群の後継となる「JetBrains Focus」発表。基本無料ですべてのプログラミング言語に対応、AIエージェント標準搭載</title>
+<link>https://www.publickey1.jp/blog/26/jetbrainsidejetbrains_focusai.html</link>
+<guid isPermaLink="false">a223bb5646</guid>
+<pubDate>2026-12-22T00:05:17+09:00</pubDate>
+<description>JetBrainsは、既存のJetBrains IDE製品群の後継となる「JetBrains Focus」を発表しました。 After 26 years of building IDEs, we’re redefining them – b...</description>
+</item>
+
+<item>
+<title>現役ゲームプログラマーが見て「おっ」となるポートフォリオ、ならないポートフォリオ</title>
+<link>https://zenn.dev/tanukiring/articles/80e320929ca19a</link>
+<guid isPermaLink="false">cead262683</guid>
+<pubDate>2026-12-21T18:18:55+09:00</pubDate>
+<description>ゲームプログラマー志望の学生さんに向けて、ポートフォリオの作り方を現場目線でまとめます。 ゲーム業界の採用は、ここ数年かなり厳しくなっています。そのため、作品の出来と同じくらい「どう見せるか」で差がつく場面が増えています。 この記事では、現役のゲームプログラマーとして「この人と働いてみたい」と感じるポートフォリオと、「もったいない…」と感じてしまうポートフォリオの違いを具体的に紹介します。 この記…</description>
+</item>
+
+<item>
+<title>BunがJavaScript/TypeScriptをマシンコードにコンパイルするAOTコンパイラを搭載</title>
+<link>https://www.publickey1.jp/blog/26/bun_15javascripttypescriptaot.html</link>
+<guid isPermaLink="false">74d5b367bf</guid>
+<pubDate>2026-12-21T11:30:23+09:00</pubDate>
+<description>Anthropicが開発するJavaScript/TypeScriptランタイムのBunは、最新バージョンとしてリリースされたBun 1.5でJavaScript/TypeScriptをマシンコードに変換するAOTコンパイラ（事前コンパイラ...</description>
+</item>
+
+<item>
+<title>脆弱性対応を自律的に行うSecurity Factoryを構築する</title>
+<link>https://zenn.dev/ubie_dev/articles/38c9bbda6bac75</link>
+<guid isPermaLink="false">3cf9fd8fd7</guid>
+<pubDate>2026-12-21T11:19:13+09:00</pubDate>
+<description>Ubie CTO の @yukukotani です。 前回の記事では、Ubie が内製しているクラウドエージェント基盤 Remoco と、その上で動くエンジニアリングエージェント Uvin を紹介しました。 その記事の最後に、進行中のテーマのひとつとして挙げていたのが Security Factory です。現在は、2つのシステムを運用しています。 フロンティアモデルや無検閲モデルを利用して自律的…</description>
+</item>
+
+<item>
+<title>パレート最適化で「通勤しやすく、家賃が安く、買い物や移動に困らない」理想の居住駅を探してみた</title>
+<link>https://zenn.dev/dalab/articles/bbe19ede6ee404</link>
+<guid isPermaLink="false">84bbb9ee53</guid>
+<pubDate>2026-12-21T10:00:05+09:00</pubDate>
+<description>データアナリティクスラボ株式会社 データソリューション事業部の早川です。 皆さんは住む駅をどのように探していますか？ 私事ですが、賃貸の更新時期が数か月後に迫っており、もっと住みやすい駅に引っ越そうかと検討しています。しかし、東京は交通網が発達しすぎていてどこに住んでもそれなりの時間で通勤できてしまうため、候補を絞り切れません。 会社の同僚や先輩に聞けば、通勤しやすくて住みやすい駅が確実に見つかり…</description>
+</item>
+
+<item>
 <title>「State of Java Script 2026」発表。AIがコーディングする時代にフレームワークを選択する意味が薄れてきたのか？</title>
 <link>https://www.publickey1.jp/blog/26/state_of_java_script_2026ai.html</link>
 <guid isPermaLink="false">4be8320975</guid>
@@ -175,6 +215,22 @@
 </item>
 
 <item>
+<title>スマートグラスを仕事の補助とAIエージェントの入出力装置にする</title>
+<link>https://zenn.dev/junkl/articles/8ec8613fe0d6d0</link>
+<guid isPermaLink="false">f7c164148a</guid>
+<pubDate>2026-12-20T19:11:56+09:00</pubDate>
+<description>こんにちは、SODAでPdMをしているJunkiといいます。 皆さんはどんなスマートグラスを使って仕事をしていますか？ 私はEven Realitiesの「Even G2」を使っています。 スマートグラスが人類の生活に不可欠なものになることは、もはや避けられない未来だと考えています。 新しい製品が出るたびに気になってしまい、気づけば自宅にはEven G2、Rokid Glasses、Ray-Ban…</description>
+</item>
+
+<item>
+<title>AI時代のGoにおける静的解析ツールの民主化とこれから</title>
+<link>https://zenn.dev/tenntenn/articles/govet-selfservice</link>
+<guid isPermaLink="false">87008196a8</guid>
+<pubDate>2026-12-20T17:35:57+09:00</pubDate>
+<description>この記事は、JP_Google Developer Experts Advent Calendar 2026 20日目の記事です。 昨日はsoundTrickerさんのAntigravityを使って趣味で半年程度で20本ぐらいゲーム作ったので知見をだらだら書くよでした。 Google Developer Expert（Go）のtenntennです。Goで静的解析ツールを開発することが好きで、個人で…</description>
+</item>
+
+<item>
 <title>Authorization: Bearer を書くのをやめて、DPoPを使おう</title>
 <link>https://zenn.dev/indigo_san/articles/dpop-instead-of-bearer</link>
 <guid isPermaLink="false">7c0bd332b6</guid>
@@ -188,62 +244,6 @@
 <guid isPermaLink="false">b852e13219</guid>
 <pubDate>2026-12-19T23:50:47+09:00</pubDate>
 <description>ミライトデザイン Advent Calendar です。 投稿日になってやっと「なに書こうかなぁ」なんて考えながらパソコン点けたら、Anthropic が新しい言語を作ったというポストがありました。 なんだかしらんがおもしろそう。 X 眺めてみたら大体こんな感じ。 Rust は死んだ！ ビルドが超速いのを目指しているらしい！ 数学的にバグがないことを AnTT で証明するらしい！ なるほど。なにも…</description>
-</item>
-
-<item>
-<title>RTX 3060 12GB で Sync-Strata を実測：Qwen4 が4倍速の約100トークン/秒, 125B も約40</title>
-<link>https://zenn.dev/bpf/articles/c226ce9dea6851</link>
-<guid isPermaLink="false">101af6a158</guid>
-<pubDate>2026-12-19T22:37:16+09:00</pubDate>
-<description>私共（BitespotFactory）は 専門知識ゼロの状態から クラウドAIとのチャットだけを頼りにローカルAI環境を構築しています. VRAM 12GB の普通の家庭用PCで, 新しいモデルを実際に試した結果をお届けします. Sync-Strata は, 大きな MoE のモデルを家庭のPC1台で動かすための, 個人開発のアプリです（GitHub）. コードのライセンスは MIT です. エン…</description>
-</item>
-
-<item>
-<title>Ceph から学ぶストレージ入門</title>
-<link>https://zenn.dev/r4ynode/articles/ceph-storage-intro</link>
-<guid isPermaLink="false">7567eef251</guid>
-<pubDate>2026-12-19T21:00:05+09:00</pubDate>
-<description>皆さんは普段、ストレージを使っているでしょうか。AWS なら、サーバにディスクを付けるなら EBS、複数のサーバでファイルを共有するなら EFS、ファイルを置いておくなら S3。どれも作ればすぐ使えて、ディスクが壊れたときや容量が足りなくなったときのことを、ほとんど気にせずに済みます。 その裏では、データを複製したり、壊れたところから復旧したり、データの配置を決めたりする仕事が動いています。今回は…</description>
-</item>
-
-<item>
-<title>ロボット未経験の機械学習エンジニアが、Claude Codeと実機を用いて車載コネクタを「カチッ」と差し込むまでの3日間（前編）</title>
-<link>https://zenn.dev/exwzd/articles/20261219_claude_code_ur5e_connector_part1</link>
-<guid isPermaLink="false">4228a0a534</guid>
-<pubDate>2026-12-19T17:19:55+09:00</pubDate>
-<description>本記事はエクサウィザーズ Advent Calendar 2026 19日目の記事です。 こんにちは、技術統括部CTO室の福成です！ この記事は、ロボット未経験の私がClaude Codeと協力し、ロボットに車載用コネクタを差し込ませるまでの手法の紹介と実機を触りながら試行錯誤した3日間の体験記です。前編と後編の2回に分けてお送りします。 前編: 今回のタスクの概要・先行事例・選択した手法 後編:…</description>
-</item>
-
-<item>
-<title>M5Stack との蜜月を目指して</title>
-<link>https://zenn.dev/micchiebear/articles/58f75b779194bb</link>
-<guid isPermaLink="false">41a51defa8</guid>
-<pubDate>2026-12-19T16:46:48+09:00</pubDate>
-<description>この記事は TinyGo Advent Calendar 2026 の 19 日目の記事です。 今年、M5Stack CoreS3-Lite を買いました。画面に Codex Dots で作ったパートナーを出力して、話しかけると返答をしてくれるようにしました。癒し目的です。中身は TinyGo で書いていて、コードは mi-bear/m5stack-monchi にあります。 AI のパートナーチ…</description>
-</item>
-
-<item>
-<title>デジタル庁「AI駆動開発実践ガイドブック」（DS-930）を整理する</title>
-<link>https://zenn.dev/gekal/articles/digital-agency-ai-driven-development-guidebook</link>
-<guid isPermaLink="false">68f7a1c20f</guid>
-<pubDate>2026-12-19T13:40:12+09:00</pubDate>
-<description>2026 年 12 月 17 日、デジタル庁が 「AI駆動開発実践ガイドブック」（DS-930） を公表しました。政府情報システムを、AI コーディングエージェントを使って開発するときの考え方と具体的なやり方をまとめた文書です。 文書: DS-930 AI駆動開発実践ガイドブック（PDF） プレスリリース: デジタル庁 本文は A4 で 96 ページあります。この記事では、全体を読んで要点を整理し…</description>
-</item>
-
-<item>
-<title>人に見せるREADMEをもっとリッチにしよう</title>
-<link>https://zenn.dev/9me/articles/a56f10b524878f</link>
-<guid isPermaLink="false">7ad69b14d7</guid>
-<pubDate>2026-12-19T12:59:45+09:00</pubDate>
-<description>この記事は、学生ハッカソン Advent Calendar 2026 の19日目の記事です。 READMEにはプロダクトの概要やセットアップ手順、使い方など、さまざまな情報を書きます。中でも、ハッカソンや個人開発では、プロダクトを紹介するための人に見せるREADMEを書くことも多いと思います。 そんなREADME、こだわれていますか？ というわけで、私が先月つくった、今までで1番こだわったREAD…</description>
-</item>
-
-<item>
-<title>Nano Banana 3のレイヤーでLive2Dバ美肉</title>
-<link>https://zenn.dev/acntechjp/articles/zenn-nb3-live2d-babiniku</link>
-<guid isPermaLink="false">7545de0189</guid>
-<pubDate>2026-12-19T01:02:33+09:00</pubDate>
-<description>Nano Banana 3 の「レイヤー分解」で1枚の絵を後ろ髪・顔・前髪などに分けたら、前髪の下の額まで描き足された顔、つまりハゲた顔が返ってきた。これと表情の差分を Live2D Cubism で組んで、首を振ってまばたきして表情が変わるアバターにした Nano Banana 3 は45回呼んで約7.6ドル。Cubism での組み立てには、これとは別に約10時間かかった。出来上がりは PSD …</description>
 </item>
 
 </channel>

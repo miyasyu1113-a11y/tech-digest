@@ -646,5 +646,61 @@
   "summary": "経済産業省所管のIT政策実施機関であるIPA（独立行政法人 情報処理機構）は、年末年始の長期休暇における企業などのセキュリティ対策について、あらかじめ万全な準備をするように企業経営者らへの案内を発表しました。 ここ最近、GMOインターネット...",
   "source": "Publickey",
   "date": "2026-12-21T00:29:42+09:00"
+ },
+ {
+  "id": "cead262683",
+  "title": "現役ゲームプログラマーが見て「おっ」となるポートフォリオ、ならないポートフォリオ",
+  "url": "https://zenn.dev/tanukiring/articles/80e320929ca19a",
+  "summary": "ゲームプログラマー志望の学生さんに向けて、ポートフォリオの作り方を現場目線でまとめます。 ゲーム業界の採用は、ここ数年かなり厳しくなっています。そのため、作品の出来と同じくらい「どう見せるか」で差がつく場面が増えています。 この記事では、現役のゲームプログラマーとして「この人と働いてみたい」と感じるポートフォリオと、「もったいない…」と感じてしまうポートフォリオの違いを具体的に紹介します。 この記…",
+  "source": "Zenn トレンド",
+  "date": "2026-12-21T18:18:55+09:00"
+ },
+ {
+  "id": "3cf9fd8fd7",
+  "title": "脆弱性対応を自律的に行うSecurity Factoryを構築する",
+  "url": "https://zenn.dev/ubie_dev/articles/38c9bbda6bac75",
+  "summary": "Ubie CTO の @yukukotani です。 前回の記事では、Ubie が内製しているクラウドエージェント基盤 Remoco と、その上で動くエンジニアリングエージェント Uvin を紹介しました。 その記事の最後に、進行中のテーマのひとつとして挙げていたのが Security Factory です。現在は、2つのシステムを運用しています。 フロンティアモデルや無検閲モデルを利用して自律的…",
+  "source": "Zenn トレンド",
+  "date": "2026-12-21T11:19:13+09:00"
+ },
+ {
+  "id": "84bbb9ee53",
+  "title": "パレート最適化で「通勤しやすく、家賃が安く、買い物や移動に困らない」理想の居住駅を探してみた",
+  "url": "https://zenn.dev/dalab/articles/bbe19ede6ee404",
+  "summary": "データアナリティクスラボ株式会社 データソリューション事業部の早川です。 皆さんは住む駅をどのように探していますか？ 私事ですが、賃貸の更新時期が数か月後に迫っており、もっと住みやすい駅に引っ越そうかと検討しています。しかし、東京は交通網が発達しすぎていてどこに住んでもそれなりの時間で通勤できてしまうため、候補を絞り切れません。 会社の同僚や先輩に聞けば、通勤しやすくて住みやすい駅が確実に見つかり…",
+  "source": "Zenn トレンド",
+  "date": "2026-12-21T10:00:05+09:00"
+ },
+ {
+  "id": "f7c164148a",
+  "title": "スマートグラスを仕事の補助とAIエージェントの入出力装置にする",
+  "url": "https://zenn.dev/junkl/articles/8ec8613fe0d6d0",
+  "summary": "こんにちは、SODAでPdMをしているJunkiといいます。 皆さんはどんなスマートグラスを使って仕事をしていますか？ 私はEven Realitiesの「Even G2」を使っています。 スマートグラスが人類の生活に不可欠なものになることは、もはや避けられない未来だと考えています。 新しい製品が出るたびに気になってしまい、気づけば自宅にはEven G2、Rokid Glasses、Ray-Ban…",
+  "source": "Zenn トレンド",
+  "date": "2026-12-20T19:11:56+09:00"
+ },
+ {
+  "id": "87008196a8",
+  "title": "AI時代のGoにおける静的解析ツールの民主化とこれから",
+  "url": "https://zenn.dev/tenntenn/articles/govet-selfservice",
+  "summary": "この記事は、JP_Google Developer Experts Advent Calendar 2026 20日目の記事です。 昨日はsoundTrickerさんのAntigravityを使って趣味で半年程度で20本ぐらいゲーム作ったので知見をだらだら書くよでした。 Google Developer Expert（Go）のtenntennです。Goで静的解析ツールを開発することが好きで、個人で…",
+  "source": "Zenn トレンド",
+  "date": "2026-12-20T17:35:57+09:00"
+ },
+ {
+  "id": "a223bb5646",
+  "title": "JetBrains、既存IDE製品群の後継となる「JetBrains Focus」発表。基本無料ですべてのプログラミング言語に対応、AIエージェント標準搭載",
+  "url": "https://www.publickey1.jp/blog/26/jetbrainsidejetbrains_focusai.html",
+  "summary": "JetBrainsは、既存のJetBrains IDE製品群の後継となる「JetBrains Focus」を発表しました。 After 26 years of building IDEs, we’re redefining them – b...",
+  "source": "Publickey",
+  "date": "2026-12-22T00:05:17+09:00"
+ },
+ {
+  "id": "74d5b367bf",
+  "title": "BunがJavaScript/TypeScriptをマシンコードにコンパイルするAOTコンパイラを搭載",
+  "url": "https://www.publickey1.jp/blog/26/bun_15javascripttypescriptaot.html",
+  "summary": "Anthropicが開発するJavaScript/TypeScriptランタイムのBunは、最新バージョンとしてリリースされたBun 1.5でJavaScript/TypeScriptをマシンコードに変換するAOTコンパイラ（事前コンパイラ...",
+  "source": "Publickey",
+  "date": "2026-12-21T11:30:23+09:00"
  }
 ]
