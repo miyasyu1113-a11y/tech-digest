@@ -702,5 +702,77 @@
   "summary": "Anthropicが開発するJavaScript/TypeScriptランタイムのBunは、最新バージョンとしてリリースされたBun 1.5でJavaScript/TypeScriptをマシンコードに変換するAOTコンパイラ（事前コンパイラ...",
   "source": "Publickey",
   "date": "2026-12-21T11:30:23+09:00"
+ },
+ {
+  "id": "7ee6d406ea",
+  "title": "さようならRails",
+  "url": "https://zenn.dev/iototaku/articles/deb065a8ddb58a",
+  "summary": "13年間Railsで動かしてきた落し物ドットコムを、Codexに頼んでGoに書き換えた。 全面移行を指示してから本番で動くまでに約2時間半程度しかかからず、画面デザインの軽微な不具合も翌日までに解消された。 Webもバックグラウンド処理も、Fargateの最小構成（0.25 vCPU、512 MiB）のタスク1つに収まった。CPUとメモリの割り当てはともに80%減り、Savings Plansの単…",
+  "source": "Zenn トレンド",
+  "date": "2026-12-22T18:10:40+09:00"
+ },
+ {
+  "id": "95e397d80d",
+  "title": "AIには「失礼に頼んだほうがいい説」「専門家だと名乗らせた方がいい説」今のClaudeで確かめてみた",
+  "url": "https://zenn.dev/sdb_blog/articles/ai-politeness-persona",
+  "summary": "こんにちは！SDBの矢崎です！ Social Databank Advent Calendar 2026 22日目です！ 皆さん、仕事でもプライベートでもAIを頻繁に使ってらっしゃると思いますが、頼み方ってどれくらい意識してますか？私は性格上、たとえAIでもどうしても人として扱ってしまうので、ほぼ必ず丁寧語で会話してます。でも、社内の他の人のAIへの頼み方を見てみると、かなり人によってまちまち、と…",
+  "source": "Zenn トレンド",
+  "date": "2026-12-22T18:00:06+09:00"
+ },
+ {
+  "id": "13e268a835",
+  "title": "技術ブログを「書いてみようかな」と思うために、私が意識していること",
+  "url": "https://zenn.dev/mossan06/articles/mossann-blog-motivate",
+  "summary": "この記事は、3-shake Advent Calendar 2026 シリーズ2の22日目の記事です。 おはこんばんちは(挨拶) もっさん(@_mossann_t)です。 技術ブログを書いてみたい。でも、「こんなことを書いてもいいのかな」「すでに誰かが書いているしな」と考えて、手が止まってしまうことはありませんか？ 私はめっちゃあります。 そんなとき、私が「やっぱり書いてみようかな」と思うために、…",
+  "source": "Zenn トレンド",
+  "date": "2026-12-22T13:00:05+09:00"
+ },
+ {
+  "id": "49fc747ebc",
+  "title": "PdMのロールを担いたいエンジニアがやるべきこと",
+  "url": "https://zenn.dev/my_vision/articles/62811e649f3912",
+  "summary": "最近「プロダクトエンジニア」という言葉を聞く機会が増え、そういう動き方をしたい人も少しずつ増えている感覚があります。 プロダクトエンジニアは、一般的には「プロダクトの成果にまで責任を持つエンジニア」くらいの意味で使われることが多いと思います。ただ、中にはそこからさらに踏み込んで、PdMのロールまで担いたいという人もいます。この記事で扱うのは後者の話です。 プロダクトエンジニアになりたい理由としてよ…",
+  "source": "Zenn トレンド",
+  "date": "2026-12-22T12:05:48+09:00"
+ },
+ {
+  "id": "d65263ae1e",
+  "title": "Chatworkのタイムラインを全面刷新しました - 6.5万行をノールックマージするための仕組み",
+  "url": "https://zenn.dev/kubell/articles/af4c83ade8dc0a",
+  "summary": "この記事は kubell Advent Calendar 2026 の22日目の記事です。 こんにちは、株式会社 kubell でフロントエンドエンジニアをしている石田です。普段はブラウザ・デスクトップ版の Chatwork を作っています。 先日会社から Bedrock の予算が下りたので、Chatwork のタイムラインコンポーネントをゼロから作り直しました。差分はおよそ6.5万行（うち約4万…",
+  "source": "Zenn トレンド",
+  "date": "2026-12-22T12:00:05+09:00"
+ },
+ {
+  "id": "e7470b0fa5",
+  "title": "越境が大事っぽいけどむずい",
+  "url": "https://zenn.dev/levtech/articles/0795f69b112afd",
+  "summary": "この記事は レバテック開発部 Advent Calendar 2026 22日目の記事です。 レバテック開発部の木村です！ レバテックフリーランスなどのサイトを開発するチームで、メンバーとして開発をしています。 エンジニアをやっていると、「越境することが大事」ってよく耳にすると思います。 自分も、今年の4月にレバテック開発部に異動してきてから、その大事さを痛感しています。 ありがたいことに、メンバ…",
+  "source": "Zenn トレンド",
+  "date": "2026-12-22T12:00:05+09:00"
+ },
+ {
+  "id": "868f393d65",
+  "title": "ローカルLLMエージェントを使って、Qualcomm IQ-9075上のGemma 4 26B-A4Bを高速化した話",
+  "url": "https://zenn.dev/fixstars/articles/qualcomm-qjrc-gemma4",
+  "summary": "2026年12月1日に開催された Qualcomm Japan Robotics Center (QJRC) の開所式にて、Gemma 4 26B-A4B を Qualcomm Dragonwing IQ-9075 EVK 上で動かすデモを実施しました。この記事では、そのデモに向けて行った llama.cpp の最適化と、ローカルLLMエージェントを使って最適化作業をどう進めたかを紹介します。 こ…",
+  "source": "Zenn トレンド",
+  "date": "2026-12-22T12:00:05+09:00"
+ },
+ {
+  "id": "7f0bac28e6",
+  "title": "マネージャー兼エンジニアが、Chief of Staffを置いたら並列作業が楽になった話",
+  "url": "https://zenn.dev/moshjp/articles/95942e48e245bf",
+  "summary": "この記事は MOSH Advent Calendar 2026 の22日目の記事です。 プロダクト開発部の勝間（@ryo_katsuma）です。MOSHに入社して約1年半が経ちました。普段は開発チームのリードをしていて、マネジメント業務とエンジニアリング業務を1:1の時間配分で過ごしています。 昨年のアドベントカレンダーでは、転職して4ヶ月、開発チームのリードを任されてやってきたことという記事を書…",
+  "source": "Zenn トレンド",
+  "date": "2026-12-22T11:00:05+09:00"
+ },
+ {
+  "id": "cb94c4b044",
+  "title": "Amazon Aurora DSQL、ナノ秒単位で時刻指定できる「ポイントインタイムリカバリ」が利用可能に",
+  "url": "https://www.publickey1.jp/blog/26/amazon_aurora_dsql.html",
+  "summary": "Amazon Web Services（AWS）は、事実上制限のないスケーラブルなPostgreSQL互換の大規模分散データベースをサーバレスで提供する「Amazon Aurora DSQL」の新機能として、ナノ秒単位で時刻を指定できるポイ...",
+  "source": "Publickey",
+  "date": "2026-12-23T00:27:01+09:00"
  }
 ]
