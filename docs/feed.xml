@@ -159,11 +159,67 @@
 </item>
 
 <item>
+<title>国内企業で生成AIを全社的に活用しているのは全体の30％、一部の部署での活用は40％。矢野経済研究所</title>
+<link>https://www.publickey1.jp/blog/26/ai3040.html</link>
+<guid isPermaLink="false">a301cf784f</guid>
+<pubDate>2026-12-24T00:37:03+09:00</pubDate>
+<description>調査会社の矢野経済研究所は国内の生成AIおよびAIエージェントの利用実態に関する法人アンケート調査結果を発表しました。 調査結果によると、2026年における生成AIの利用状況は、全社的に利用しているとの回答が30.4％、一部の部署で活用して...</description>
+</item>
+
+<item>
+<title>フロントエンドテストを速くしたいならVitestの設定を見直そう</title>
+<link>https://zenn.dev/socialplus/articles/a06277d632f76d</link>
+<guid isPermaLink="false">d09cef7d11</guid>
+<pubDate>2026-12-23T18:00:08+09:00</pubDate>
+<description>どうもこんにちは、たくびーです。 ローカルでもCIでもテストは速いほうが効率が上がりますよね？ 最近はテストの実行時間を削減することに注力しています。 今回はVitestを使ったフロントエンドのテストで大幅な時間短縮が実現したので、備忘録兼紹介として記事に残そうと思います。 テストの高速化自体は数ヶ月前に行ったものですが、現在でも通用する内容となっています。 いつも通り記事の内容はたくびー本人が書…</description>
+</item>
+
+<item>
+<title>将棋で「双方負け」になる局面があることをLean 4で証明する</title>
+<link>https://zenn.dev/ymg_aq/articles/dd26b9afa43de4</link>
+<guid isPermaLink="false">9e2f802b28</guid>
+<pubDate>2026-12-23T18:00:07+09:00</pubDate>
+<description>将棋は、情報科学において二人零和有限確定完全情報ゲームに分類されます。2人の対局者が偶然や隠し情報のない状態で交互に手を指し、有限の手数で決着がつき、双方の得点の和は常に0になる（零和）ゲームです。 しかし、実際の将棋のルールを厳密に見ていくと、この前提が成り立たず勝敗が一意に決まらない局面、さらには「双方負け」になる局面が存在することをご存知でしょうか？ 将棋では一般に日本将棋連盟の対局規則が公…</description>
+</item>
+
+<item>
+<title>メタフレームワークと Hono</title>
+<link>https://zenn.dev/morinokami/articles/hono-as-a-building-block-for-metaframeworks</link>
+<guid isPermaLink="false">7fbc8aae87</guid>
+<pubDate>2026-12-23T17:54:25+09:00</pubDate>
+<description>この記事は Hono Advent Calendar 2026 の 23 日目の記事です。 この記事の読者の多くは、Hono をウェブアプリケーションを作るためのフレームワークとして認識していると思います。実際、筆者もこれまで Hono を使っていくつかのアプリケーションを作成してきました。しかし、こうした「ウェブアプリケーションフレームワークとしての Hono」という側面とは異なる、「メタフレー…</description>
+</item>
+
+<item>
+<title>Google Cloud の FDE について紹介</title>
+<link>https://zenn.dev/google_cloud_jp/articles/ddee2b440b5eff</link>
+<guid isPermaLink="false">05ad35bb44</guid>
+<pubDate>2026-12-23T13:22:47+09:00</pubDate>
+<description>この記事は Google Cloud Japan Advent Calendar 2026 の 23 日目の記事です。 Google Cloud Japan で Forward Deployed Engineer（FDE）として働いている中村一成です。 Google Cloud で FDE 組織が立ち上がってから、およそ半年が経ちました。Google Cloud Japan の FDE 組織でやっ…</description>
+</item>
+
+<item>
+<title>AIがルールを守るデザインシステムへ 〜2026年にやってよかったこと〜</title>
+<link>https://zenn.dev/xtm_blog/articles/design-system-2026-retrospective</link>
+<guid isPermaLink="false">7636f108e2</guid>
+<pubDate>2026-12-23T10:00:07+09:00</pubDate>
+<description>この記事は「クロステック・マネジメント（京都芸術大学） Advent Calendar 2026」の23日目の記事です。 クロステック・マネジメントでは12月1日から25日まで、メンバーが日々の開発や業務を通じて得た技術的な知見、AI活用の取り組みなどを発信しています。他の記事もぜひご覧ください！ こんにちは！デザインシステム担当のmameです🐌 私が携わっているデザインシステムの開発は、2026…</description>
+</item>
+
+<item>
 <title>Amazon Aurora DSQL、ナノ秒単位で時刻指定できる「ポイントインタイムリカバリ」が利用可能に</title>
 <link>https://www.publickey1.jp/blog/26/amazon_aurora_dsql.html</link>
 <guid isPermaLink="false">cb94c4b044</guid>
 <pubDate>2026-12-23T00:27:01+09:00</pubDate>
 <description>Amazon Web Services（AWS）は、事実上制限のないスケーラブルなPostgreSQL互換の大規模分散データベースをサーバレスで提供する「Amazon Aurora DSQL」の新機能として、ナノ秒単位で時刻を指定できるポイ...</description>
+</item>
+
+<item>
+<title>セキュリティの一次調査を AWS Ops Agent で自動化させた話</title>
+<link>https://zenn.dev/mixi/articles/90f6da7f10c25c</link>
+<guid isPermaLink="false">6eebab1f7e</guid>
+<pubDate>2026-12-22T19:31:58+09:00</pubDate>
+<description>この記事は MIXI DEVELOPERS Advent Calendar 2026 の 19 日目の記事です。 ライブエクスペリエンス事業本部 企画推進部の @putcho01 です。 ライブエクスペリエンス事業本部は、MIXI のスポーツや音楽などのエンターテインメント領域のリアル体験およびデジタル事業を推進する組織です。 普段はエンジニアとしてスポーツクラブの公式アプリの開発をメインに行なっ…</description>
 </item>
 
 <item>
@@ -188,62 +244,6 @@
 <guid isPermaLink="false">13e268a835</guid>
 <pubDate>2026-12-22T13:00:05+09:00</pubDate>
 <description>この記事は、3-shake Advent Calendar 2026 シリーズ2の22日目の記事です。 おはこんばんちは(挨拶) もっさん(@_mossann_t)です。 技術ブログを書いてみたい。でも、「こんなことを書いてもいいのかな」「すでに誰かが書いているしな」と考えて、手が止まってしまうことはありませんか？ 私はめっちゃあります。 そんなとき、私が「やっぱり書いてみようかな」と思うために、…</description>
-</item>
-
-<item>
-<title>PdMのロールを担いたいエンジニアがやるべきこと</title>
-<link>https://zenn.dev/my_vision/articles/62811e649f3912</link>
-<guid isPermaLink="false">49fc747ebc</guid>
-<pubDate>2026-12-22T12:05:48+09:00</pubDate>
-<description>最近「プロダクトエンジニア」という言葉を聞く機会が増え、そういう動き方をしたい人も少しずつ増えている感覚があります。 プロダクトエンジニアは、一般的には「プロダクトの成果にまで責任を持つエンジニア」くらいの意味で使われることが多いと思います。ただ、中にはそこからさらに踏み込んで、PdMのロールまで担いたいという人もいます。この記事で扱うのは後者の話です。 プロダクトエンジニアになりたい理由としてよ…</description>
-</item>
-
-<item>
-<title>Chatworkのタイムラインを全面刷新しました - 6.5万行をノールックマージするための仕組み</title>
-<link>https://zenn.dev/kubell/articles/af4c83ade8dc0a</link>
-<guid isPermaLink="false">d65263ae1e</guid>
-<pubDate>2026-12-22T12:00:05+09:00</pubDate>
-<description>この記事は kubell Advent Calendar 2026 の22日目の記事です。 こんにちは、株式会社 kubell でフロントエンドエンジニアをしている石田です。普段はブラウザ・デスクトップ版の Chatwork を作っています。 先日会社から Bedrock の予算が下りたので、Chatwork のタイムラインコンポーネントをゼロから作り直しました。差分はおよそ6.5万行（うち約4万…</description>
-</item>
-
-<item>
-<title>越境が大事っぽいけどむずい</title>
-<link>https://zenn.dev/levtech/articles/0795f69b112afd</link>
-<guid isPermaLink="false">e7470b0fa5</guid>
-<pubDate>2026-12-22T12:00:05+09:00</pubDate>
-<description>この記事は レバテック開発部 Advent Calendar 2026 22日目の記事です。 レバテック開発部の木村です！ レバテックフリーランスなどのサイトを開発するチームで、メンバーとして開発をしています。 エンジニアをやっていると、「越境することが大事」ってよく耳にすると思います。 自分も、今年の4月にレバテック開発部に異動してきてから、その大事さを痛感しています。 ありがたいことに、メンバ…</description>
-</item>
-
-<item>
-<title>ローカルLLMエージェントを使って、Qualcomm IQ-9075上のGemma 4 26B-A4Bを高速化した話</title>
-<link>https://zenn.dev/fixstars/articles/qualcomm-qjrc-gemma4</link>
-<guid isPermaLink="false">868f393d65</guid>
-<pubDate>2026-12-22T12:00:05+09:00</pubDate>
-<description>2026年12月1日に開催された Qualcomm Japan Robotics Center (QJRC) の開所式にて、Gemma 4 26B-A4B を Qualcomm Dragonwing IQ-9075 EVK 上で動かすデモを実施しました。この記事では、そのデモに向けて行った llama.cpp の最適化と、ローカルLLMエージェントを使って最適化作業をどう進めたかを紹介します。 こ…</description>
-</item>
-
-<item>
-<title>マネージャー兼エンジニアが、Chief of Staffを置いたら並列作業が楽になった話</title>
-<link>https://zenn.dev/moshjp/articles/95942e48e245bf</link>
-<guid isPermaLink="false">7f0bac28e6</guid>
-<pubDate>2026-12-22T11:00:05+09:00</pubDate>
-<description>この記事は MOSH Advent Calendar 2026 の22日目の記事です。 プロダクト開発部の勝間（@ryo_katsuma）です。MOSHに入社して約1年半が経ちました。普段は開発チームのリードをしていて、マネジメント業務とエンジニアリング業務を1:1の時間配分で過ごしています。 昨年のアドベントカレンダーでは、転職して4ヶ月、開発チームのリードを任されてやってきたことという記事を書…</description>
-</item>
-
-<item>
-<title>JetBrains、既存IDE製品群の後継となる「JetBrains Focus」発表。基本無料ですべてのプログラミング言語に対応、AIエージェント標準搭載</title>
-<link>https://www.publickey1.jp/blog/26/jetbrainsidejetbrains_focusai.html</link>
-<guid isPermaLink="false">a223bb5646</guid>
-<pubDate>2026-12-22T00:05:17+09:00</pubDate>
-<description>JetBrainsは、既存のJetBrains IDE製品群の後継となる「JetBrains Focus」を発表しました。 After 26 years of building IDEs, we’re redefining them – b...</description>
-</item>
-
-<item>
-<title>現役ゲームプログラマーが見て「おっ」となるポートフォリオ、ならないポートフォリオ</title>
-<link>https://zenn.dev/tanukiring/articles/80e320929ca19a</link>
-<guid isPermaLink="false">cead262683</guid>
-<pubDate>2026-12-21T18:18:55+09:00</pubDate>
-<description>ゲームプログラマー志望の学生さんに向けて、ポートフォリオの作り方を現場目線でまとめます。 ゲーム業界の採用は、ここ数年かなり厳しくなっています。そのため、作品の出来と同じくらい「どう見せるか」で差がつく場面が増えています。 この記事では、現役のゲームプログラマーとして「この人と働いてみたい」と感じるポートフォリオと、「もったいない…」と感じてしまうポートフォリオの違いを具体的に紹介します。 この記…</description>
 </item>
 
 </channel>

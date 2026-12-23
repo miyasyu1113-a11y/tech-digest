@@ -774,5 +774,61 @@
   "summary": "Amazon Web Services（AWS）は、事実上制限のないスケーラブルなPostgreSQL互換の大規模分散データベースをサーバレスで提供する「Amazon Aurora DSQL」の新機能として、ナノ秒単位で時刻を指定できるポイ...",
   "source": "Publickey",
   "date": "2026-12-23T00:27:01+09:00"
+ },
+ {
+  "id": "d09cef7d11",
+  "title": "フロントエンドテストを速くしたいならVitestの設定を見直そう",
+  "url": "https://zenn.dev/socialplus/articles/a06277d632f76d",
+  "summary": "どうもこんにちは、たくびーです。 ローカルでもCIでもテストは速いほうが効率が上がりますよね？ 最近はテストの実行時間を削減することに注力しています。 今回はVitestを使ったフロントエンドのテストで大幅な時間短縮が実現したので、備忘録兼紹介として記事に残そうと思います。 テストの高速化自体は数ヶ月前に行ったものですが、現在でも通用する内容となっています。 いつも通り記事の内容はたくびー本人が書…",
+  "source": "Zenn トレンド",
+  "date": "2026-12-23T18:00:08+09:00"
+ },
+ {
+  "id": "9e2f802b28",
+  "title": "将棋で「双方負け」になる局面があることをLean 4で証明する",
+  "url": "https://zenn.dev/ymg_aq/articles/dd26b9afa43de4",
+  "summary": "将棋は、情報科学において二人零和有限確定完全情報ゲームに分類されます。2人の対局者が偶然や隠し情報のない状態で交互に手を指し、有限の手数で決着がつき、双方の得点の和は常に0になる（零和）ゲームです。 しかし、実際の将棋のルールを厳密に見ていくと、この前提が成り立たず勝敗が一意に決まらない局面、さらには「双方負け」になる局面が存在することをご存知でしょうか？ 将棋では一般に日本将棋連盟の対局規則が公…",
+  "source": "Zenn トレンド",
+  "date": "2026-12-23T18:00:07+09:00"
+ },
+ {
+  "id": "7fbc8aae87",
+  "title": "メタフレームワークと Hono",
+  "url": "https://zenn.dev/morinokami/articles/hono-as-a-building-block-for-metaframeworks",
+  "summary": "この記事は Hono Advent Calendar 2026 の 23 日目の記事です。 この記事の読者の多くは、Hono をウェブアプリケーションを作るためのフレームワークとして認識していると思います。実際、筆者もこれまで Hono を使っていくつかのアプリケーションを作成してきました。しかし、こうした「ウェブアプリケーションフレームワークとしての Hono」という側面とは異なる、「メタフレー…",
+  "source": "Zenn トレンド",
+  "date": "2026-12-23T17:54:25+09:00"
+ },
+ {
+  "id": "05ad35bb44",
+  "title": "Google Cloud の FDE について紹介",
+  "url": "https://zenn.dev/google_cloud_jp/articles/ddee2b440b5eff",
+  "summary": "この記事は Google Cloud Japan Advent Calendar 2026 の 23 日目の記事です。 Google Cloud Japan で Forward Deployed Engineer（FDE）として働いている中村一成です。 Google Cloud で FDE 組織が立ち上がってから、およそ半年が経ちました。Google Cloud Japan の FDE 組織でやっ…",
+  "source": "Zenn トレンド",
+  "date": "2026-12-23T13:22:47+09:00"
+ },
+ {
+  "id": "7636f108e2",
+  "title": "AIがルールを守るデザインシステムへ 〜2026年にやってよかったこと〜",
+  "url": "https://zenn.dev/xtm_blog/articles/design-system-2026-retrospective",
+  "summary": "この記事は「クロステック・マネジメント（京都芸術大学） Advent Calendar 2026」の23日目の記事です。 クロステック・マネジメントでは12月1日から25日まで、メンバーが日々の開発や業務を通じて得た技術的な知見、AI活用の取り組みなどを発信しています。他の記事もぜひご覧ください！ こんにちは！デザインシステム担当のmameです🐌 私が携わっているデザインシステムの開発は、2026…",
+  "source": "Zenn トレンド",
+  "date": "2026-12-23T10:00:07+09:00"
+ },
+ {
+  "id": "6eebab1f7e",
+  "title": "セキュリティの一次調査を AWS Ops Agent で自動化させた話",
+  "url": "https://zenn.dev/mixi/articles/90f6da7f10c25c",
+  "summary": "この記事は MIXI DEVELOPERS Advent Calendar 2026 の 19 日目の記事です。 ライブエクスペリエンス事業本部 企画推進部の @putcho01 です。 ライブエクスペリエンス事業本部は、MIXI のスポーツや音楽などのエンターテインメント領域のリアル体験およびデジタル事業を推進する組織です。 普段はエンジニアとしてスポーツクラブの公式アプリの開発をメインに行なっ…",
+  "source": "Zenn トレンド",
+  "date": "2026-12-22T19:31:58+09:00"
+ },
+ {
+  "id": "a301cf784f",
+  "title": "国内企業で生成AIを全社的に活用しているのは全体の30％、一部の部署での活用は40％。矢野経済研究所",
+  "url": "https://www.publickey1.jp/blog/26/ai3040.html",
+  "summary": "調査会社の矢野経済研究所は国内の生成AIおよびAIエージェントの利用実態に関する法人アンケート調査結果を発表しました。 調査結果によると、2026年における生成AIの利用状況は、全社的に利用しているとの回答が30.4％、一部の部署で活用して...",
+  "source": "Publickey",
+  "date": "2026-12-24T00:37:03+09:00"
  }
 ]
