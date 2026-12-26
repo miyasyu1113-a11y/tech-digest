@@ -1,4 +1,5 @@
 ea7fab0f51: モンスト DB の Aurora 移行奮闘記  (https://zenn.dev/mixi/articles/3f3206091ff47f)
+cab6328a82: AI 時代のソフトウェアエンジニアの生き方と学び方  (https://zenn.dev/knowledgework/articles/5ac6eb1e8ad4b2)
 454fb16e2e: なぜ「全部E2Eにする」という考えにこれほど心を躍らされているのか  (https://zenn.dev/ubie_dev/articles/42b611fb439c4b)
 95513720cb: デジタル庁デザインシステムを Claude に渡したら、色を名前で話せるようになった  (https://zenn.dev/gixo/articles/ai-digital-design-system)
 f77a879799: Go 1.28 で答えが変わる、小さな変更の詰め合わせ  (https://zenn.dev/mattn/articles/162d0bfd272384)
@@ -7,7 +8,6 @@ ede03436b6: 2026年にPublickeyでよく読まれた記事はどれ？ 年間人
 b8575f1b7a: チームビルディングとしての雑談のすすめ  (https://zenn.dev/gonsee/articles/28b252377563f5)
 497e32caf4: 社内でローカルLLMを構築して使ってみた話  (https://zenn.dev/genda_jp/articles/fbf3d38427d8cc)
 7f79817099: コーディングエージェントとライブラリの進化  (https://zenn.dev/sisiodos/articles/25b075a80f269f)
-a301cf784f: 国内企業で生成AIを全社的に活用しているのは全体の30％、一部の部署での活用は40％。矢野経済研究所  (https://www.publickey1.jp/blog/26/ai3040.html)
 874fd2a098: 暗黙知をAIで言語化する  (https://zenn.dev/mkj/articles/2a126f37f30b4a)
 d09cef7d11: フロントエンドテストを速くしたいならVitestの設定を見直そう  (https://zenn.dev/socialplus/articles/a06277d632f76d)
 9e2f802b28: 将棋で「双方負け」になる局面があることをLean 4で証明する  (https://zenn.dev/ymg_aq/articles/dd26b9afa43de4)
