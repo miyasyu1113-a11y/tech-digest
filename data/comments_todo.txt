@@ -1,3 +1,6 @@
+76c0c81016: ダークファクトリーを作るためのメンタルモデルと実装例  (https://zenn.dev/ito/articles/a1631a5b666a67)
+a38bac8bd4: デザイナーとエンジニアは筋トレをしなさい  (https://zenn.dev/appleworld/articles/53a1b755ef810c)
+cfca8237cd: マネージャーからプレイヤーに転生した僕が、2027 年に向けて押さえておきたい Google Cloud の 4 つの技術領域  (https://zenn.dev/google_cloud_jp/articles/82a7572741c218)
 ea7fab0f51: モンスト DB の Aurora 移行奮闘記  (https://zenn.dev/mixi/articles/3f3206091ff47f)
 cab6328a82: AI 時代のソフトウェアエンジニアの生き方と学び方  (https://zenn.dev/knowledgework/articles/5ac6eb1e8ad4b2)
 454fb16e2e: なぜ「全部E2Eにする」という考えにこれほど心を躍らされているのか  (https://zenn.dev/ubie_dev/articles/42b611fb439c4b)
@@ -15,6 +18,3 @@ d09cef7d11: フロントエンドテストを速くしたいならVitestの設�
 05ad35bb44: Google Cloud の FDE について紹介  (https://zenn.dev/google_cloud_jp/articles/ddee2b440b5eff)
 7636f108e2: AIがルールを守るデザインシステムへ 〜2026年にやってよかったこと〜  (https://zenn.dev/xtm_blog/articles/design-system-2026-retrospective)
 cb94c4b044: Amazon Aurora DSQL、ナノ秒単位で時刻指定できる「ポイントインタイムリカバリ」が利用可能に  (https://www.publickey1.jp/blog/26/amazon_aurora_dsql.html)
-6eebab1f7e: セキュリティの一次調査を AWS Ops Agent で自動化させた話  (https://zenn.dev/mixi/articles/90f6da7f10c25c)
-7ee6d406ea: さようならRails  (https://zenn.dev/iototaku/articles/deb065a8ddb58a)
-95e397d80d: AIには「失礼に頼んだほうがいい説」「専門家だと名乗らせた方がいい説」今のClaudeで確かめてみた  (https://zenn.dev/sdb_blog/articles/ai-politeness-persona)
