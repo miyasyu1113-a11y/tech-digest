@@ -167,11 +167,59 @@
 </item>
 
 <item>
+<title>Solanaのトランザクション、何に署名しているのか？ 175バイトを1バイトだけ変える</title>
+<link>https://zenn.dev/acntechjp/articles/0442ace51e45c3</link>
+<guid isPermaLink="false">20006f1e9b</guid>
+<pubDate>2026-12-30T21:20:03+09:00</pubDate>
+<description>免責事項（NFA / Not Financial Advice） 本記事は、2026年12月30日時点の情報をもとに、私が個人で行った技術検証の結果をまとめたものです。投資を勧めるものではありません。 私は、サービスの利用を除き、Marinade Finance、Solana Foundationのいずれとも一切の関係がありません。 前回、Marinade Nativeに再度ステーキングした1.1…</description>
+</item>
+
+<item>
+<title>TLA+で分散システムの協調処理に潜むバグを見つける</title>
+<link>https://zenn.dev/cybergarage/articles/a70ce269b78f00</link>
+<guid isPermaLink="false">74d2580df2</guid>
+<pubDate>2026-12-30T20:47:13+09:00</pubDate>
+<description>本記事は、CyberGarageの日本語記事（2026年12月29日公開）を転載したものです。 この記事は、英語記事 Finding Bugs in Distributed System Coordination with TLA+ の日本語版です。 PuzzleDBが現在必要とする、他ノードへのスキーマ変更通知に対象を限定し、AIエージェントとTLA+を用いてコーディネーターを検証しました。 L…</description>
+</item>
+
+<item>
+<title>LaTeX 論文のたった数文字の改行 (Runt Line) を許さない</title>
+<link>https://zenn.dev/shunk031/articles/latex-runt-line</link>
+<guid isPermaLink="false">9145315bc2</guid>
+<pubDate>2026-12-30T16:33:42+09:00</pubDate>
+<description>こんにちは @shunk031 です。LaTeX で論文を書いていると、段落の最終行に 2〜3 文字だけ残ってしまうことがあります。ページ数に制限のある論文だと、たった数文字のために 1 行分の紙面を使ってしまうのはもったいないですよね。 組版では、短い単語やその一部だけが段落の最終行に残った行を runt (runt line) と呼びます。行のはみ出しを知らせる Overfull \hbox …</description>
+</item>
+
+<item>
+<title>CYCOMPE 2026 で優勝した話</title>
+<link>https://zenn.dev/risu729/articles/92737987abb92c</link>
+<guid isPermaLink="false">5e695f2a27</guid>
+<pubDate>2026-12-30T14:45:50+09:00</pubDate>
+<description>優勝！66人中1位、600,800点でした！ありがとうございます！賞品楽しみに待ってます！！！ 賞品はM5 StackChanみたいなのがもらえるらしいです、家を転々としているのであんまり使い道思いついてませんが届いたら使ってみます。museに渡すのがいいんだろうけど、なんかいい使い道知ってる人いたら教えてください！ あと投稿が遅くなってすいません。久しぶりに書いたら思ったより難しかったです、Ge…</description>
+</item>
+
+<item>
+<title>振る舞いを保証するテストツールの比較</title>
+<link>https://zenn.dev/muit_techblog/articles/82dab5bd68875c</link>
+<guid isPermaLink="false">162d119d9c</guid>
+<pubDate>2026-12-30T09:53:30+09:00</pubDate>
+<description>こんにちは。業務共通開発部の田中です。 みなさんは、Javaのテストにどのようなツールを使っていますか？ 私は前職で、テストコードを書く際にSpockを使っていました。 JavaのテストフレームワークとしてはJUnitが定番ですが、SpockにもJUnitとは異なる魅力があります。 実際に使ってみて、私はSpockには次のような良さがあると感じています。 前提条件と期待する結果を、テストコードの中…</description>
+</item>
+
+<item>
 <title>生成AIが発展した現在に5年前の自分がタイムスリップしたときに教えたいこと</title>
 <link>https://zenn.dev/izm/articles/c3be71d879f65e</link>
 <guid isPermaLink="false">1c66d29e61</guid>
 <pubDate>2026-12-29T21:06:37+09:00</pubDate>
 <description>やあやあ、まさか5年もタイムスリップしちゃうとは驚きますね。 でもまあ、人生何が起きるかわからないので、このメモを見ながらキャッチアップしておくといいです。 これは長くなるので詳細を省くと、自分の代わりに指示を出せばコードを書いてくれる部下が3人ついた感じが今の世の中ってことです。いや、別に僕が出世して部下が増えたわけじゃないんだけどね… それは今のPMやリードエンジニアと何が違うのかっていうと大…</description>
+</item>
+
+<item>
+<title>2026年 AIハーネスの学びをまとめてみた</title>
+<link>https://zenn.dev/kamo_tomoki/articles/cd95c872fda4fc</link>
+<guid isPermaLink="false">9dab0a4d70</guid>
+<pubDate>2026-12-29T21:00:05+09:00</pubDate>
+<description>2026年、AI と開発しまくって学んだハーネスの知見をまとめていきます。 AGENTS.md に決まりを書いても、AI は読んだうえで破ることがあります。 こちらは決まりのつもりでも、AI にとってはお願い程度です。 そこで、お願いをやめて hooks で止めることにしました。 公式ドキュメントも、決まりを確実に守らせたいなら hook を勧めています。 強調しても守られない決まりは、hook …</description>
 </item>
 
 <item>
@@ -196,54 +244,6 @@
 <guid isPermaLink="false">83afccd18b</guid>
 <pubDate>2026-12-29T09:28:32+09:00</pubDate>
 <description>2026年の秋は、サイバー攻撃による個人情報の漏えいが相次ぎ、対応に追われた企業も多かったと思います。JPCERT/CCも10月に注意喚起を出し、対策の1つとして次の項目を挙げています。 サービスの利用地域が限定される場合は、アクセス元の地域を制限する 出典：直近で相次いでいる国内組織における不正アクセスに関する注意喚起（JPCERT/CC） ユーザーが日本国内に限られるサイトなら、国外からのアク…</description>
-</item>
-
-<item>
-<title>Haskellで競プロを1年ちょっとやっての雑感</title>
-<link>https://zenn.dev/ltksk/articles/3dcf2e103a7ffa</link>
-<guid isPermaLink="false">45b80120be</guid>
-<pubDate>2026-12-29T09:20:14+09:00</pubDate>
-<description>Haskellで競プロに取り組んで1年ちょい、緑色になるまでやったので雑感をまとめておこうと思う。書いておかないと忘れてしまうので。 これやって緑になりました！という話ではなくHaskell実際どう？という話を書きたいと思う。 精進のログは以下。 自分はWebアプリ開発が主な仕事で、普段はTypeScriptを使っている。 型システムについて勉強していると関数型言語ではより高度な型が使えて云々とい…</description>
-</item>
-
-<item>
-<title>妻のアイスを勝手に食べてしまう問題を、CとRustのメモリ管理で説明する</title>
-<link>https://zenn.dev/kndtolilly/articles/mtwtom-ice-ownership-c-rust</link>
-<guid isPermaLink="false">efad8d49b6</guid>
-<pubDate>2026-12-29T08:00:05+09:00</pubDate>
-<description>私は約10年間、主にC言語で開発をしてきた。現在は、Rustを勉強している。 Rustを学ぶうちに、身近な問題を思い出した。私が妻のアイスを勝手に食べてしまう問題である。 本記事では、この出来事にある2つの問題をたどりながら、CとRustのメモリ管理とエラー報告の違いを説明する。 本記事のソースコードは、単体でコンパイルして動作を確認できるように、一部を簡略化している。実際の開発で使うコードとは異…</description>
-</item>
-
-<item>
-<title>RTX 3060 12GB の Muse Glimmer 1.5 30B：公式GGUFで約21分半の返事が, 2bit＋下書き役で約79秒に</title>
-<link>https://zenn.dev/bpf/articles/85034f5e11c30e</link>
-<guid isPermaLink="false">c85187b1bd</guid>
-<pubDate>2026-12-29T04:34:40+09:00</pubDate>
-<description>私共（BitespotFactory）は 専門知識ゼロの状態から クラウドAIとのチャットだけを頼りにローカルAI環境を構築しています. VRAM 12GB の普通の家庭用PCで, 新しいモデルを実際に試した結果をお届けします. Muse Glimmer 1.5 30B は, Meta が重みを公開した約30B のモデルです（Apache 2.0）. 一部だけを使って計算を減らす MoE ではなく…</description>
-</item>
-
-<item>
-<title>Cloudflareの既存設定をTerraformに取り込み、DMARCとDKIMまで設定した記録</title>
-<link>https://zenn.dev/m45r40w/articles/cloudflare-terraform-import-dmarc-dkim</link>
-<guid isPermaLink="false">67850ea140</guid>
-<pubDate>2026-12-29T03:08:21+09:00</pubDate>
-<description>ダッシュボードで管理していたCloudflareの設定をTerraformに取り込み、続けてDMARCとDKIMを追加した。本記事はその備忘録である。 コードの生成と検証はClaude Code（クラウド環境）に任せ、terraform applyとダッシュボードの操作は自分で行った。Claudeが実行したスクリプトも、整形したうえで掲載する。 結果は次のとおりである。 3ゾーン、125リソースを…</description>
-</item>
-
-<item>
-<title>MuseにGISも渡してみた</title>
-<link>https://zenn.dev/ryonakamae/articles/muse-gis-mcp</link>
-<guid isPermaLink="false">2385ba5fdd</guid>
-<pubDate>2026-12-28T17:03:58+09:00</pubDate>
-<description>みんな大好きMetaの「Muse」を使い倒していたら、「これ、GIS的なこともさせられるんじゃないかな？」とふと思いついた。 ちょうどAIにGISを操作させるためのHarnessも作っていたので、そのままMCPにすればいけるのでは？ ということで、MuseからGISを動かせるか試してみた。 過程は後述するとして、Museに依頼したのはこれだけ。 二俣川駅と、となりの希望ヶ丘駅、歩いて行ける範囲が広…</description>
-</item>
-
-<item>
-<title>Unity初心者がやりがちなアンチパターン10選と直し方</title>
-<link>https://zenn.dev/tanukiring/articles/df670e0bc52146</link>
-<guid isPermaLink="false">0784bfb319</guid>
-<pubDate>2026-12-28T16:42:26+09:00</pubDate>
-<description>前回の記事では、ゲームプログラマー志望の学生さん向けにポートフォリオの見せ方をまとめました。 その中で「コードが読める状態で公開されている」ことが大事だと書きましたが、ではどんなコードだと「もったいない」と感じるのかを、今回は具体的なコードで紹介します。 学生作品やゲーム開発を始めたばかりの人のコードでよく見かけるパターンを10個選び、それぞれ「❌ よくある書き方」「⭕ 改善した書き方」「なぜダメ…</description>
 </item>
 
 </channel>

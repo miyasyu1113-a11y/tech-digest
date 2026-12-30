@@ -1086,5 +1086,53 @@
   "summary": "私共（BitespotFactory）は 専門知識ゼロの状態から クラウドAIとのチャットだけを頼りにローカルAI環境を構築しています. VRAM 12GB の普通の家庭用PCで, 新しいモデルを実際に試した結果をお届けします. Muse Glimmer 1.5 30B は, Meta が重みを公開した約30B のモデルです（Apache 2.0）. 一部だけを使って計算を減らす MoE ではなく…",
   "source": "Zenn トレンド",
   "date": "2026-12-29T04:34:40+09:00"
+ },
+ {
+  "id": "20006f1e9b",
+  "title": "Solanaのトランザクション、何に署名しているのか？ 175バイトを1バイトだけ変える",
+  "url": "https://zenn.dev/acntechjp/articles/0442ace51e45c3",
+  "summary": "免責事項（NFA / Not Financial Advice） 本記事は、2026年12月30日時点の情報をもとに、私が個人で行った技術検証の結果をまとめたものです。投資を勧めるものではありません。 私は、サービスの利用を除き、Marinade Finance、Solana Foundationのいずれとも一切の関係がありません。 前回、Marinade Nativeに再度ステーキングした1.1…",
+  "source": "Zenn トレンド",
+  "date": "2026-12-30T21:20:03+09:00"
+ },
+ {
+  "id": "74d2580df2",
+  "title": "TLA+で分散システムの協調処理に潜むバグを見つける",
+  "url": "https://zenn.dev/cybergarage/articles/a70ce269b78f00",
+  "summary": "本記事は、CyberGarageの日本語記事（2026年12月29日公開）を転載したものです。 この記事は、英語記事 Finding Bugs in Distributed System Coordination with TLA+ の日本語版です。 PuzzleDBが現在必要とする、他ノードへのスキーマ変更通知に対象を限定し、AIエージェントとTLA+を用いてコーディネーターを検証しました。 L…",
+  "source": "Zenn トレンド",
+  "date": "2026-12-30T20:47:13+09:00"
+ },
+ {
+  "id": "9145315bc2",
+  "title": "LaTeX 論文のたった数文字の改行 (Runt Line) を許さない",
+  "url": "https://zenn.dev/shunk031/articles/latex-runt-line",
+  "summary": "こんにちは @shunk031 です。LaTeX で論文を書いていると、段落の最終行に 2〜3 文字だけ残ってしまうことがあります。ページ数に制限のある論文だと、たった数文字のために 1 行分の紙面を使ってしまうのはもったいないですよね。 組版では、短い単語やその一部だけが段落の最終行に残った行を runt (runt line) と呼びます。行のはみ出しを知らせる Overfull \\hbox …",
+  "source": "Zenn トレンド",
+  "date": "2026-12-30T16:33:42+09:00"
+ },
+ {
+  "id": "5e695f2a27",
+  "title": "CYCOMPE 2026 で優勝した話",
+  "url": "https://zenn.dev/risu729/articles/92737987abb92c",
+  "summary": "優勝！66人中1位、600,800点でした！ありがとうございます！賞品楽しみに待ってます！！！ 賞品はM5 StackChanみたいなのがもらえるらしいです、家を転々としているのであんまり使い道思いついてませんが届いたら使ってみます。museに渡すのがいいんだろうけど、なんかいい使い道知ってる人いたら教えてください！ あと投稿が遅くなってすいません。久しぶりに書いたら思ったより難しかったです、Ge…",
+  "source": "Zenn トレンド",
+  "date": "2026-12-30T14:45:50+09:00"
+ },
+ {
+  "id": "162d119d9c",
+  "title": "振る舞いを保証するテストツールの比較",
+  "url": "https://zenn.dev/muit_techblog/articles/82dab5bd68875c",
+  "summary": "こんにちは。業務共通開発部の田中です。 みなさんは、Javaのテストにどのようなツールを使っていますか？ 私は前職で、テストコードを書く際にSpockを使っていました。 JavaのテストフレームワークとしてはJUnitが定番ですが、SpockにもJUnitとは異なる魅力があります。 実際に使ってみて、私はSpockには次のような良さがあると感じています。 前提条件と期待する結果を、テストコードの中…",
+  "source": "Zenn トレンド",
+  "date": "2026-12-30T09:53:30+09:00"
+ },
+ {
+  "id": "9dab0a4d70",
+  "title": "2026年 AIハーネスの学びをまとめてみた",
+  "url": "https://zenn.dev/kamo_tomoki/articles/cd95c872fda4fc",
+  "summary": "2026年、AI と開発しまくって学んだハーネスの知見をまとめていきます。 AGENTS.md に決まりを書いても、AI は読んだうえで破ることがあります。 こちらは決まりのつもりでも、AI にとってはお願い程度です。 そこで、お願いをやめて hooks で止めることにしました。 公式ドキュメントも、決まりを確実に守らせたいなら hook を勧めています。 強調しても守られない決まりは、hook …",
+  "source": "Zenn トレンド",
+  "date": "2026-12-29T21:00:05+09:00"
  }
 ]
