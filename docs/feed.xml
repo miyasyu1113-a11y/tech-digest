@@ -167,6 +167,62 @@
 </item>
 
 <item>
+<title>AIエージェントの記憶基盤の設計と実装｜Agent Architecture（2/4）</title>
+<link>https://zenn.dev/y8dectir/articles/c14aa08333c8fe</link>
+<guid isPermaLink="false">72fbce6dc9</guid>
+<pubDate>2026-12-31T19:02:05+09:00</pubDate>
+<description>手法探索エージェントの全体像と連載目次 · 第2回／全4回 第1回では、実際にエージェントが生成した研究の初稿を紹介しました。その中に、こんな一文がありました。 GOLD-1#4とGOLD-16#4の知見を使い、これらを取引のない日も含む共通期間で比較します。 この2つの知見を参照するように、あらかじめSkillに書いておいたわけではありません。このときの実行記録を見ると、2つの知見は別々の経路で…</description>
+</item>
+
+<item>
+<title>詳解 筑波大学学園祭を支えた生配信インフラの全貌</title>
+<link>https://zenn.dev/sohosai/articles/9701b483ebd0e0</link>
+<guid isPermaLink="false">76b08050dc</guid>
+<pubDate>2026-12-31T17:38:19+09:00</pubDate>
+<description>この記事はjsys･kosen-2 Advent Calendarの13日目です。異次元の大遅刻をしています、アドベント失敗、ごめんなさい。前日はみょーーん (@_myo___n_) さんの「書きたいなの気持ち」、明日はsudy (@sudy_super) さんの「ベストバイ2026」です。まだどちらも投稿されていませんね、、、(私が言えたことではない) 今年のアドカレは同じ学園祭実行委員会の広報…</description>
+</item>
+
+<item>
+<title>IT備品の交換・貸与を「iPadで受け取るだけ」にした話（Slackワークフロー × Notion × AWS Lambda）</title>
+<link>https://zenn.dev/walnut_963/articles/16ddb36e146045</link>
+<guid isPermaLink="false">2de71f0e92</guid>
+<pubDate>2026-12-31T17:30:48+09:00</pubDate>
+<description>突然ですが、あなたの会社ではどんなものを貸してくれますか！？ 弊社では、基本的なもの（PC・社用携帯、充電器、モバイルルーターなど）のほかに、 PCの覗き防止フィルターは必須貸与、 ヘッドセットやマウスは希望があれば貸与していますし、 （今回の仕組みではスコープ外ですが）有線キーボードも貸与可能です。 社用携帯の保護フィルムが割れたりしたら新しいものをお渡ししているし、 ケースも劣化すれば交換して…</description>
+</item>
+
+<item>
+<title>2026年、オンプレミスLLMは実務で使えるまでに進化した</title>
+<link>https://zenn.dev/neoai/articles/2832d92c146f4b</link>
+<guid isPermaLink="false">044c3d76f2</guid>
+<pubDate>2026-12-31T17:23:38+09:00</pubDate>
+<description>株式会社neoAIの大槻です。 2026年は、社内のGPUで動かせるLLMが大きく進化した一年でした。 企業が生成AIを活用するうえでは、サイバー攻撃への備えや個人情報の保護に加え、利用量に応じて膨らむトークン費用の管理も課題になります。こうした背景から、企業でもオープンモデルの導入に向けた検討が進んでいます。 そこで今回は、この1年でオープンモデルがどれくらい進化したのか、ベンチマークのスコアと…</description>
+</item>
+
+<item>
+<title>mise が便利だからみんなで使おう</title>
+<link>https://zenn.dev/kariya_mitsuru/articles/14191a1da5b253</link>
+<guid isPermaLink="false">d37d932e71</guid>
+<pubDate>2026-12-31T16:42:46+09:00</pubDate>
+<description>mise が便利なので、みんなで使おう。以上。 出オチ。言いたいことは以上なのだが、これだけだと記事にならないのでもうちょっとだけ続くんじゃ。 mise（「ミーズ」と読む。この頃流行りの女の子ぬいとはちょっと違う。）は、開発ツールのバージョン管理、環境変数の設定、タスクランナーを 1 つにまとめた Rust 製のツールである。まぁ割とありがちなツールのようではあるが、ズボラなオレが推したい理由はコ…</description>
+</item>
+
+<item>
+<title>大学生エンジニアが2026年を振り返った</title>
+<link>https://zenn.dev/takapom/articles/d223cdb10e5c00</link>
+<guid isPermaLink="false">fd78fbf498</guid>
+<pubDate>2026-12-31T13:23:24+09:00</pubDate>
+<description>2026年も残り1日もないですね。 現在、大学4回生の情報学部に所属しているたかぽんです。 2025年の5月からエンジニアを始めてから約1年半となりました。 今回は年末年始に2026年のエンジニア活動を振り返っていた中でふとzennに残したいと思い、書きました。 長年のエンジニア経験の方には刺さりづらいかもですが、学生でエンジニアをしている方や、これから就活を迎えるエンジニアの方に少しでもモチベー…</description>
+</item>
+
+<item>
+<title>2027年に来るとされるAgent SwarmでOSSを作ってみた話</title>
+<link>https://zenn.dev/holy_fox/articles/agent-swarm-message-board</link>
+<guid isPermaLink="false">3c19d954d5</guid>
+<pubDate>2026-12-31T11:57:49+09:00</pubDate>
+<description>こんにちは！AIを使って開発してますか？自分としても2026年はより高度に自立したエージェントで開発を行うやり方が一般化してきた年だとも感じます。（寝ている間もAIに開発を進めさせてる人も多いかなと思います。） また、ここ数ヶ月はAIによるソフトウェア開発の任せ方が、一つのセッションで全工程を行う形から、複数のエージェントで分担する形へ広がってきたとも感じています。ただ、自分もサブエージェントなど…</description>
+</item>
+
+<item>
 <title>Solanaのトランザクション、何に署名しているのか？ 175バイトを1バイトだけ変える</title>
 <link>https://zenn.dev/acntechjp/articles/0442ace51e45c3</link>
 <guid isPermaLink="false">20006f1e9b</guid>
@@ -188,62 +244,6 @@
 <guid isPermaLink="false">9145315bc2</guid>
 <pubDate>2026-12-30T16:33:42+09:00</pubDate>
 <description>こんにちは @shunk031 です。LaTeX で論文を書いていると、段落の最終行に 2〜3 文字だけ残ってしまうことがあります。ページ数に制限のある論文だと、たった数文字のために 1 行分の紙面を使ってしまうのはもったいないですよね。 組版では、短い単語やその一部だけが段落の最終行に残った行を runt (runt line) と呼びます。行のはみ出しを知らせる Overfull \hbox …</description>
-</item>
-
-<item>
-<title>CYCOMPE 2026 で優勝した話</title>
-<link>https://zenn.dev/risu729/articles/92737987abb92c</link>
-<guid isPermaLink="false">5e695f2a27</guid>
-<pubDate>2026-12-30T14:45:50+09:00</pubDate>
-<description>優勝！66人中1位、600,800点でした！ありがとうございます！賞品楽しみに待ってます！！！ 賞品はM5 StackChanみたいなのがもらえるらしいです、家を転々としているのであんまり使い道思いついてませんが届いたら使ってみます。museに渡すのがいいんだろうけど、なんかいい使い道知ってる人いたら教えてください！ あと投稿が遅くなってすいません。久しぶりに書いたら思ったより難しかったです、Ge…</description>
-</item>
-
-<item>
-<title>振る舞いを保証するテストツールの比較</title>
-<link>https://zenn.dev/muit_techblog/articles/82dab5bd68875c</link>
-<guid isPermaLink="false">162d119d9c</guid>
-<pubDate>2026-12-30T09:53:30+09:00</pubDate>
-<description>こんにちは。業務共通開発部の田中です。 みなさんは、Javaのテストにどのようなツールを使っていますか？ 私は前職で、テストコードを書く際にSpockを使っていました。 JavaのテストフレームワークとしてはJUnitが定番ですが、SpockにもJUnitとは異なる魅力があります。 実際に使ってみて、私はSpockには次のような良さがあると感じています。 前提条件と期待する結果を、テストコードの中…</description>
-</item>
-
-<item>
-<title>生成AIが発展した現在に5年前の自分がタイムスリップしたときに教えたいこと</title>
-<link>https://zenn.dev/izm/articles/c3be71d879f65e</link>
-<guid isPermaLink="false">1c66d29e61</guid>
-<pubDate>2026-12-29T21:06:37+09:00</pubDate>
-<description>やあやあ、まさか5年もタイムスリップしちゃうとは驚きますね。 でもまあ、人生何が起きるかわからないので、このメモを見ながらキャッチアップしておくといいです。 これは長くなるので詳細を省くと、自分の代わりに指示を出せばコードを書いてくれる部下が3人ついた感じが今の世の中ってことです。いや、別に僕が出世して部下が増えたわけじゃないんだけどね… それは今のPMやリードエンジニアと何が違うのかっていうと大…</description>
-</item>
-
-<item>
-<title>2026年 AIハーネスの学びをまとめてみた</title>
-<link>https://zenn.dev/kamo_tomoki/articles/cd95c872fda4fc</link>
-<guid isPermaLink="false">9dab0a4d70</guid>
-<pubDate>2026-12-29T21:00:05+09:00</pubDate>
-<description>2026年、AI と開発しまくって学んだハーネスの知見をまとめていきます。 AGENTS.md に決まりを書いても、AI は読んだうえで破ることがあります。 こちらは決まりのつもりでも、AI にとってはお願い程度です。 そこで、お願いをやめて hooks で止めることにしました。 公式ドキュメントも、決まりを確実に守らせたいなら hook を勧めています。 強調しても守られない決まりは、hook …</description>
-</item>
-
-<item>
-<title>Datadog の Rust 向け SDK は OpenTelemetry をどう使っているのか、実装を追ってみた</title>
-<link>https://zenn.dev/kentishi/articles/66c22357266144</link>
-<guid isPermaLink="false">e3b41678d8</guid>
-<pubDate>2026-12-29T20:16:02+09:00</pubDate>
-<description>こんにちは、いしけんです。 この記事の内容は個人の見解であり、現在および過去の所属企業の見解を代表するものではありません。 以前、Rust で Web API を開発していたときのことです。監視ツールは後から選びたかったので、各サービスを OpenTelemetry（以下、OTel）で計装し、送信先を OTel Collector で切り替えていました。 当時、Datadog も候補に入っていたの…</description>
-</item>
-
-<item>
-<title>オープンウェイトモデルはClaudeの代わりになるか：QwenとMuseを動かし、50問で比べた</title>
-<link>https://zenn.dev/mediiiiium/articles/open-weights-vs-claude-50-questions</link>
-<guid isPermaLink="false">c3d85a8272</guid>
-<pubDate>2026-12-29T16:03:41+09:00</pubDate>
-<description>オープンウェイトモデルを気軽に手元で試してみて、ふだん使っている米国のフロンティアモデルなみに使えるのかを確かめました。 ベンチマークテストはいろいろありますが、スコアだけでなく実感を持ちたかったので、自分でも小さくテストしてみました。 1枚か2枚のGPUで動く大きさのモデルをいくつか動かし、Claude Opus 5.6と同じ50問を解かせて比べました。主に試したのは、2026年12月に出たAl…</description>
-</item>
-
-<item>
-<title>AWS WAFの国外ブロックから検索エンジンのクローラーをBot Controlで除外する</title>
-<link>https://zenn.dev/myatti/articles/155b888b556ff0</link>
-<guid isPermaLink="false">83afccd18b</guid>
-<pubDate>2026-12-29T09:28:32+09:00</pubDate>
-<description>2026年の秋は、サイバー攻撃による個人情報の漏えいが相次ぎ、対応に追われた企業も多かったと思います。JPCERT/CCも10月に注意喚起を出し、対策の1つとして次の項目を挙げています。 サービスの利用地域が限定される場合は、アクセス元の地域を制限する 出典：直近で相次いでいる国内組織における不正アクセスに関する注意喚起（JPCERT/CC） ユーザーが日本国内に限られるサイトなら、国外からのアク…</description>
 </item>
 
 </channel>
