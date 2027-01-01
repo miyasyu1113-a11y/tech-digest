@@ -167,6 +167,38 @@
 </item>
 
 <item>
+<title>今年の生成AIのテーマは「局所と大域」である</title>
+<link>https://zenn.dev/tesla/articles/574a35a0f75b0e</link>
+<guid isPermaLink="false">9652bec495</guid>
+<pubDate>2027-01-01T10:38:39+09:00</pubDate>
+<description>2026年、AIエージェントは「幅（並列化）」と「深さ（長時間の自律実行）」を手に入れ、1つのコンテキストに収まる仕事、すなわち「局所」を解く能力が大きく向上した。 しかし、局所の合理性を積み上げても、大域の望ましさは保証されない。一方、大域についての知識を持つことで、同じ局所の観測から引き出せる情報量が変わる。 世界モデルをもとに何を試すかを決め、試した結果からその前提を見直す。2027年は、局…</description>
+</item>
+
+<item>
+<title>開発・情報収集・記憶共有まで、T3 CodeとVPSで作る個人用AI環境</title>
+<link>https://zenn.dev/pagoragi/articles/t3-code-vps-ai-workspace</link>
+<guid isPermaLink="false">a151f46571</guid>
+<pubDate>2027-01-01T10:32:34+09:00</pubDate>
+<description>T3 Codeと1台のVPSを中心に、開発・情報収集・知識管理を行う個人用AI環境を構築しました。 スマホからCodexに開発を依頼し、Claude Codeにレビューしてもらえます。AIエージェント間で過去の会話や判断理由を共有し、日々の情報収集の結果やプロジェクトの進捗は、自分専用のWebサイトで確認できます。 複数のAIエージェントに作業を依頼し、会話や差分を確認するのがT3 Codeです。…</description>
+</item>
+
+<item>
+<title>2027年のエンジニアの生き残り戦略を考えてみた</title>
+<link>https://zenn.dev/polysoft/articles/9ac1c3b647c6c3</link>
+<guid isPermaLink="false">aeb95163a2</guid>
+<pubDate>2027-01-01T09:14:42+09:00</pubDate>
+<description>こんにちは。雑食系エンジニアの勝又です。 今回は、2026年のフリーランス市場の大幅な縮小と、AIによる開発業務の変化を踏まえて、2027年にエンジニアが生き残っていくための戦略について書いてみたいと思います。 先に結論から述べてしまうと、人間によるレビューが省略できないバックエンドやインフラの高度な専門性を持った上で、フルスタックに上流工程を担当できるエンジニアになっていくことが、AI時代に生き…</description>
+</item>
+
+<item>
+<title>サーバが侵害されても「誰が何を承認したか」を偽れない記録は作れるか</title>
+<link>https://zenn.dev/task4233/articles/approval-record-tamper-resistance</link>
+<guid isPermaLink="false">1536be84af</guid>
+<pubDate>2027-01-01T07:05:06+09:00</pubDate>
+<description>こんばんは。@task4233です。 突然ですが、送金の承認、権限の付与、契約の締結のような重要な操作では、後から「誰が何を承認したか」を説明できる必要があります。そのために使われるのが監査ログです。しかし、サーバ自体が攻撃者に侵害された場合、その記録は信じて良いのでしょうか？ このトピックについて今考えたい理由は、サーバの侵害という脅威が、攻撃者の AI 活用によって、さらに現実的になりつつある…</description>
+</item>
+
+<item>
 <title>AIエージェントの記憶基盤の設計と実装｜Agent Architecture（2/4）</title>
 <link>https://zenn.dev/y8dectir/articles/c14aa08333c8fe</link>
 <guid isPermaLink="false">72fbce6dc9</guid>
@@ -212,38 +244,6 @@
 <guid isPermaLink="false">fd78fbf498</guid>
 <pubDate>2026-12-31T13:23:24+09:00</pubDate>
 <description>2026年も残り1日もないですね。 現在、大学4回生の情報学部に所属しているたかぽんです。 2025年の5月からエンジニアを始めてから約1年半となりました。 今回は年末年始に2026年のエンジニア活動を振り返っていた中でふとzennに残したいと思い、書きました。 長年のエンジニア経験の方には刺さりづらいかもですが、学生でエンジニアをしている方や、これから就活を迎えるエンジニアの方に少しでもモチベー…</description>
-</item>
-
-<item>
-<title>2027年に来るとされるAgent SwarmでOSSを作ってみた話</title>
-<link>https://zenn.dev/holy_fox/articles/agent-swarm-message-board</link>
-<guid isPermaLink="false">3c19d954d5</guid>
-<pubDate>2026-12-31T11:57:49+09:00</pubDate>
-<description>こんにちは！AIを使って開発してますか？自分としても2026年はより高度に自立したエージェントで開発を行うやり方が一般化してきた年だとも感じます。（寝ている間もAIに開発を進めさせてる人も多いかなと思います。） また、ここ数ヶ月はAIによるソフトウェア開発の任せ方が、一つのセッションで全工程を行う形から、複数のエージェントで分担する形へ広がってきたとも感じています。ただ、自分もサブエージェントなど…</description>
-</item>
-
-<item>
-<title>Solanaのトランザクション、何に署名しているのか？ 175バイトを1バイトだけ変える</title>
-<link>https://zenn.dev/acntechjp/articles/0442ace51e45c3</link>
-<guid isPermaLink="false">20006f1e9b</guid>
-<pubDate>2026-12-30T21:20:03+09:00</pubDate>
-<description>免責事項（NFA / Not Financial Advice） 本記事は、2026年12月30日時点の情報をもとに、私が個人で行った技術検証の結果をまとめたものです。投資を勧めるものではありません。 私は、サービスの利用を除き、Marinade Finance、Solana Foundationのいずれとも一切の関係がありません。 前回、Marinade Nativeに再度ステーキングした1.1…</description>
-</item>
-
-<item>
-<title>TLA+で分散システムの協調処理に潜むバグを見つける</title>
-<link>https://zenn.dev/cybergarage/articles/a70ce269b78f00</link>
-<guid isPermaLink="false">74d2580df2</guid>
-<pubDate>2026-12-30T20:47:13+09:00</pubDate>
-<description>本記事は、CyberGarageの日本語記事（2026年12月29日公開）を転載したものです。 この記事は、英語記事 Finding Bugs in Distributed System Coordination with TLA+ の日本語版です。 PuzzleDBが現在必要とする、他ノードへのスキーマ変更通知に対象を限定し、AIエージェントとTLA+を用いてコーディネーターを検証しました。 L…</description>
-</item>
-
-<item>
-<title>LaTeX 論文のたった数文字の改行 (Runt Line) を許さない</title>
-<link>https://zenn.dev/shunk031/articles/latex-runt-line</link>
-<guid isPermaLink="false">9145315bc2</guid>
-<pubDate>2026-12-30T16:33:42+09:00</pubDate>
-<description>こんにちは @shunk031 です。LaTeX で論文を書いていると、段落の最終行に 2〜3 文字だけ残ってしまうことがあります。ページ数に制限のある論文だと、たった数文字のために 1 行分の紙面を使ってしまうのはもったいないですよね。 組版では、短い単語やその一部だけが段落の最終行に残った行を runt (runt line) と呼びます。行のはみ出しを知らせる Overfull \hbox …</description>
 </item>
 
 </channel>
